@@ -1,0 +1,10010 @@
+{
+  "charts": [
+    {
+      "chart": [
+        663,
+        0
+      ],
+      "candidate_count": 17,
+      "vectors": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          -1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          -1
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1,
+          -1
+        ],
+        [
+          0,
+          1,
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        [
+          0,
+          1,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0,
+          -1
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          -1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          -1,
+          0,
+          0
+        ]
+      ],
+      "fixed": [
+        14,
+        10,
+        5,
+        3,
+        2,
+        0
+      ],
+      "counts": {
+        "selected_tens": 330,
+        "pairwise": 179,
+        "short_relations": 90,
+        "totally_unimodular": 79,
+        "no_starfree_eight": 64
+      },
+      "surviving_extra_quadruples": [
+        [
+          1,
+          4,
+          6,
+          7
+        ],
+        [
+          1,
+          4,
+          6,
+          8
+        ],
+        [
+          1,
+          4,
+          6,
+          9
+        ],
+        [
+          1,
+          4,
+          6,
+          15
+        ],
+        [
+          1,
+          4,
+          6,
+          16
+        ],
+        [
+          1,
+          4,
+          7,
+          8
+        ],
+        [
+          1,
+          4,
+          7,
+          9
+        ],
+        [
+          1,
+          4,
+          7,
+          15
+        ],
+        [
+          1,
+          4,
+          7,
+          16
+        ],
+        [
+          1,
+          4,
+          8,
+          9
+        ],
+        [
+          1,
+          4,
+          8,
+          11
+        ],
+        [
+          1,
+          4,
+          8,
+          15
+        ],
+        [
+          1,
+          4,
+          8,
+          16
+        ],
+        [
+          1,
+          4,
+          9,
+          15
+        ],
+        [
+          1,
+          4,
+          9,
+          16
+        ],
+        [
+          1,
+          4,
+          11,
+          15
+        ],
+        [
+          1,
+          4,
+          15,
+          16
+        ],
+        [
+          1,
+          6,
+          7,
+          8
+        ],
+        [
+          1,
+          6,
+          7,
+          9
+        ],
+        [
+          1,
+          6,
+          7,
+          15
+        ],
+        [
+          1,
+          6,
+          7,
+          16
+        ],
+        [
+          1,
+          6,
+          8,
+          9
+        ],
+        [
+          1,
+          6,
+          8,
+          15
+        ],
+        [
+          1,
+          6,
+          8,
+          16
+        ],
+        [
+          1,
+          6,
+          9,
+          12
+        ],
+        [
+          1,
+          6,
+          9,
+          15
+        ],
+        [
+          1,
+          6,
+          9,
+          16
+        ],
+        [
+          1,
+          6,
+          12,
+          16
+        ],
+        [
+          1,
+          6,
+          15,
+          16
+        ],
+        [
+          1,
+          7,
+          8,
+          9
+        ],
+        [
+          1,
+          7,
+          8,
+          15
+        ],
+        [
+          1,
+          7,
+          8,
+          16
+        ],
+        [
+          1,
+          7,
+          9,
+          15
+        ],
+        [
+          1,
+          7,
+          9,
+          16
+        ],
+        [
+          1,
+          8,
+          11,
+          15
+        ],
+        [
+          1,
+          9,
+          12,
+          16
+        ],
+        [
+          4,
+          6,
+          7,
+          8
+        ],
+        [
+          4,
+          6,
+          7,
+          9
+        ],
+        [
+          4,
+          6,
+          7,
+          15
+        ],
+        [
+          4,
+          6,
+          7,
+          16
+        ],
+        [
+          4,
+          6,
+          8,
+          9
+        ],
+        [
+          4,
+          6,
+          8,
+          13
+        ],
+        [
+          4,
+          6,
+          8,
+          15
+        ],
+        [
+          4,
+          6,
+          8,
+          16
+        ],
+        [
+          4,
+          6,
+          9,
+          13
+        ],
+        [
+          4,
+          6,
+          9,
+          15
+        ],
+        [
+          4,
+          6,
+          9,
+          16
+        ],
+        [
+          4,
+          6,
+          15,
+          16
+        ],
+        [
+          4,
+          7,
+          8,
+          9
+        ],
+        [
+          4,
+          7,
+          8,
+          15
+        ],
+        [
+          4,
+          7,
+          8,
+          16
+        ],
+        [
+          4,
+          7,
+          9,
+          15
+        ],
+        [
+          4,
+          7,
+          9,
+          16
+        ],
+        [
+          4,
+          8,
+          9,
+          13
+        ],
+        [
+          4,
+          8,
+          11,
+          13
+        ],
+        [
+          4,
+          8,
+          11,
+          15
+        ],
+        [
+          6,
+          7,
+          8,
+          9
+        ],
+        [
+          6,
+          7,
+          8,
+          15
+        ],
+        [
+          6,
+          7,
+          8,
+          16
+        ],
+        [
+          6,
+          7,
+          9,
+          15
+        ],
+        [
+          6,
+          7,
+          9,
+          16
+        ],
+        [
+          6,
+          8,
+          9,
+          13
+        ],
+        [
+          6,
+          9,
+          12,
+          13
+        ],
+        [
+          6,
+          9,
+          12,
+          16
+        ]
+      ],
+      "all_basis_test": {
+        "kept_extra_quadruples": [],
+        "rejected": [
+          {
+            "extra": [
+              1,
+              4,
+              6,
+              7
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                6,
+                7,
+                14
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              1,
+              4,
+              6,
+              8
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                5,
+                8,
+                14
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              1,
+              4,
+              6,
+              9
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                3,
+                6,
+                9,
+                14
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              1,
+              4,
+              6,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                3,
+                5,
+                10,
+                15
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              1,
+              4,
+              6,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                3,
+                5,
+                10,
+                16
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              1,
+              4,
+              7,
+              8
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                5,
+                8,
+                14
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              1,
+              4,
+              7,
+              9
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                9,
+                14
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              1,
+              4,
+              7,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                3,
+                5,
+                10,
+                15
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              1,
+              4,
+              7,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                3,
+                5,
+                10,
+                16
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              1,
+              4,
+              8,
+              9
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                5,
+                8,
+                14
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              1,
+              4,
+              8,
+              11
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                3,
+                5,
+                11,
+                14
+              ],
+              "new_key": [
+                703,
+                128
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              1,
+              4,
+              8,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                3,
+                5,
+                10,
+                15
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              1,
+              4,
+              8,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                3,
+                5,
+                10,
+                16
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              1,
+              4,
+              9,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                3,
+                5,
+                10,
+                15
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              1,
+              4,
+              9,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                3,
+                5,
+                10,
+                16
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              1,
+              4,
+              11,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                3,
+                5,
+                10,
+                15
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              1,
+              4,
+              15,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                3,
+                5,
+                10,
+                15
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              1,
+              6,
+              7,
+              8
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                6,
+                7,
+                8,
+                14
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              1,
+              6,
+              7,
+              9
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                3,
+                6,
+                9,
+                14
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              1,
+              6,
+              7,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                3,
+                5,
+                10,
+                15
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              1,
+              6,
+              7,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                3,
+                5,
+                10,
+                16
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              1,
+              6,
+              8,
+              9
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                3,
+                6,
+                9,
+                14
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              1,
+              6,
+              8,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                3,
+                5,
+                10,
+                15
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              1,
+              6,
+              8,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                3,
+                5,
+                10,
+                16
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              1,
+              6,
+              9,
+              12
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                3,
+                5,
+                12,
+                14
+              ],
+              "new_key": [
+                703,
+                128
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              1,
+              6,
+              9,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                3,
+                5,
+                10,
+                15
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              1,
+              6,
+              9,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                3,
+                5,
+                10,
+                16
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              1,
+              6,
+              12,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                3,
+                5,
+                10,
+                16
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              1,
+              6,
+              15,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                3,
+                5,
+                10,
+                15
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              1,
+              7,
+              8,
+              9
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                7,
+                8,
+                9,
+                14
+              ],
+              "new_key": [
+                662,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              1,
+              7,
+              8,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                3,
+                5,
+                10,
+                15
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              1,
+              7,
+              8,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                3,
+                5,
+                10,
+                16
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              1,
+              7,
+              9,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                3,
+                5,
+                10,
+                15
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              1,
+              7,
+              9,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                3,
+                5,
+                10,
+                16
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              1,
+              8,
+              11,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                3,
+                5,
+                10,
+                15
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              1,
+              9,
+              12,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                3,
+                5,
+                10,
+                16
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              4,
+              6,
+              7,
+              8
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                3,
+                6,
+                7,
+                14
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              4,
+              6,
+              7,
+              9
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                3,
+                6,
+                7,
+                14
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              4,
+              6,
+              7,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                3,
+                5,
+                7,
+                15
+              ],
+              "new_key": [
+                762,
+                128
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              4,
+              6,
+              7,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                3,
+                5,
+                7,
+                16
+              ],
+              "new_key": [
+                762,
+                128
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              4,
+              6,
+              8,
+              9
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                3,
+                6,
+                9,
+                14
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              4,
+              6,
+              8,
+              13
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                3,
+                6,
+                10,
+                13
+              ],
+              "new_key": [
+                703,
+                0
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              4,
+              6,
+              8,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                4,
+                5,
+                8,
+                14
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              4,
+              6,
+              8,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                3,
+                5,
+                8,
+                16
+              ],
+              "new_key": [
+                695,
+                32
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              4,
+              6,
+              9,
+              13
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                3,
+                6,
+                9,
+                14
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              4,
+              6,
+              9,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                3,
+                5,
+                9,
+                15
+              ],
+              "new_key": [
+                695,
+                32
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              4,
+              6,
+              9,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                3,
+                6,
+                9,
+                14
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              4,
+              6,
+              15,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                3,
+                10,
+                15,
+                16
+              ],
+              "new_key": [
+                767,
+                0
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              4,
+              7,
+              8,
+              9
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                4,
+                5,
+                7,
+                14
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              4,
+              7,
+              8,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                3,
+                5,
+                7,
+                15
+              ],
+              "new_key": [
+                762,
+                128
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              4,
+              7,
+              8,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                3,
+                5,
+                7,
+                16
+              ],
+              "new_key": [
+                762,
+                128
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              4,
+              7,
+              9,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                3,
+                5,
+                7,
+                15
+              ],
+              "new_key": [
+                762,
+                128
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              4,
+              7,
+              9,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                3,
+                5,
+                7,
+                16
+              ],
+              "new_key": [
+                762,
+                128
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              4,
+              8,
+              9,
+              13
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                4,
+                5,
+                8,
+                14
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              4,
+              8,
+              11,
+              13
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                3,
+                5,
+                11,
+                13
+              ],
+              "new_key": [
+                703,
+                128
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              4,
+              8,
+              11,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                4,
+                5,
+                8,
+                14
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              6,
+              7,
+              8,
+              9
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                3,
+                6,
+                7,
+                14
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              6,
+              7,
+              8,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                3,
+                5,
+                7,
+                15
+              ],
+              "new_key": [
+                762,
+                128
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              6,
+              7,
+              8,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                3,
+                5,
+                7,
+                16
+              ],
+              "new_key": [
+                762,
+                128
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              6,
+              7,
+              9,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                3,
+                5,
+                7,
+                15
+              ],
+              "new_key": [
+                762,
+                128
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              6,
+              7,
+              9,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                3,
+                5,
+                7,
+                16
+              ],
+              "new_key": [
+                762,
+                128
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              6,
+              8,
+              9,
+              13
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                3,
+                6,
+                9,
+                14
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              6,
+              9,
+              12,
+              13
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                3,
+                5,
+                12,
+                13
+              ],
+              "new_key": [
+                703,
+                128
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              6,
+              9,
+              12,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                3,
+                6,
+                9,
+                14
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          }
+        ],
+        "basis_cache_entries": 500
+      }
+    },
+    {
+      "chart": [
+        671,
+        128
+      ],
+      "candidate_count": 11,
+      "vectors": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          -1,
+          -1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "fixed": [
+        10,
+        9,
+        5,
+        3,
+        1,
+        0
+      ],
+      "counts": {
+        "selected_tens": 5,
+        "pairwise": 5,
+        "short_relations": 5,
+        "totally_unimodular": 5
+      },
+      "surviving_extra_quadruples": [],
+      "all_basis_test": {
+        "kept_extra_quadruples": [],
+        "rejected": [],
+        "basis_cache_entries": 0
+      }
+    },
+    {
+      "chart": [
+        691,
+        0
+      ],
+      "candidate_count": 19,
+      "vectors": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          -1,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          -1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          -1,
+          -1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          -1,
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          1,
+          -1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          -1,
+          1,
+          0,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          -1,
+          -1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          -1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          -1,
+          -1,
+          0,
+          0
+        ]
+      ],
+      "fixed": [
+        17,
+        10,
+        7,
+        3,
+        1,
+        0
+      ],
+      "counts": {
+        "selected_tens": 715,
+        "pairwise": 553,
+        "short_relations": 410,
+        "totally_unimodular": 257,
+        "no_starfree_eight": 236
+      },
+      "surviving_extra_quadruples": [
+        [
+          2,
+          4,
+          6,
+          8
+        ],
+        [
+          2,
+          4,
+          6,
+          9
+        ],
+        [
+          2,
+          4,
+          6,
+          11
+        ],
+        [
+          2,
+          4,
+          6,
+          12
+        ],
+        [
+          2,
+          4,
+          6,
+          13
+        ],
+        [
+          2,
+          4,
+          6,
+          15
+        ],
+        [
+          2,
+          4,
+          6,
+          16
+        ],
+        [
+          2,
+          4,
+          8,
+          15
+        ],
+        [
+          2,
+          4,
+          8,
+          16
+        ],
+        [
+          2,
+          4,
+          9,
+          12
+        ],
+        [
+          2,
+          4,
+          9,
+          13
+        ],
+        [
+          2,
+          4,
+          11,
+          12
+        ],
+        [
+          2,
+          4,
+          11,
+          13
+        ],
+        [
+          2,
+          4,
+          11,
+          15
+        ],
+        [
+          2,
+          4,
+          11,
+          16
+        ],
+        [
+          2,
+          4,
+          12,
+          13
+        ],
+        [
+          2,
+          4,
+          12,
+          15
+        ],
+        [
+          2,
+          4,
+          12,
+          16
+        ],
+        [
+          2,
+          4,
+          13,
+          15
+        ],
+        [
+          2,
+          4,
+          13,
+          16
+        ],
+        [
+          2,
+          4,
+          15,
+          16
+        ],
+        [
+          2,
+          5,
+          6,
+          8
+        ],
+        [
+          2,
+          5,
+          6,
+          9
+        ],
+        [
+          2,
+          5,
+          6,
+          12
+        ],
+        [
+          2,
+          5,
+          6,
+          13
+        ],
+        [
+          2,
+          5,
+          6,
+          14
+        ],
+        [
+          2,
+          5,
+          6,
+          15
+        ],
+        [
+          2,
+          5,
+          6,
+          16
+        ],
+        [
+          2,
+          5,
+          8,
+          9
+        ],
+        [
+          2,
+          5,
+          8,
+          12
+        ],
+        [
+          2,
+          5,
+          8,
+          13
+        ],
+        [
+          2,
+          5,
+          8,
+          14
+        ],
+        [
+          2,
+          5,
+          8,
+          15
+        ],
+        [
+          2,
+          5,
+          9,
+          12
+        ],
+        [
+          2,
+          5,
+          9,
+          13
+        ],
+        [
+          2,
+          5,
+          9,
+          14
+        ],
+        [
+          2,
+          5,
+          9,
+          15
+        ],
+        [
+          2,
+          5,
+          12,
+          13
+        ],
+        [
+          2,
+          5,
+          12,
+          14
+        ],
+        [
+          2,
+          5,
+          12,
+          16
+        ],
+        [
+          2,
+          5,
+          13,
+          14
+        ],
+        [
+          2,
+          5,
+          13,
+          16
+        ],
+        [
+          2,
+          6,
+          8,
+          9
+        ],
+        [
+          2,
+          6,
+          8,
+          12
+        ],
+        [
+          2,
+          6,
+          8,
+          14
+        ],
+        [
+          2,
+          6,
+          8,
+          16
+        ],
+        [
+          2,
+          6,
+          9,
+          12
+        ],
+        [
+          2,
+          6,
+          9,
+          13
+        ],
+        [
+          2,
+          6,
+          9,
+          14
+        ],
+        [
+          2,
+          6,
+          9,
+          15
+        ],
+        [
+          2,
+          6,
+          11,
+          12
+        ],
+        [
+          2,
+          6,
+          11,
+          13
+        ],
+        [
+          2,
+          6,
+          11,
+          15
+        ],
+        [
+          2,
+          6,
+          11,
+          16
+        ],
+        [
+          2,
+          6,
+          12,
+          13
+        ],
+        [
+          2,
+          6,
+          12,
+          14
+        ],
+        [
+          2,
+          6,
+          12,
+          16
+        ],
+        [
+          2,
+          6,
+          13,
+          14
+        ],
+        [
+          2,
+          6,
+          13,
+          15
+        ],
+        [
+          2,
+          6,
+          13,
+          16
+        ],
+        [
+          2,
+          6,
+          15,
+          16
+        ],
+        [
+          2,
+          8,
+          9,
+          12
+        ],
+        [
+          2,
+          8,
+          9,
+          13
+        ],
+        [
+          2,
+          8,
+          9,
+          14
+        ],
+        [
+          2,
+          8,
+          9,
+          15
+        ],
+        [
+          2,
+          8,
+          12,
+          14
+        ],
+        [
+          2,
+          8,
+          12,
+          16
+        ],
+        [
+          2,
+          8,
+          13,
+          14
+        ],
+        [
+          2,
+          8,
+          13,
+          16
+        ],
+        [
+          2,
+          8,
+          15,
+          16
+        ],
+        [
+          2,
+          9,
+          12,
+          13
+        ],
+        [
+          2,
+          9,
+          12,
+          14
+        ],
+        [
+          2,
+          9,
+          12,
+          15
+        ],
+        [
+          2,
+          9,
+          13,
+          14
+        ],
+        [
+          2,
+          9,
+          13,
+          15
+        ],
+        [
+          2,
+          11,
+          12,
+          13
+        ],
+        [
+          2,
+          11,
+          12,
+          15
+        ],
+        [
+          2,
+          11,
+          12,
+          16
+        ],
+        [
+          2,
+          11,
+          13,
+          15
+        ],
+        [
+          2,
+          11,
+          13,
+          16
+        ],
+        [
+          2,
+          11,
+          15,
+          16
+        ],
+        [
+          2,
+          12,
+          13,
+          14
+        ],
+        [
+          2,
+          12,
+          13,
+          16
+        ],
+        [
+          2,
+          12,
+          15,
+          16
+        ],
+        [
+          2,
+          13,
+          15,
+          16
+        ],
+        [
+          4,
+          5,
+          6,
+          8
+        ],
+        [
+          4,
+          5,
+          6,
+          9
+        ],
+        [
+          4,
+          5,
+          6,
+          12
+        ],
+        [
+          4,
+          5,
+          6,
+          13
+        ],
+        [
+          4,
+          5,
+          6,
+          15
+        ],
+        [
+          4,
+          5,
+          6,
+          16
+        ],
+        [
+          4,
+          5,
+          6,
+          18
+        ],
+        [
+          4,
+          5,
+          8,
+          9
+        ],
+        [
+          4,
+          5,
+          8,
+          12
+        ],
+        [
+          4,
+          5,
+          8,
+          15
+        ],
+        [
+          4,
+          5,
+          8,
+          16
+        ],
+        [
+          4,
+          5,
+          8,
+          18
+        ],
+        [
+          4,
+          5,
+          9,
+          12
+        ],
+        [
+          4,
+          5,
+          9,
+          15
+        ],
+        [
+          4,
+          5,
+          9,
+          16
+        ],
+        [
+          4,
+          5,
+          9,
+          18
+        ],
+        [
+          4,
+          5,
+          13,
+          15
+        ],
+        [
+          4,
+          5,
+          13,
+          16
+        ],
+        [
+          4,
+          5,
+          15,
+          16
+        ],
+        [
+          4,
+          5,
+          15,
+          18
+        ],
+        [
+          4,
+          5,
+          16,
+          18
+        ],
+        [
+          4,
+          6,
+          8,
+          9
+        ],
+        [
+          4,
+          6,
+          8,
+          12
+        ],
+        [
+          4,
+          6,
+          8,
+          15
+        ],
+        [
+          4,
+          6,
+          8,
+          16
+        ],
+        [
+          4,
+          6,
+          8,
+          18
+        ],
+        [
+          4,
+          6,
+          9,
+          13
+        ],
+        [
+          4,
+          6,
+          9,
+          15
+        ],
+        [
+          4,
+          6,
+          9,
+          18
+        ],
+        [
+          4,
+          6,
+          11,
+          12
+        ],
+        [
+          4,
+          6,
+          11,
+          13
+        ],
+        [
+          4,
+          6,
+          11,
+          15
+        ],
+        [
+          4,
+          6,
+          11,
+          16
+        ],
+        [
+          4,
+          6,
+          12,
+          13
+        ],
+        [
+          4,
+          6,
+          12,
+          16
+        ],
+        [
+          4,
+          6,
+          13,
+          15
+        ],
+        [
+          4,
+          6,
+          13,
+          16
+        ],
+        [
+          4,
+          6,
+          15,
+          16
+        ],
+        [
+          4,
+          6,
+          15,
+          18
+        ],
+        [
+          4,
+          6,
+          16,
+          18
+        ],
+        [
+          4,
+          8,
+          9,
+          12
+        ],
+        [
+          4,
+          8,
+          9,
+          15
+        ],
+        [
+          4,
+          8,
+          9,
+          16
+        ],
+        [
+          4,
+          8,
+          9,
+          18
+        ],
+        [
+          4,
+          8,
+          12,
+          15
+        ],
+        [
+          4,
+          8,
+          12,
+          16
+        ],
+        [
+          4,
+          8,
+          15,
+          16
+        ],
+        [
+          4,
+          8,
+          15,
+          18
+        ],
+        [
+          4,
+          8,
+          16,
+          18
+        ],
+        [
+          4,
+          9,
+          12,
+          13
+        ],
+        [
+          4,
+          9,
+          13,
+          15
+        ],
+        [
+          4,
+          9,
+          13,
+          16
+        ],
+        [
+          4,
+          9,
+          15,
+          18
+        ],
+        [
+          4,
+          9,
+          16,
+          18
+        ],
+        [
+          4,
+          11,
+          12,
+          13
+        ],
+        [
+          4,
+          11,
+          12,
+          15
+        ],
+        [
+          4,
+          11,
+          12,
+          16
+        ],
+        [
+          4,
+          11,
+          13,
+          15
+        ],
+        [
+          4,
+          11,
+          13,
+          16
+        ],
+        [
+          4,
+          11,
+          15,
+          16
+        ],
+        [
+          4,
+          12,
+          13,
+          15
+        ],
+        [
+          4,
+          12,
+          13,
+          16
+        ],
+        [
+          4,
+          13,
+          15,
+          16
+        ],
+        [
+          4,
+          15,
+          16,
+          18
+        ],
+        [
+          5,
+          6,
+          8,
+          9
+        ],
+        [
+          5,
+          6,
+          8,
+          12
+        ],
+        [
+          5,
+          6,
+          8,
+          14
+        ],
+        [
+          5,
+          6,
+          8,
+          15
+        ],
+        [
+          5,
+          6,
+          8,
+          16
+        ],
+        [
+          5,
+          6,
+          8,
+          18
+        ],
+        [
+          5,
+          6,
+          9,
+          12
+        ],
+        [
+          5,
+          6,
+          9,
+          13
+        ],
+        [
+          5,
+          6,
+          9,
+          14
+        ],
+        [
+          5,
+          6,
+          9,
+          15
+        ],
+        [
+          5,
+          6,
+          9,
+          18
+        ],
+        [
+          5,
+          6,
+          12,
+          13
+        ],
+        [
+          5,
+          6,
+          12,
+          14
+        ],
+        [
+          5,
+          6,
+          12,
+          16
+        ],
+        [
+          5,
+          6,
+          13,
+          14
+        ],
+        [
+          5,
+          6,
+          13,
+          15
+        ],
+        [
+          5,
+          6,
+          15,
+          16
+        ],
+        [
+          5,
+          6,
+          15,
+          18
+        ],
+        [
+          5,
+          6,
+          16,
+          18
+        ],
+        [
+          5,
+          8,
+          9,
+          12
+        ],
+        [
+          5,
+          8,
+          9,
+          14
+        ],
+        [
+          5,
+          8,
+          9,
+          15
+        ],
+        [
+          5,
+          8,
+          9,
+          18
+        ],
+        [
+          5,
+          8,
+          12,
+          13
+        ],
+        [
+          5,
+          8,
+          12,
+          14
+        ],
+        [
+          5,
+          8,
+          12,
+          16
+        ],
+        [
+          5,
+          8,
+          13,
+          14
+        ],
+        [
+          5,
+          8,
+          13,
+          15
+        ],
+        [
+          5,
+          8,
+          15,
+          16
+        ],
+        [
+          5,
+          8,
+          15,
+          18
+        ],
+        [
+          5,
+          8,
+          16,
+          18
+        ],
+        [
+          5,
+          9,
+          12,
+          13
+        ],
+        [
+          5,
+          9,
+          12,
+          14
+        ],
+        [
+          5,
+          9,
+          12,
+          16
+        ],
+        [
+          5,
+          9,
+          13,
+          14
+        ],
+        [
+          5,
+          9,
+          13,
+          15
+        ],
+        [
+          5,
+          9,
+          15,
+          16
+        ],
+        [
+          5,
+          9,
+          15,
+          18
+        ],
+        [
+          5,
+          9,
+          16,
+          18
+        ],
+        [
+          5,
+          12,
+          13,
+          14
+        ],
+        [
+          5,
+          12,
+          13,
+          16
+        ],
+        [
+          5,
+          13,
+          15,
+          16
+        ],
+        [
+          5,
+          15,
+          16,
+          18
+        ],
+        [
+          6,
+          8,
+          9,
+          12
+        ],
+        [
+          6,
+          8,
+          9,
+          14
+        ],
+        [
+          6,
+          8,
+          9,
+          15
+        ],
+        [
+          6,
+          8,
+          9,
+          18
+        ],
+        [
+          6,
+          8,
+          12,
+          14
+        ],
+        [
+          6,
+          8,
+          12,
+          16
+        ],
+        [
+          6,
+          8,
+          15,
+          16
+        ],
+        [
+          6,
+          8,
+          16,
+          18
+        ],
+        [
+          6,
+          9,
+          12,
+          13
+        ],
+        [
+          6,
+          9,
+          13,
+          14
+        ],
+        [
+          6,
+          9,
+          13,
+          15
+        ],
+        [
+          6,
+          9,
+          15,
+          18
+        ],
+        [
+          6,
+          11,
+          12,
+          13
+        ],
+        [
+          6,
+          11,
+          12,
+          16
+        ],
+        [
+          6,
+          11,
+          13,
+          15
+        ],
+        [
+          6,
+          11,
+          15,
+          16
+        ],
+        [
+          6,
+          12,
+          13,
+          14
+        ],
+        [
+          6,
+          12,
+          13,
+          16
+        ],
+        [
+          6,
+          13,
+          15,
+          16
+        ],
+        [
+          6,
+          15,
+          16,
+          18
+        ],
+        [
+          8,
+          9,
+          12,
+          13
+        ],
+        [
+          8,
+          9,
+          12,
+          14
+        ],
+        [
+          8,
+          9,
+          12,
+          15
+        ],
+        [
+          8,
+          9,
+          12,
+          16
+        ],
+        [
+          8,
+          9,
+          13,
+          14
+        ],
+        [
+          8,
+          9,
+          13,
+          15
+        ],
+        [
+          8,
+          9,
+          15,
+          16
+        ],
+        [
+          8,
+          9,
+          15,
+          18
+        ],
+        [
+          8,
+          9,
+          16,
+          18
+        ],
+        [
+          8,
+          12,
+          13,
+          14
+        ],
+        [
+          8,
+          12,
+          13,
+          16
+        ],
+        [
+          8,
+          12,
+          15,
+          16
+        ],
+        [
+          8,
+          13,
+          15,
+          16
+        ],
+        [
+          8,
+          15,
+          16,
+          18
+        ],
+        [
+          9,
+          12,
+          13,
+          14
+        ],
+        [
+          9,
+          12,
+          13,
+          15
+        ],
+        [
+          9,
+          12,
+          13,
+          16
+        ],
+        [
+          9,
+          13,
+          15,
+          16
+        ],
+        [
+          9,
+          15,
+          16,
+          18
+        ],
+        [
+          11,
+          12,
+          13,
+          15
+        ],
+        [
+          11,
+          12,
+          13,
+          16
+        ],
+        [
+          11,
+          12,
+          15,
+          16
+        ],
+        [
+          11,
+          13,
+          15,
+          16
+        ],
+        [
+          12,
+          13,
+          15,
+          16
+        ]
+      ],
+      "all_basis_test": {
+        "kept_extra_quadruples": [
+          [
+            8,
+            9,
+            12,
+            13
+          ],
+          [
+            8,
+            9,
+            12,
+            15
+          ],
+          [
+            8,
+            9,
+            12,
+            16
+          ],
+          [
+            8,
+            9,
+            13,
+            15
+          ],
+          [
+            8,
+            9,
+            15,
+            16
+          ],
+          [
+            8,
+            12,
+            13,
+            16
+          ],
+          [
+            8,
+            12,
+            15,
+            16
+          ],
+          [
+            8,
+            13,
+            15,
+            16
+          ],
+          [
+            9,
+            12,
+            13,
+            15
+          ],
+          [
+            9,
+            12,
+            13,
+            16
+          ],
+          [
+            9,
+            13,
+            15,
+            16
+          ],
+          [
+            12,
+            13,
+            15,
+            16
+          ]
+        ],
+        "rejected": [
+          {
+            "extra": [
+              2,
+              4,
+              6,
+              8
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                6,
+                7,
+                8,
+                17
+              ],
+              "new_key": [
+                662,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              4,
+              6,
+              9
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                9,
+                17
+              ],
+              "new_key": [
+                758,
+                64
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              2,
+              4,
+              6,
+              11
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                6,
+                7,
+                11,
+                17
+              ],
+              "new_key": [
+                763,
+                32
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              2,
+              4,
+              6,
+              12
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                12,
+                17
+              ],
+              "new_key": [
+                763,
+                512
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              2,
+              4,
+              6,
+              13
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                3,
+                7,
+                10,
+                13
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              4,
+              6,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                10,
+                15
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              4,
+              6,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                10,
+                16
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              4,
+              8,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                8,
+                15
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              4,
+              8,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                10,
+                16
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              4,
+              9,
+              12
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                9,
+                12
+              ],
+              "new_key": [
+                763,
+                512
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              2,
+              4,
+              9,
+              13
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                9,
+                17
+              ],
+              "new_key": [
+                758,
+                64
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              2,
+              4,
+              11,
+              12
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                12,
+                17
+              ],
+              "new_key": [
+                763,
+                512
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              2,
+              4,
+              11,
+              13
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                3,
+                7,
+                10,
+                13
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              4,
+              11,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                10,
+                15
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              4,
+              11,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                10,
+                16
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              4,
+              12,
+              13
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                12,
+                17
+              ],
+              "new_key": [
+                763,
+                512
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              2,
+              4,
+              12,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                10,
+                15
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              4,
+              12,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                10,
+                16
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              4,
+              13,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                10,
+                15
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              4,
+              13,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                10,
+                16
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              4,
+              15,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                10,
+                15
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              5,
+              6,
+              8
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                8,
+                17
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              5,
+              6,
+              9
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                9,
+                17
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              5,
+              6,
+              12
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                3,
+                7,
+                10,
+                12
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              5,
+              6,
+              13
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                10,
+                13
+              ],
+              "new_key": [
+                763,
+                512
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              2,
+              5,
+              6,
+              14
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                6,
+                7,
+                10,
+                14
+              ],
+              "new_key": [
+                763,
+                32
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              2,
+              5,
+              6,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                6,
+                7,
+                10,
+                15
+              ],
+              "new_key": [
+                662,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              5,
+              6,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                10,
+                16
+              ],
+              "new_key": [
+                758,
+                64
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              2,
+              5,
+              8,
+              9
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                8,
+                17
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              5,
+              8,
+              12
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                8,
+                12
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              5,
+              8,
+              13
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                8,
+                13
+              ],
+              "new_key": [
+                663,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              5,
+              8,
+              14
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                8,
+                14
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              5,
+              8,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                8,
+                15
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              5,
+              9,
+              12
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                9,
+                17
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              5,
+              9,
+              13
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                9,
+                17
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              5,
+              9,
+              14
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                9,
+                17
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              5,
+              9,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                9,
+                17
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              5,
+              12,
+              13
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                10,
+                13
+              ],
+              "new_key": [
+                763,
+                512
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              2,
+              5,
+              12,
+              14
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                3,
+                7,
+                10,
+                12
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              5,
+              12,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                10,
+                16
+              ],
+              "new_key": [
+                758,
+                64
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              2,
+              5,
+              13,
+              14
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                10,
+                13
+              ],
+              "new_key": [
+                763,
+                512
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              2,
+              5,
+              13,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                10,
+                13
+              ],
+              "new_key": [
+                763,
+                512
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              2,
+              6,
+              8,
+              9
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                6,
+                7,
+                8,
+                17
+              ],
+              "new_key": [
+                662,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              6,
+              8,
+              12
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                6,
+                7,
+                8,
+                12
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              6,
+              8,
+              14
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                6,
+                7,
+                8,
+                14
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              6,
+              8,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                6,
+                7,
+                8,
+                16
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              6,
+              9,
+              12
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                3,
+                7,
+                9,
+                12
+              ],
+              "new_key": [
+                663,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              6,
+              9,
+              13
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                3,
+                7,
+                9,
+                13
+              ],
+              "new_key": [
+                662,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              6,
+              9,
+              14
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                6,
+                7,
+                10,
+                14
+              ],
+              "new_key": [
+                763,
+                32
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              2,
+              6,
+              9,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                6,
+                7,
+                9,
+                15
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              6,
+              11,
+              12
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                6,
+                7,
+                11,
+                17
+              ],
+              "new_key": [
+                763,
+                32
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              2,
+              6,
+              11,
+              13
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                6,
+                7,
+                11,
+                17
+              ],
+              "new_key": [
+                763,
+                32
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              2,
+              6,
+              11,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                6,
+                7,
+                10,
+                15
+              ],
+              "new_key": [
+                662,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              6,
+              11,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                6,
+                7,
+                11,
+                17
+              ],
+              "new_key": [
+                763,
+                32
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              2,
+              6,
+              12,
+              13
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                3,
+                7,
+                10,
+                12
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              6,
+              12,
+              14
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                6,
+                7,
+                10,
+                14
+              ],
+              "new_key": [
+                763,
+                32
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              2,
+              6,
+              12,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                3,
+                7,
+                10,
+                12
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              6,
+              13,
+              14
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                6,
+                7,
+                10,
+                14
+              ],
+              "new_key": [
+                763,
+                32
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              2,
+              6,
+              13,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                6,
+                7,
+                10,
+                15
+              ],
+              "new_key": [
+                662,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              6,
+              13,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                3,
+                7,
+                10,
+                13
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              6,
+              15,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                6,
+                7,
+                10,
+                15
+              ],
+              "new_key": [
+                662,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              8,
+              9,
+              12
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                3,
+                7,
+                8,
+                12
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              8,
+              9,
+              13
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                3,
+                7,
+                8,
+                13
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              8,
+              9,
+              14
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                7,
+                8,
+                9,
+                14
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              8,
+              9,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                3,
+                8,
+                10,
+                15
+              ],
+              "new_key": [
+                763,
+                512
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              2,
+              8,
+              12,
+              14
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                3,
+                7,
+                8,
+                12
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              8,
+              12,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                3,
+                7,
+                8,
+                12
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              8,
+              13,
+              14
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                8,
+                10,
+                13,
+                14
+              ],
+              "new_key": [
+                6014,
+                0
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              2,
+              8,
+              13,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                3,
+                7,
+                8,
+                13
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              8,
+              15,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                3,
+                8,
+                10,
+                15
+              ],
+              "new_key": [
+                763,
+                512
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              2,
+              9,
+              12,
+              13
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                3,
+                7,
+                9,
+                12
+              ],
+              "new_key": [
+                663,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              9,
+              12,
+              14
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                3,
+                7,
+                9,
+                12
+              ],
+              "new_key": [
+                663,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              9,
+              12,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                3,
+                7,
+                9,
+                12
+              ],
+              "new_key": [
+                663,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              9,
+              13,
+              14
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                3,
+                7,
+                9,
+                13
+              ],
+              "new_key": [
+                662,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              9,
+              13,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                3,
+                7,
+                9,
+                13
+              ],
+              "new_key": [
+                662,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              11,
+              12,
+              13
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                3,
+                7,
+                10,
+                12
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              11,
+              12,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                11,
+                12,
+                15,
+                17
+              ],
+              "new_key": [
+                6014,
+                0
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              2,
+              11,
+              12,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                3,
+                7,
+                10,
+                12
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              11,
+              13,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                3,
+                7,
+                10,
+                13
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              11,
+              13,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                3,
+                7,
+                10,
+                13
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              11,
+              15,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                7,
+                11,
+                15,
+                16
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              12,
+              13,
+              14
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                3,
+                7,
+                10,
+                12
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              12,
+              13,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                3,
+                7,
+                10,
+                12
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              12,
+              15,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                3,
+                7,
+                10,
+                12
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              13,
+              15,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                3,
+                7,
+                10,
+                13
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              4,
+              5,
+              6,
+              8
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                8,
+                17
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              4,
+              5,
+              6,
+              9
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                9,
+                17
+              ],
+              "new_key": [
+                758,
+                64
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              4,
+              5,
+              6,
+              12
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                12,
+                17
+              ],
+              "new_key": [
+                763,
+                512
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              4,
+              5,
+              6,
+              13
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                10,
+                13
+              ],
+              "new_key": [
+                763,
+                512
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              4,
+              5,
+              6,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                10,
+                15
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              4,
+              5,
+              6,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                10,
+                16
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              4,
+              5,
+              6,
+              18
+            ],
+            "witness": {
+              "basis": [
+                0,
+                3,
+                6,
+                7,
+                10,
+                18
+              ],
+              "new_key": [
+                763,
+                32
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              4,
+              5,
+              8,
+              9
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                9,
+                17
+              ],
+              "new_key": [
+                758,
+                64
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              4,
+              5,
+              8,
+              12
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                12,
+                17
+              ],
+              "new_key": [
+                763,
+                512
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              4,
+              5,
+              8,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                8,
+                15
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              4,
+              5,
+              8,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                10,
+                16
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              4,
+              5,
+              8,
+              18
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                8,
+                17
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              4,
+              5,
+              9,
+              12
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                9,
+                12
+              ],
+              "new_key": [
+                763,
+                512
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              4,
+              5,
+              9,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                9,
+                15
+              ],
+              "new_key": [
+                662,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              4,
+              5,
+              9,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                9,
+                17
+              ],
+              "new_key": [
+                758,
+                64
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              4,
+              5,
+              9,
+              18
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                9,
+                17
+              ],
+              "new_key": [
+                758,
+                64
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              4,
+              5,
+              13,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                10,
+                15
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              4,
+              5,
+              13,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                10,
+                16
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              4,
+              5,
+              15,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                10,
+                15
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              4,
+              5,
+              15,
+              18
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                10,
+                15
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              4,
+              5,
+              16,
+              18
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                10,
+                16
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              4,
+              6,
+              8,
+              9
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                9,
+                17
+              ],
+              "new_key": [
+                758,
+                64
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              4,
+              6,
+              8,
+              12
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                12,
+                17
+              ],
+              "new_key": [
+                763,
+                512
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              4,
+              6,
+              8,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                8,
+                15
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              4,
+              6,
+              8,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                10,
+                16
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              4,
+              6,
+              8,
+              18
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                6,
+                7,
+                8,
+                17
+              ],
+              "new_key": [
+                662,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              4,
+              6,
+              9,
+              13
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                9,
+                17
+              ],
+              "new_key": [
+                758,
+                64
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              4,
+              6,
+              9,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                9,
+                15
+              ],
+              "new_key": [
+                662,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              4,
+              6,
+              9,
+              18
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                9,
+                17
+              ],
+              "new_key": [
+                758,
+                64
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              4,
+              6,
+              11,
+              12
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                12,
+                17
+              ],
+              "new_key": [
+                763,
+                512
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              4,
+              6,
+              11,
+              13
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                6,
+                7,
+                11,
+                17
+              ],
+              "new_key": [
+                763,
+                32
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              4,
+              6,
+              11,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                10,
+                15
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              4,
+              6,
+              11,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                10,
+                16
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              4,
+              6,
+              12,
+              13
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                12,
+                17
+              ],
+              "new_key": [
+                763,
+                512
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              4,
+              6,
+              12,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                10,
+                16
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              4,
+              6,
+              13,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                10,
+                15
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              4,
+              6,
+              13,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                10,
+                16
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              4,
+              6,
+              15,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                10,
+                15
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              4,
+              6,
+              15,
+              18
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                10,
+                15
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              4,
+              6,
+              16,
+              18
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                10,
+                16
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              4,
+              8,
+              9,
+              12
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                9,
+                12
+              ],
+              "new_key": [
+                763,
+                512
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              4,
+              8,
+              9,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                8,
+                15
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              4,
+              8,
+              9,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                9,
+                17
+              ],
+              "new_key": [
+                758,
+                64
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              4,
+              8,
+              9,
+              18
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                9,
+                17
+              ],
+              "new_key": [
+                758,
+                64
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              4,
+              8,
+              12,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                8,
+                15
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              4,
+              8,
+              12,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                10,
+                16
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              4,
+              8,
+              15,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                8,
+                15
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              4,
+              8,
+              15,
+              18
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                8,
+                15
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              4,
+              8,
+              16,
+              18
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                10,
+                16
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              4,
+              9,
+              12,
+              13
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                9,
+                12
+              ],
+              "new_key": [
+                763,
+                512
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              4,
+              9,
+              13,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                9,
+                15
+              ],
+              "new_key": [
+                662,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              4,
+              9,
+              13,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                9,
+                17
+              ],
+              "new_key": [
+                758,
+                64
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              4,
+              9,
+              15,
+              18
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                9,
+                15
+              ],
+              "new_key": [
+                662,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              4,
+              9,
+              16,
+              18
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                9,
+                17
+              ],
+              "new_key": [
+                758,
+                64
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              4,
+              11,
+              12,
+              13
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                12,
+                17
+              ],
+              "new_key": [
+                763,
+                512
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              4,
+              11,
+              12,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                10,
+                15
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              4,
+              11,
+              12,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                10,
+                16
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              4,
+              11,
+              13,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                10,
+                15
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              4,
+              11,
+              13,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                10,
+                16
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              4,
+              11,
+              15,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                10,
+                15
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              4,
+              12,
+              13,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                10,
+                15
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              4,
+              12,
+              13,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                10,
+                16
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              4,
+              13,
+              15,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                10,
+                15
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              4,
+              15,
+              16,
+              18
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                7,
+                10,
+                15
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              5,
+              6,
+              8,
+              9
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                8,
+                17
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              5,
+              6,
+              8,
+              12
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                8,
+                12
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              5,
+              6,
+              8,
+              14
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                8,
+                14
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              5,
+              6,
+              8,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                8,
+                15
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              5,
+              6,
+              8,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                8,
+                16
+              ],
+              "new_key": [
+                662,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              5,
+              6,
+              8,
+              18
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                8,
+                17
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              5,
+              6,
+              9,
+              12
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                9,
+                17
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              5,
+              6,
+              9,
+              13
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                9,
+                17
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              5,
+              6,
+              9,
+              14
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                9,
+                17
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              5,
+              6,
+              9,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                9,
+                17
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              5,
+              6,
+              9,
+              18
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                9,
+                17
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              5,
+              6,
+              12,
+              13
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                10,
+                13
+              ],
+              "new_key": [
+                763,
+                512
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              5,
+              6,
+              12,
+              14
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                6,
+                7,
+                10,
+                14
+              ],
+              "new_key": [
+                763,
+                32
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              5,
+              6,
+              12,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                10,
+                16
+              ],
+              "new_key": [
+                758,
+                64
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              5,
+              6,
+              13,
+              14
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                10,
+                13
+              ],
+              "new_key": [
+                763,
+                512
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              5,
+              6,
+              13,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                10,
+                13
+              ],
+              "new_key": [
+                763,
+                512
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              5,
+              6,
+              15,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                10,
+                16
+              ],
+              "new_key": [
+                758,
+                64
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              5,
+              6,
+              15,
+              18
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                6,
+                7,
+                10,
+                15
+              ],
+              "new_key": [
+                662,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              5,
+              6,
+              16,
+              18
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                10,
+                16
+              ],
+              "new_key": [
+                758,
+                64
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              5,
+              8,
+              9,
+              12
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                8,
+                12
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              5,
+              8,
+              9,
+              14
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                8,
+                14
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              5,
+              8,
+              9,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                8,
+                15
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              5,
+              8,
+              9,
+              18
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                8,
+                17
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              5,
+              8,
+              12,
+              13
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                8,
+                12
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              5,
+              8,
+              12,
+              14
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                8,
+                12
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              5,
+              8,
+              12,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                8,
+                12
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              5,
+              8,
+              13,
+              14
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                8,
+                13
+              ],
+              "new_key": [
+                663,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              5,
+              8,
+              13,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                8,
+                13
+              ],
+              "new_key": [
+                663,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              5,
+              8,
+              15,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                8,
+                15
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              5,
+              8,
+              15,
+              18
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                8,
+                15
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              5,
+              8,
+              16,
+              18
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                8,
+                16
+              ],
+              "new_key": [
+                662,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              5,
+              9,
+              12,
+              13
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                9,
+                17
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              5,
+              9,
+              12,
+              14
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                9,
+                17
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              5,
+              9,
+              12,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                9,
+                17
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              5,
+              9,
+              13,
+              14
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                9,
+                17
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              5,
+              9,
+              13,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                9,
+                17
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              5,
+              9,
+              15,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                9,
+                17
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              5,
+              9,
+              15,
+              18
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                9,
+                17
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              5,
+              9,
+              16,
+              18
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                9,
+                17
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              5,
+              12,
+              13,
+              14
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                10,
+                13
+              ],
+              "new_key": [
+                763,
+                512
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              5,
+              12,
+              13,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                10,
+                13
+              ],
+              "new_key": [
+                763,
+                512
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              5,
+              13,
+              15,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                10,
+                13
+              ],
+              "new_key": [
+                763,
+                512
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              5,
+              15,
+              16,
+              18
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                7,
+                10,
+                16
+              ],
+              "new_key": [
+                758,
+                64
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              6,
+              8,
+              9,
+              12
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                6,
+                7,
+                8,
+                12
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              6,
+              8,
+              9,
+              14
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                6,
+                7,
+                8,
+                14
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              6,
+              8,
+              9,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                6,
+                7,
+                8,
+                15
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              6,
+              8,
+              9,
+              18
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                6,
+                7,
+                8,
+                17
+              ],
+              "new_key": [
+                662,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              6,
+              8,
+              12,
+              14
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                6,
+                7,
+                8,
+                12
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              6,
+              8,
+              12,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                6,
+                7,
+                8,
+                12
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              6,
+              8,
+              15,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                6,
+                7,
+                8,
+                15
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              6,
+              8,
+              16,
+              18
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                6,
+                7,
+                8,
+                16
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              6,
+              9,
+              12,
+              13
+            ],
+            "witness": {
+              "basis": [
+                0,
+                3,
+                6,
+                7,
+                9,
+                13
+              ],
+              "new_key": [
+                662,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              6,
+              9,
+              13,
+              14
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                6,
+                7,
+                10,
+                14
+              ],
+              "new_key": [
+                763,
+                32
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              6,
+              9,
+              13,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                6,
+                7,
+                9,
+                15
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              6,
+              9,
+              15,
+              18
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                6,
+                7,
+                9,
+                15
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              6,
+              11,
+              12,
+              13
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                6,
+                7,
+                11,
+                17
+              ],
+              "new_key": [
+                763,
+                32
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              6,
+              11,
+              12,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                6,
+                7,
+                11,
+                17
+              ],
+              "new_key": [
+                763,
+                32
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              6,
+              11,
+              13,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                6,
+                7,
+                10,
+                15
+              ],
+              "new_key": [
+                662,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              6,
+              11,
+              15,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                6,
+                7,
+                10,
+                15
+              ],
+              "new_key": [
+                662,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              6,
+              12,
+              13,
+              14
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                6,
+                7,
+                10,
+                14
+              ],
+              "new_key": [
+                763,
+                32
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              6,
+              12,
+              13,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                3,
+                6,
+                7,
+                10,
+                12
+              ],
+              "new_key": [
+                662,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              6,
+              13,
+              15,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                6,
+                7,
+                10,
+                15
+              ],
+              "new_key": [
+                662,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              6,
+              15,
+              16,
+              18
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                6,
+                7,
+                10,
+                15
+              ],
+              "new_key": [
+                662,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              8,
+              9,
+              12,
+              14
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                7,
+                8,
+                9,
+                14
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              8,
+              9,
+              13,
+              14
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                7,
+                8,
+                9,
+                14
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              8,
+              9,
+              15,
+              18
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                8,
+                9,
+                10,
+                18
+              ],
+              "new_key": [
+                663,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              8,
+              9,
+              16,
+              18
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                8,
+                9,
+                10,
+                18
+              ],
+              "new_key": [
+                663,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              8,
+              12,
+              13,
+              14
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                8,
+                10,
+                13,
+                14
+              ],
+              "new_key": [
+                6014,
+                0
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              8,
+              15,
+              16,
+              18
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                15,
+                16,
+                17,
+                18
+              ],
+              "new_key": [
+                663,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              9,
+              12,
+              13,
+              14
+            ],
+            "witness": {
+              "basis": [
+                0,
+                3,
+                12,
+                13,
+                14,
+                17
+              ],
+              "new_key": [
+                663,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              9,
+              15,
+              16,
+              18
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                15,
+                16,
+                17,
+                18
+              ],
+              "new_key": [
+                663,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              11,
+              12,
+              13,
+              15
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                11,
+                12,
+                15,
+                17
+              ],
+              "new_key": [
+                6014,
+                0
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              11,
+              12,
+              13,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                3,
+                10,
+                11,
+                12,
+                13
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              11,
+              12,
+              15,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                7,
+                11,
+                15,
+                16
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              11,
+              13,
+              15,
+              16
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                7,
+                11,
+                15,
+                16
+              ],
+              "new_key": [
+                659,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          }
+        ],
+        "basis_cache_entries": 1921
+      },
+      "full_set_extension_check": {
+        "used_extra_indices": [
+          8,
+          9,
+          12,
+          13,
+          15,
+          16
+        ],
+        "five_extra_extensions": [],
+        "matroid_basis_counts": [
+          {
+            "extra": [
+              8,
+              9,
+              12,
+              13
+            ],
+            "matroid_bases": 105
+          },
+          {
+            "extra": [
+              8,
+              9,
+              12,
+              15
+            ],
+            "matroid_bases": 81
+          },
+          {
+            "extra": [
+              8,
+              9,
+              12,
+              16
+            ],
+            "matroid_bases": 105
+          },
+          {
+            "extra": [
+              8,
+              9,
+              13,
+              15
+            ],
+            "matroid_bases": 105
+          },
+          {
+            "extra": [
+              8,
+              9,
+              15,
+              16
+            ],
+            "matroid_bases": 105
+          },
+          {
+            "extra": [
+              8,
+              12,
+              13,
+              16
+            ],
+            "matroid_bases": 105
+          },
+          {
+            "extra": [
+              8,
+              12,
+              15,
+              16
+            ],
+            "matroid_bases": 105
+          },
+          {
+            "extra": [
+              8,
+              13,
+              15,
+              16
+            ],
+            "matroid_bases": 81
+          },
+          {
+            "extra": [
+              9,
+              12,
+              13,
+              15
+            ],
+            "matroid_bases": 105
+          },
+          {
+            "extra": [
+              9,
+              12,
+              13,
+              16
+            ],
+            "matroid_bases": 81
+          },
+          {
+            "extra": [
+              9,
+              13,
+              15,
+              16
+            ],
+            "matroid_bases": 105
+          },
+          {
+            "extra": [
+              12,
+              13,
+              15,
+              16
+            ],
+            "matroid_bases": 105
+          }
+        ]
+      }
+    },
+    {
+      "chart": [
+        694,
+        0
+      ],
+      "candidate_count": 15,
+      "vectors": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          -1,
+          -1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          -1,
+          -1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          -1,
+          0
+        ],
+        [
+          1,
+          -1,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          -1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          -1,
+          0,
+          1
+        ]
+      ],
+      "fixed": [
+        13,
+        7,
+        5,
+        4,
+        1,
+        0
+      ],
+      "counts": {
+        "selected_tens": 126,
+        "pairwise": 71,
+        "short_relations": 49,
+        "totally_unimodular": 35,
+        "no_starfree_eight": 18
+      },
+      "surviving_extra_quadruples": [
+        [
+          2,
+          3,
+          8,
+          10
+        ],
+        [
+          2,
+          3,
+          8,
+          11
+        ],
+        [
+          2,
+          3,
+          8,
+          12
+        ],
+        [
+          2,
+          3,
+          9,
+          10
+        ],
+        [
+          2,
+          3,
+          9,
+          11
+        ],
+        [
+          2,
+          3,
+          9,
+          12
+        ],
+        [
+          2,
+          3,
+          10,
+          11
+        ],
+        [
+          2,
+          3,
+          10,
+          12
+        ],
+        [
+          2,
+          3,
+          11,
+          12
+        ],
+        [
+          2,
+          8,
+          9,
+          10
+        ],
+        [
+          2,
+          8,
+          10,
+          11
+        ],
+        [
+          2,
+          8,
+          10,
+          12
+        ],
+        [
+          2,
+          8,
+          11,
+          12
+        ],
+        [
+          3,
+          8,
+          10,
+          11
+        ],
+        [
+          3,
+          8,
+          10,
+          12
+        ],
+        [
+          3,
+          8,
+          10,
+          14
+        ],
+        [
+          3,
+          9,
+          10,
+          14
+        ],
+        [
+          8,
+          9,
+          10,
+          14
+        ]
+      ],
+      "all_basis_test": {
+        "kept_extra_quadruples": [],
+        "rejected": [
+          {
+            "extra": [
+              2,
+              3,
+              8,
+              10
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                3,
+                5,
+                8,
+                13
+              ],
+              "new_key": [
+                695,
+                32
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              2,
+              3,
+              8,
+              11
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                3,
+                5,
+                8,
+                13
+              ],
+              "new_key": [
+                695,
+                32
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              2,
+              3,
+              8,
+              12
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                3,
+                5,
+                8,
+                12
+              ],
+              "new_key": [
+                763,
+                0
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              2,
+              3,
+              9,
+              10
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                3,
+                5,
+                9,
+                13
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              3,
+              9,
+              11
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                3,
+                5,
+                9,
+                11
+              ],
+              "new_key": [
+                662,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              3,
+              9,
+              12
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                3,
+                5,
+                9,
+                12
+              ],
+              "new_key": [
+                663,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              3,
+              10,
+              11
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                3,
+                5,
+                10,
+                11
+              ],
+              "new_key": [
+                692,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              3,
+              10,
+              12
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                3,
+                5,
+                10,
+                13
+              ],
+              "new_key": [
+                691,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              3,
+              11,
+              12
+            ],
+            "witness": {
+              "basis": [
+                0,
+                2,
+                3,
+                5,
+                7,
+                11
+              ],
+              "new_key": [
+                663,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              8,
+              9,
+              10
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                5,
+                8,
+                9,
+                13
+              ],
+              "new_key": [
+                761,
+                0
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              2,
+              8,
+              10,
+              11
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                5,
+                8,
+                11
+              ],
+              "new_key": [
+                692,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              2,
+              8,
+              10,
+              12
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                5,
+                10,
+                12
+              ],
+              "new_key": [
+                763,
+                32
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              2,
+              8,
+              11,
+              12
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                5,
+                8,
+                11
+              ],
+              "new_key": [
+                692,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              3,
+              8,
+              10,
+              11
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                3,
+                5,
+                8,
+                13
+              ],
+              "new_key": [
+                695,
+                32
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              3,
+              8,
+              10,
+              12
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                3,
+                5,
+                8,
+                12
+              ],
+              "new_key": [
+                763,
+                0
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              3,
+              8,
+              10,
+              14
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                3,
+                5,
+                8,
+                13
+              ],
+              "new_key": [
+                695,
+                32
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          },
+          {
+            "extra": [
+              3,
+              9,
+              10,
+              14
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                3,
+                5,
+                9,
+                13
+              ],
+              "new_key": [
+                657,
+                0
+              ],
+              "reason": "smaller_canonical_key"
+            }
+          },
+          {
+            "extra": [
+              8,
+              9,
+              10,
+              14
+            ],
+            "witness": {
+              "basis": [
+                0,
+                1,
+                4,
+                5,
+                8,
+                14
+              ],
+              "new_key": [
+                703,
+                0
+              ],
+              "reason": "globally_excluded_chart"
+            }
+          }
+        ],
+        "basis_cache_entries": 229
+      }
+    },
+    {
+      "chart": [
+        700,
+        0
+      ],
+      "candidate_count": 12,
+      "vectors": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          -1
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          1,
+          -1
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          0,
+          -1
+        ]
+      ],
+      "fixed": [
+        9,
+        7,
+        5,
+        3,
+        1,
+        0
+      ],
+      "counts": {
+        "selected_tens": 15,
+        "pairwise": 4
+      },
+      "surviving_extra_quadruples": [],
+      "all_basis_test": {
+        "kept_extra_quadruples": [],
+        "rejected": [],
+        "basis_cache_entries": 0
+      }
+    },
+    {
+      "chart": [
+        760,
+        0
+      ],
+      "candidate_count": 12,
+      "vectors": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          -1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          -1,
+          1
+        ]
+      ],
+      "fixed": [
+        9,
+        7,
+        4,
+        2,
+        1,
+        0
+      ],
+      "counts": {
+        "selected_tens": 15
+      },
+      "surviving_extra_quadruples": [],
+      "all_basis_test": {
+        "kept_extra_quadruples": [],
+        "rejected": [],
+        "basis_cache_entries": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "status": "all_invalid_inputs_rejected",
+  "cases": [
+    {
+      "case": "global_partial",
+      "exit_code": 1,
+      "last_error": "AssertionError"
+    },
+    {
+      "case": "omitted_chart",
+      "exit_code": 1,
+      "last_error": "AssertionError"
+    },
+    {
+      "case": "chart_partial",
+      "exit_code": 1,
+      "last_error": "AssertionError"
+    },
+    {
+      "case": "missing_chart",
+      "exit_code": 1,
+      "last_error": "FileNotFoundError: [Errno 2] No such file or directory: 'chart-656-0.json.gz'"
+    },
+    {
+      "case": "corrupt_layer",
+      "exit_code": 1,
+      "last_error": "AssertionError"
+    },
+    {
+      "case": "disabled_assertions",
+      "exit_code": 1,
+      "last_error": "RuntimeError: Assertions required"
+    }
+  ],
+  "seconds": 3.1918463749971124
+}

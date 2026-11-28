@@ -1,0 +1,4 @@
+det 16 rows 0 1 2 4 5 8 9 12 16 20
+det 32 rows 0 1 2 4 5 8 9 12 36 37
+det 64 rows 0 1 2 4 5 8 9 36 37 38
+maximum 64 index 4 nodes 5925544 leaves 14120

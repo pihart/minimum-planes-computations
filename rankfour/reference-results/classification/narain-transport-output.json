@@ -1,0 +1,22 @@
+{
+  "positive_determinant_one_metrics_checked": 4,
+  "identities": [
+    "compound compatibility",
+    "explicit inverse reconstruction",
+    "duality congruence",
+    "SL3 block lift",
+    "integral skew-shear lift",
+    "star normalizes exterior SL4"
+  ],
+  "conditional_result": "If the full rank-four local-maxima classification is A4,A4*,D4, the c=3 Narain local maxima are exactly two classes.",
+  "gap_values": [
+    "3/(2*sqrt(5))",
+    "3/4"
+  ],
+  "full_rank_four_necessity": "not_checked_by_this_module",
+  "classification_dependencies": {
+    "finite_case_ledger": "metric-coverage-output.json",
+    "written_classification": "manuscript theorem thm:rankfour",
+    "general_transport_proof": "manuscript section sec:narain-transport"
+  }
+}

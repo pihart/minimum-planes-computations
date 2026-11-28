@@ -1,0 +1,4807 @@
+[
+  {
+    "key": [
+      656,
+      10,
+      0
+    ],
+    "upper": "1418219497/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      1
+    ],
+    "upper": "1382959043/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      2
+    ],
+    "upper": "1417883413/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      3
+    ],
+    "upper": "284002921/200000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      4
+    ],
+    "upper": "1380550149/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      5
+    ],
+    "upper": "64551201/50000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      6
+    ],
+    "upper": "sqrt(2)",
+    "outcome": "metric_exclusion"
+  },
+  {
+    "key": [
+      656,
+      10,
+      7
+    ],
+    "upper": "sqrt(2)",
+    "outcome": "metric_exclusion"
+  },
+  {
+    "key": [
+      656,
+      10,
+      8
+    ],
+    "upper": "42474619/31250000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      9
+    ],
+    "upper": "1387666377/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      10
+    ],
+    "upper": "709474431/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      11
+    ],
+    "upper": "1420659557/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      12
+    ],
+    "upper": "34568053/25000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      13
+    ],
+    "upper": "sqrt(6)/2",
+    "outcome": "metric_exclusion"
+  },
+  {
+    "key": [
+      656,
+      10,
+      14
+    ],
+    "upper": "715597849/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      15
+    ],
+    "upper": "1403029617/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      16
+    ],
+    "upper": "684799411/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      17
+    ],
+    "upper": "704786569/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      18
+    ],
+    "upper": "1384958439/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      19
+    ],
+    "upper": "138294877/100000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      20
+    ],
+    "upper": "70897967/50000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      21
+    ],
+    "upper": "690998111/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      22
+    ],
+    "upper": "348434393/250000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      23
+    ],
+    "upper": "1408922189/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      24
+    ],
+    "upper": "347296769/250000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      25
+    ],
+    "upper": "1389056307/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      26
+    ],
+    "upper": "1421249379/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      27
+    ],
+    "upper": "1/sqrt(4 - 2*sqrt(3))",
+    "outcome": "metric_exclusion"
+  },
+  {
+    "key": [
+      656,
+      10,
+      28
+    ],
+    "upper": "694137099/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      29
+    ],
+    "upper": "89529237/62500000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      30
+    ],
+    "upper": "1/sqrt(4 - 2*sqrt(3))",
+    "outcome": "metric_exclusion"
+  },
+  {
+    "key": [
+      656,
+      10,
+      31
+    ],
+    "upper": "701862071/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      32
+    ],
+    "upper": "170668061/125000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      33
+    ],
+    "upper": "709997073/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      34
+    ],
+    "upper": "1312880029/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      35
+    ],
+    "upper": "284406653/200000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      36
+    ],
+    "upper": "1388294823/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      37
+    ],
+    "upper": "357805351/250000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      38
+    ],
+    "upper": "695291053/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      39
+    ],
+    "upper": "1409743787/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      40
+    ],
+    "upper": "704861629/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      41
+    ],
+    "upper": "716186531/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      42
+    ],
+    "upper": "710147899/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      43
+    ],
+    "upper": "1371360309/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      44
+    ],
+    "upper": "87903589/62500000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      45
+    ],
+    "upper": "1387666563/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      46
+    ],
+    "upper": "1431317223/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      47
+    ],
+    "upper": "1392788517/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      48
+    ],
+    "upper": "sqrt(2)",
+    "outcome": "metric_exclusion"
+  },
+  {
+    "key": [
+      656,
+      10,
+      49
+    ],
+    "upper": "1387665457/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      50
+    ],
+    "upper": "1431232731/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      51
+    ],
+    "upper": "715664189/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      52
+    ],
+    "upper": "1420305927/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      53
+    ],
+    "upper": "173491687/125000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      54
+    ],
+    "upper": "704423477/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      55
+    ],
+    "upper": "1402376649/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      56
+    ],
+    "upper": "sqrt(2)",
+    "outcome": "metric_exclusion"
+  },
+  {
+    "key": [
+      656,
+      10,
+      57
+    ],
+    "upper": "1285739171/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      58
+    ],
+    "upper": "709472149/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      59
+    ],
+    "upper": "710334797/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      60
+    ],
+    "upper": "284131939/200000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      61
+    ],
+    "upper": "1432389797/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      62
+    ],
+    "upper": "710330199/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      63
+    ],
+    "upper": "87016291/62500000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      64
+    ],
+    "upper": "16137801/12500000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      65
+    ],
+    "upper": "1434308543/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      66
+    ],
+    "upper": "286861891/200000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      67
+    ],
+    "upper": "22192149/15625000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      68
+    ],
+    "upper": "178160969/125000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      69
+    ],
+    "upper": "1418815151/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      70
+    ],
+    "upper": "1393878011/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      71
+    ],
+    "upper": "695077927/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      72
+    ],
+    "upper": "55318387/40000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      73
+    ],
+    "upper": "57249301/40000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      74
+    ],
+    "upper": "358093621/250000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      75
+    ],
+    "upper": "88482359/62500000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      76
+    ],
+    "upper": "57011941/40000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      77
+    ],
+    "upper": "177753049/125000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      78
+    ],
+    "upper": "710007099/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      79
+    ],
+    "upper": "715869627/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      80
+    ],
+    "upper": "1426145677/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      81
+    ],
+    "upper": "281097377/200000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      82
+    ],
+    "upper": "1380473863/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      83
+    ],
+    "upper": "1/sqrt(4 - 2*sqrt(3))",
+    "outcome": "metric_exclusion"
+  },
+  {
+    "key": [
+      656,
+      10,
+      84
+    ],
+    "upper": "1390175341/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      85
+    ],
+    "upper": "710153877/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      86
+    ],
+    "upper": "sqrt(2)",
+    "outcome": "metric_exclusion"
+  },
+  {
+    "key": [
+      656,
+      10,
+      87
+    ],
+    "upper": "35043311/25000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      88
+    ],
+    "upper": "1375251357/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      89
+    ],
+    "upper": "178169273/125000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      90
+    ],
+    "upper": "1432228533/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      91
+    ],
+    "upper": "353932313/250000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      92
+    ],
+    "upper": "286493333/200000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      93
+    ],
+    "upper": "1402375297/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      94
+    ],
+    "upper": "1426140137/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      95
+    ],
+    "upper": "1408943423/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      96
+    ],
+    "upper": "1431318897/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      97
+    ],
+    "upper": "11270777/8000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      98
+    ],
+    "upper": "87590499/62500000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      99
+    ],
+    "upper": "348470667/250000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      100
+    ],
+    "upper": "695953399/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      101
+    ],
+    "upper": "350759773/250000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      102
+    ],
+    "upper": "88390361/62500000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      103
+    ],
+    "upper": "87918817/62500000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      104
+    ],
+    "upper": "1432239509/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      105
+    ],
+    "upper": "358577279/250000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      106
+    ],
+    "upper": "1407794863/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      107
+    ],
+    "upper": "1432477443/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      108
+    ],
+    "upper": "1429096073/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      109
+    ],
+    "upper": "1403426369/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      110
+    ],
+    "upper": "1434118569/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      111
+    ],
+    "upper": "1434308679/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      112
+    ],
+    "upper": "1434308457/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      113
+    ],
+    "upper": "71715453/50000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      114
+    ],
+    "upper": "358059779/250000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      115
+    ],
+    "upper": "1425352711/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      116
+    ],
+    "upper": "717155333/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      10,
+      117
+    ],
+    "upper": "3*sqrt(5)/5",
+    "outcome": "survivor"
+  },
+  {
+    "key": [
+      656,
+      11,
+      0
+    ],
+    "upper": "357932281/250000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      1
+    ],
+    "upper": "712666617/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      2
+    ],
+    "upper": "179057137/125000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      3
+    ],
+    "upper": "710001391/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      4
+    ],
+    "upper": "1422034177/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      5
+    ],
+    "upper": "89523443/62500000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      6
+    ],
+    "upper": "139387683/100000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      7
+    ],
+    "upper": "172869747/125000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      8
+    ],
+    "upper": "716578371/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      9
+    ],
+    "upper": "1401711943/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      10
+    ],
+    "upper": "348197297/250000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      11
+    ],
+    "upper": "348469227/250000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      12
+    ],
+    "upper": "1427221857/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      13
+    ],
+    "upper": "1418935273/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      14
+    ],
+    "upper": "1420659589/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      15
+    ],
+    "upper": "1431739263/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      16
+    ],
+    "upper": "1432378433/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      17
+    ],
+    "upper": "278447861/200000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      18
+    ],
+    "upper": "sqrt(2)",
+    "outcome": "metric_exclusion"
+  },
+  {
+    "key": [
+      656,
+      11,
+      19
+    ],
+    "upper": "1291024103/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      20
+    ],
+    "upper": "69529083/50000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      21
+    ],
+    "upper": "715859849/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      22
+    ],
+    "upper": "350757833/250000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      23
+    ],
+    "upper": "687617079/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      24
+    ],
+    "upper": "139386791/100000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      25
+    ],
+    "upper": "346916619/250000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      26
+    ],
+    "upper": "351614253/250000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      27
+    ],
+    "upper": "281784219/200000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      28
+    ],
+    "upper": "1432467273/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      29
+    ],
+    "upper": "sqrt(2)",
+    "outcome": "metric_exclusion"
+  },
+  {
+    "key": [
+      656,
+      11,
+      30
+    ],
+    "upper": "284134033/200000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      31
+    ],
+    "upper": "1434308629/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      32
+    ],
+    "upper": "1431211731/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      33
+    ],
+    "upper": "178914771/125000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      34
+    ],
+    "upper": "sqrt(2)",
+    "outcome": "metric_exclusion"
+  },
+  {
+    "key": [
+      656,
+      11,
+      35
+    ],
+    "upper": "351943707/250000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      36
+    ],
+    "upper": "1420286833/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      37
+    ],
+    "upper": "704413793/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      38
+    ],
+    "upper": "22364519/15625000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      39
+    ],
+    "upper": "358284219/250000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      40
+    ],
+    "upper": "1392788247/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      41
+    ],
+    "upper": "57307931/40000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      42
+    ],
+    "upper": "716208663/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      43
+    ],
+    "upper": "707121741/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      44
+    ],
+    "upper": "88057659/62500000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      45
+    ],
+    "upper": "356319449/250000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      46
+    ],
+    "upper": "711017839/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      47
+    ],
+    "upper": "86884689/62500000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      48
+    ],
+    "upper": "350589519/250000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      49
+    ],
+    "upper": "1403703011/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      50
+    ],
+    "upper": "285229641/200000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      51
+    ],
+    "upper": "286493019/200000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      52
+    ],
+    "upper": "1/sqrt(4 - 2*sqrt(3))",
+    "outcome": "metric_exclusion"
+  },
+  {
+    "key": [
+      656,
+      11,
+      53
+    ],
+    "upper": "1403723847/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      54
+    ],
+    "upper": "358545103/250000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      55
+    ],
+    "upper": "1388274229/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      56
+    ],
+    "upper": "89529107/62500000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      57
+    ],
+    "upper": "1422014319/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      58
+    ],
+    "upper": "357271397/250000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      59
+    ],
+    "upper": "1434188951/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      60
+    ],
+    "upper": "717155239/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      61
+    ],
+    "upper": "1431318387/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      62
+    ],
+    "upper": "1434291277/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      63
+    ],
+    "upper": "179286061/125000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      64
+    ],
+    "upper": "1438388643/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      65
+    ],
+    "upper": "11191153/7812500",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      66
+    ],
+    "upper": "1434120019/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      67
+    ],
+    "upper": "1434189773/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      68
+    ],
+    "upper": "1432457413/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      69
+    ],
+    "upper": "714584841/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      70
+    ],
+    "upper": "281788361/200000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      71
+    ],
+    "upper": "143222807/100000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      72
+    ],
+    "upper": "sqrt(2)",
+    "outcome": "metric_exclusion"
+  },
+  {
+    "key": [
+      656,
+      11,
+      73
+    ],
+    "upper": "1392788159/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      74
+    ],
+    "upper": "sqrt(2)",
+    "outcome": "metric_exclusion"
+  },
+  {
+    "key": [
+      656,
+      11,
+      75
+    ],
+    "upper": "14142643/10000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      76
+    ],
+    "upper": "1434309269/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      77
+    ],
+    "upper": "355167397/250000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      78
+    ],
+    "upper": "710329553/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      79
+    ],
+    "upper": "1434308631/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      80
+    ],
+    "upper": "1429152229/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      81
+    ],
+    "upper": "28581723/20000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      82
+    ],
+    "upper": "703887337/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      83
+    ],
+    "upper": "87117331/62500000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      84
+    ],
+    "upper": "1431738547/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      85
+    ],
+    "upper": "716228823/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      86
+    ],
+    "upper": "89349197/62500000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      87
+    ],
+    "upper": "143246727/100000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      88
+    ],
+    "upper": "702743601/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      89
+    ],
+    "upper": "175974291/125000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      90
+    ],
+    "upper": "716239031/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      91
+    ],
+    "upper": "286861781/200000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      92
+    ],
+    "upper": "282852693/200000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      93
+    ],
+    "upper": "706904971/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      94
+    ],
+    "upper": "1406700421/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      95
+    ],
+    "upper": "1434309731/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      11,
+      96
+    ],
+    "upper": "17928857/12500000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      12,
+      0
+    ],
+    "upper": "717144221/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      12,
+      1
+    ],
+    "upper": "1431729603/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      12,
+      2
+    ],
+    "upper": "716578203/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      12,
+      3
+    ],
+    "upper": "1434288281/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      12,
+      4
+    ],
+    "upper": "89571651/62500000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      12,
+      5
+    ],
+    "upper": "1432467431/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      12,
+      6
+    ],
+    "upper": "717085157/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      12,
+      7
+    ],
+    "upper": "716233803/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      12,
+      8
+    ],
+    "upper": "278775401/200000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      12,
+      9
+    ],
+    "upper": "1434298757/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      12,
+      10
+    ],
+    "upper": "43992971/31250000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      12,
+      11
+    ],
+    "upper": "sqrt(2)",
+    "outcome": "metric_exclusion"
+  },
+  {
+    "key": [
+      656,
+      12,
+      12
+    ],
+    "upper": "1392788941/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      12,
+      13
+    ],
+    "upper": "1434299109/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      12,
+      14
+    ],
+    "upper": "1420661997/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      12,
+      15
+    ],
+    "upper": "sqrt(2)",
+    "outcome": "metric_exclusion"
+  },
+  {
+    "key": [
+      656,
+      12,
+      16
+    ],
+    "upper": "71714027/50000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      12,
+      17
+    ],
+    "upper": "sqrt(2)",
+    "outcome": "metric_exclusion"
+  },
+  {
+    "key": [
+      656,
+      12,
+      18
+    ],
+    "upper": "56356923/40000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      12,
+      19
+    ],
+    "upper": "sqrt(2)",
+    "outcome": "metric_exclusion"
+  },
+  {
+    "key": [
+      656,
+      12,
+      20
+    ],
+    "upper": "141424369/100000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      12,
+      21
+    ],
+    "upper": "1429150113/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      12,
+      22
+    ],
+    "upper": "56570531/40000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      12,
+      23
+    ],
+    "upper": "716353247/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      12,
+      24
+    ],
+    "upper": "1434288523/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      12,
+      25
+    ],
+    "upper": "716234059/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      12,
+      26
+    ],
+    "upper": "141424599/100000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      12,
+      27
+    ],
+    "upper": "1403706731/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      12,
+      28
+    ],
+    "upper": "22409053/15625000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      12,
+      29
+    ],
+    "upper": "89643661/62500000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      12,
+      30
+    ],
+    "upper": "1434288327/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      12,
+      31
+    ],
+    "upper": "sqrt(2)",
+    "outcome": "metric_exclusion"
+  },
+  {
+    "key": [
+      656,
+      12,
+      32
+    ],
+    "upper": "sqrt(2)",
+    "outcome": "metric_exclusion"
+  },
+  {
+    "key": [
+      656,
+      12,
+      33
+    ],
+    "upper": "717154387/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      13,
+      0
+    ],
+    "upper": "1434289437/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      13,
+      1
+    ],
+    "upper": "1434298437/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      13,
+      2
+    ],
+    "upper": "sqrt(2)",
+    "outcome": "metric_exclusion"
+  },
+  {
+    "key": [
+      656,
+      13,
+      3
+    ],
+    "upper": "353565897/250000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      656,
+      13,
+      4
+    ],
+    "upper": "358574569/250000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      0
+    ],
+    "upper": "178966011/125000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      1
+    ],
+    "upper": "716189387/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      2
+    ],
+    "upper": "174065357/125000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      3
+    ],
+    "upper": "89482443/62500000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      4
+    ],
+    "upper": "694270319/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      5
+    ],
+    "upper": "348469279/250000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      6
+    ],
+    "upper": "sqrt(2)",
+    "outcome": "metric_exclusion"
+  },
+  {
+    "key": [
+      657,
+      10,
+      7
+    ],
+    "upper": "44764283/31250000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      8
+    ],
+    "upper": "715864693/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      9
+    ],
+    "upper": "139387963/100000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      10
+    ],
+    "upper": "716191939/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      11
+    ],
+    "upper": "357932121/250000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      12
+    ],
+    "upper": "350592007/250000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      13
+    ],
+    "upper": "696124777/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      14
+    ],
+    "upper": "1432219839/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      15
+    ],
+    "upper": "716208059/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      16
+    ],
+    "upper": "898991/625000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      17
+    ],
+    "upper": "358116889/250000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      18
+    ],
+    "upper": "1388283473/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      19
+    ],
+    "upper": "716231479/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      20
+    ],
+    "upper": "89631813/62500000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      21
+    ],
+    "upper": "717089439/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      22
+    ],
+    "upper": "174029939/125000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      23
+    ],
+    "upper": "1429157701/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      24
+    ],
+    "upper": "278557879/200000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      25
+    ],
+    "upper": "350925511/250000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      26
+    ],
+    "upper": "56880919/40000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      27
+    ],
+    "upper": "1432706749/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      28
+    ],
+    "upper": "701515721/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      29
+    ],
+    "upper": "696394657/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      30
+    ],
+    "upper": "358104109/250000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      31
+    ],
+    "upper": "57252751/40000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      32
+    ],
+    "upper": "1408837669/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      33
+    ],
+    "upper": "353563049/250000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      34
+    ],
+    "upper": "278775557/200000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      35
+    ],
+    "upper": "71611889/50000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      36
+    ],
+    "upper": "1434118923/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      37
+    ],
+    "upper": "3/2",
+    "quartet": [
+      2,
+      4,
+      6,
+      9
+    ],
+    "charpoly": [
+      1,
+      0,
+      -6,
+      -8,
+      -3
+    ],
+    "outcome": "trace_equality"
+  },
+  {
+    "key": [
+      657,
+      10,
+      38
+    ],
+    "upper": "3/2",
+    "quartet": [
+      2,
+      4,
+      6,
+      9
+    ],
+    "charpoly": [
+      1,
+      0,
+      -6,
+      -8,
+      -3
+    ],
+    "outcome": "trace_equality"
+  },
+  {
+    "key": [
+      657,
+      10,
+      39
+    ],
+    "upper": "3/2",
+    "quartet": [
+      2,
+      4,
+      6,
+      9
+    ],
+    "charpoly": [
+      1,
+      0,
+      -6,
+      -8,
+      -3
+    ],
+    "outcome": "trace_equality"
+  },
+  {
+    "key": [
+      657,
+      10,
+      40
+    ],
+    "upper": "3/2",
+    "quartet": [
+      2,
+      4,
+      6,
+      9
+    ],
+    "charpoly": [
+      1,
+      0,
+      -6,
+      -8,
+      -3
+    ],
+    "outcome": "trace_equality"
+  },
+  {
+    "key": [
+      657,
+      10,
+      41
+    ],
+    "upper": "1432466793/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      42
+    ],
+    "upper": "1432467521/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      43
+    ],
+    "upper": "1419692349/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      44
+    ],
+    "upper": "sqrt(2)",
+    "outcome": "metric_exclusion"
+  },
+  {
+    "key": [
+      657,
+      10,
+      45
+    ],
+    "upper": "88363747/62500000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      46
+    ],
+    "upper": "1406700697/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      47
+    ],
+    "upper": "1411274367/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      48
+    ],
+    "upper": "3/2",
+    "quartet": [
+      3,
+      4,
+      7,
+      9
+    ],
+    "charpoly": [
+      1,
+      0,
+      -6,
+      -8,
+      -3
+    ],
+    "outcome": "trace_equality"
+  },
+  {
+    "key": [
+      657,
+      10,
+      49
+    ],
+    "upper": "sqrt(2)",
+    "outcome": "metric_exclusion"
+  },
+  {
+    "key": [
+      657,
+      10,
+      50
+    ],
+    "upper": "3/2",
+    "quartet": [
+      0,
+      7,
+      8,
+      9
+    ],
+    "charpoly": [
+      1,
+      0,
+      -6,
+      8,
+      -3
+    ],
+    "outcome": "trace_equality"
+  },
+  {
+    "key": [
+      657,
+      10,
+      51
+    ],
+    "upper": "353797103/250000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      52
+    ],
+    "upper": "1407785593/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      53
+    ],
+    "upper": "1392558917/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      54
+    ],
+    "upper": "143314757/100000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      55
+    ],
+    "upper": "696943181/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      56
+    ],
+    "upper": "89200807/62500000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      57
+    ],
+    "upper": "1432378809/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      58
+    ],
+    "upper": "1406448081/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      59
+    ],
+    "upper": "178902597/125000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      60
+    ],
+    "upper": "177499491/125000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      61
+    ],
+    "upper": "1425323321/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      62
+    ],
+    "upper": "171905261/125000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      63
+    ],
+    "upper": "1422034253/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      64
+    ],
+    "upper": "1431319401/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      65
+    ],
+    "upper": "1431729893/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      66
+    ],
+    "upper": "357932201/250000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      67
+    ],
+    "upper": "8952921/6250000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      68
+    ],
+    "upper": "86912111/62500000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      69
+    ],
+    "upper": "1403042197/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      70
+    ],
+    "upper": "sqrt(2)",
+    "outcome": "metric_exclusion"
+  },
+  {
+    "key": [
+      657,
+      10,
+      71
+    ],
+    "upper": "703902557/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      72
+    ],
+    "upper": "1431318657/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      73
+    ],
+    "upper": "1429086487/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      74
+    ],
+    "upper": "1427219433/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      75
+    ],
+    "upper": "177754171/125000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      76
+    ],
+    "upper": "1422023051/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      77
+    ],
+    "upper": "1418927057/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      78
+    ],
+    "upper": "1425268931/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      79
+    ],
+    "upper": "716353993/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      80
+    ],
+    "upper": "179143357/125000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      81
+    ],
+    "upper": "1415210143/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      82
+    ],
+    "upper": "716234163/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      83
+    ],
+    "upper": "1431739811/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      84
+    ],
+    "upper": "179058443/125000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      85
+    ],
+    "upper": "1432418713/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      86
+    ],
+    "upper": "1433156393/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      87
+    ],
+    "upper": "284133777/200000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      88
+    ],
+    "upper": "1382968013/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      89
+    ],
+    "upper": "56068479/40000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      90
+    ],
+    "upper": "714581017/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      91
+    ],
+    "upper": "696953411/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      92
+    ],
+    "upper": "143838729/100000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      93
+    ],
+    "upper": "174235881/125000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      94
+    ],
+    "upper": "178914711/125000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      95
+    ],
+    "upper": "1431738827/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      96
+    ],
+    "upper": "34846923/25000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      97
+    ],
+    "upper": "352233103/250000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      98
+    ],
+    "upper": "5682679/4000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      99
+    ],
+    "upper": "1429084689/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      100
+    ],
+    "upper": "178967541/125000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      101
+    ],
+    "upper": "1434179853/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      10,
+      102
+    ],
+    "upper": "358579607/250000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      11,
+      0
+    ],
+    "upper": "1434183993/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      11,
+      1
+    ],
+    "upper": "88449291/62500000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      11,
+      2
+    ],
+    "upper": "1434288223/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      11,
+      3
+    ],
+    "upper": "1434289797/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      11,
+      4
+    ],
+    "upper": "sqrt(2)",
+    "outcome": "metric_exclusion"
+  },
+  {
+    "key": [
+      657,
+      11,
+      5
+    ],
+    "upper": "1434178657/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      11,
+      6
+    ],
+    "upper": "sqrt(2)",
+    "outcome": "metric_exclusion"
+  },
+  {
+    "key": [
+      657,
+      11,
+      7
+    ],
+    "upper": "1432707057/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      11,
+      8
+    ],
+    "upper": "1432219397/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      11,
+      9
+    ],
+    "upper": "1434298257/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      11,
+      10
+    ],
+    "upper": "sqrt(2)",
+    "outcome": "metric_exclusion"
+  },
+  {
+    "key": [
+      657,
+      11,
+      11
+    ],
+    "upper": "1414253533/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      11,
+      12
+    ],
+    "upper": "3/2",
+    "quartet": [
+      2,
+      4,
+      6,
+      10
+    ],
+    "charpoly": [
+      1,
+      0,
+      -6,
+      -8,
+      -3
+    ],
+    "outcome": "trace_equality"
+  },
+  {
+    "key": [
+      657,
+      11,
+      13
+    ],
+    "upper": "3/2",
+    "quartet": [
+      2,
+      4,
+      6,
+      10
+    ],
+    "charpoly": [
+      1,
+      0,
+      -6,
+      -8,
+      -3
+    ],
+    "outcome": "trace_equality"
+  },
+  {
+    "key": [
+      657,
+      11,
+      14
+    ],
+    "upper": "283037759/200000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      11,
+      15
+    ],
+    "upper": "sqrt(2)",
+    "outcome": "metric_exclusion"
+  },
+  {
+    "key": [
+      657,
+      11,
+      16
+    ],
+    "upper": "358574723/250000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      11,
+      17
+    ],
+    "upper": "715864933/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      11,
+      18
+    ],
+    "upper": "28662927/20000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      11,
+      19
+    ],
+    "upper": "1433156529/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      11,
+      20
+    ],
+    "upper": "1432467569/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      11,
+      21
+    ],
+    "upper": "286857587/200000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      11,
+      22
+    ],
+    "upper": "286859547/200000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      11,
+      23
+    ],
+    "upper": "358176657/250000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      11,
+      24
+    ],
+    "upper": "1434298823/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      11,
+      25
+    ],
+    "upper": "696943571/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      657,
+      12,
+      0
+    ],
+    "upper": "286857837/200000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      659,
+      10,
+      0
+    ],
+    "upper": "22022/15625",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      659,
+      10,
+      2
+    ],
+    "upper": "sqrt(2)",
+    "outcome": "metric_exclusion"
+  },
+  {
+    "key": [
+      659,
+      10,
+      3
+    ],
+    "upper": "71857/50000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      659,
+      10,
+      5
+    ],
+    "upper": "sqrt(2)",
+    "outcome": "metric_exclusion"
+  },
+  {
+    "key": [
+      659,
+      10,
+      7
+    ],
+    "upper": "71857/50000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      659,
+      10,
+      8
+    ],
+    "upper": "71863/50000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      659,
+      10,
+      28
+    ],
+    "upper": "1434541/1000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      659,
+      10,
+      32
+    ],
+    "upper": "71863/50000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      659,
+      10,
+      35
+    ],
+    "upper": "1417213/1000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      659,
+      10,
+      36
+    ],
+    "upper": "718629/500000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      659,
+      10,
+      37
+    ],
+    "upper": "1435187/1000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      659,
+      10,
+      40
+    ],
+    "upper": "717833/500000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      662,
+      10,
+      0
+    ],
+    "upper": "1434289231/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      662,
+      10,
+      1
+    ],
+    "upper": "143428903/100000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      662,
+      10,
+      2
+    ],
+    "upper": "1415197893/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      662,
+      10,
+      3
+    ],
+    "upper": "707599049/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      662,
+      10,
+      4
+    ],
+    "upper": "1434289061/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      662,
+      10,
+      5
+    ],
+    "upper": "717145323/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      662,
+      10,
+      6
+    ],
+    "upper": "1434288847/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      662,
+      10,
+      7
+    ],
+    "upper": "1415198611/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      662,
+      10,
+      8
+    ],
+    "upper": "1415197829/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      662,
+      10,
+      9
+    ],
+    "upper": "717144543/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      662,
+      10,
+      10
+    ],
+    "upper": "1434289229/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      662,
+      10,
+      11
+    ],
+    "upper": "1434289247/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      691,
+      10,
+      0
+    ],
+    "upper": "3/2",
+    "quartet": [
+      1,
+      4,
+      6,
+      9
+    ],
+    "charpoly": [
+      1,
+      0,
+      -6,
+      8,
+      -3
+    ],
+    "outcome": "trace_equality"
+  },
+  {
+    "key": [
+      691,
+      10,
+      1
+    ],
+    "upper": "3/2",
+    "quartet": [
+      0,
+      5,
+      8,
+      9
+    ],
+    "charpoly": [
+      1,
+      0,
+      -6,
+      8,
+      -3
+    ],
+    "outcome": "trace_equality"
+  },
+  {
+    "key": [
+      691,
+      10,
+      2
+    ],
+    "upper": "3/2",
+    "quartet": [
+      2,
+      3,
+      7,
+      9
+    ],
+    "charpoly": [
+      1,
+      0,
+      -6,
+      8,
+      -3
+    ],
+    "outcome": "trace_equality"
+  },
+  {
+    "key": [
+      691,
+      10,
+      3
+    ],
+    "upper": "3/2",
+    "quartet": [
+      1,
+      4,
+      6,
+      8
+    ],
+    "charpoly": [
+      1,
+      0,
+      -6,
+      8,
+      -3
+    ],
+    "outcome": "trace_equality"
+  },
+  {
+    "key": [
+      691,
+      10,
+      4
+    ],
+    "upper": "3/2",
+    "quartet": [
+      2,
+      3,
+      7,
+      9
+    ],
+    "charpoly": [
+      1,
+      0,
+      -6,
+      8,
+      -3
+    ],
+    "outcome": "trace_equality"
+  },
+  {
+    "key": [
+      691,
+      10,
+      5
+    ],
+    "upper": "3/2",
+    "quartet": [
+      1,
+      4,
+      6,
+      8
+    ],
+    "charpoly": [
+      1,
+      0,
+      -6,
+      8,
+      -3
+    ],
+    "outcome": "trace_equality"
+  },
+  {
+    "key": [
+      691,
+      10,
+      6
+    ],
+    "upper": "3/2",
+    "quartet": [
+      0,
+      5,
+      7,
+      8
+    ],
+    "charpoly": [
+      1,
+      0,
+      -6,
+      8,
+      -3
+    ],
+    "outcome": "trace_equality"
+  },
+  {
+    "key": [
+      691,
+      10,
+      7
+    ],
+    "upper": "3/2",
+    "quartet": [
+      1,
+      4,
+      6,
+      7
+    ],
+    "charpoly": [
+      1,
+      0,
+      -6,
+      8,
+      -3
+    ],
+    "outcome": "trace_equality"
+  },
+  {
+    "key": [
+      691,
+      10,
+      8
+    ],
+    "upper": "3/2",
+    "quartet": [
+      0,
+      5,
+      7,
+      9
+    ],
+    "charpoly": [
+      1,
+      0,
+      -6,
+      8,
+      -3
+    ],
+    "outcome": "trace_equality"
+  },
+  {
+    "key": [
+      691,
+      10,
+      9
+    ],
+    "upper": "3/2",
+    "quartet": [
+      2,
+      3,
+      6,
+      9
+    ],
+    "charpoly": [
+      1,
+      0,
+      -6,
+      8,
+      -3
+    ],
+    "outcome": "trace_equality"
+  },
+  {
+    "key": [
+      691,
+      10,
+      10
+    ],
+    "upper": "3/2",
+    "quartet": [
+      2,
+      3,
+      6,
+      9
+    ],
+    "charpoly": [
+      1,
+      0,
+      -6,
+      8,
+      -3
+    ],
+    "outcome": "trace_equality"
+  },
+  {
+    "key": [
+      691,
+      10,
+      11
+    ],
+    "upper": "3/2",
+    "quartet": [
+      0,
+      5,
+      6,
+      8
+    ],
+    "charpoly": [
+      1,
+      0,
+      -6,
+      8,
+      -3
+    ],
+    "outcome": "trace_equality"
+  },
+  {
+    "key": [
+      5905,
+      10,
+      0
+    ],
+    "upper": "2806032889/2000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      10,
+      1
+    ],
+    "upper": "696259039/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      10,
+      2
+    ],
+    "upper": "5539812451/4000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      10,
+      3
+    ],
+    "upper": "2868548949/2000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      10,
+      4
+    ],
+    "upper": "5678634167/4000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      10,
+      5
+    ],
+    "upper": "5631040739/4000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      10,
+      6
+    ],
+    "upper": "sqrt(2)",
+    "outcome": "metric_exclusion"
+  },
+  {
+    "key": [
+      5905,
+      10,
+      7
+    ],
+    "upper": "5728819383/4000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      10,
+      8
+    ],
+    "upper": "2806033049/2000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      10,
+      9
+    ],
+    "upper": "5660736871/4000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      10,
+      10
+    ],
+    "upper": "5570076033/4000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      10,
+      11
+    ],
+    "upper": "5575450149/4000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      10,
+      12
+    ],
+    "upper": "1393863017/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      10,
+      13
+    ],
+    "upper": "2864885191/2000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      10,
+      14
+    ],
+    "upper": "2769907033/2000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      10,
+      15
+    ],
+    "upper": "5728823551/4000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      10,
+      16
+    ],
+    "upper": "2*sqrt(78)/13",
+    "outcome": "metric_exclusion"
+  },
+  {
+    "key": [
+      5905,
+      10,
+      17
+    ],
+    "upper": "1/sqrt(4 - 2*sqrt(3))",
+    "outcome": "metric_exclusion"
+  },
+  {
+    "key": [
+      5905,
+      10,
+      18
+    ],
+    "upper": "2761069131/2000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      10,
+      19
+    ],
+    "upper": "1/sqrt(4 - 2*sqrt(3))",
+    "outcome": "metric_exclusion"
+  },
+  {
+    "key": [
+      5905,
+      10,
+      20
+    ],
+    "upper": "1/sqrt(4 - 2*sqrt(3))",
+    "outcome": "metric_exclusion"
+  },
+  {
+    "key": [
+      5905,
+      11,
+      0
+    ],
+    "upper": "286440831/200000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      11,
+      1
+    ],
+    "upper": "5631038989/4000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      11,
+      2
+    ],
+    "upper": "sqrt(2)",
+    "outcome": "metric_exclusion"
+  },
+  {
+    "key": [
+      5905,
+      11,
+      3
+    ],
+    "upper": "5737095043/4000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      11,
+      4
+    ],
+    "upper": "70150817/50000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      11,
+      5
+    ],
+    "upper": "sqrt(2)",
+    "outcome": "metric_exclusion"
+  },
+  {
+    "key": [
+      5905,
+      11,
+      6
+    ],
+    "upper": "5729771213/4000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      11,
+      7
+    ],
+    "upper": "175377207/125000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      11,
+      8
+    ],
+    "upper": "5660743003/4000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      11,
+      9
+    ],
+    "upper": "1114014997/800000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      11,
+      10
+    ],
+    "upper": "2868550039/2000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      11,
+      11
+    ],
+    "upper": "223018163/160000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      11,
+      12
+    ],
+    "upper": "1393864329/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      11,
+      13
+    ],
+    "upper": "2868550263/2000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      11,
+      14
+    ],
+    "upper": "43279781/31250000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      11,
+      15
+    ],
+    "upper": "22714539/16000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      11,
+      16
+    ],
+    "upper": "5631038689/4000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      11,
+      17
+    ],
+    "upper": "sqrt(2)",
+    "outcome": "metric_exclusion"
+  },
+  {
+    "key": [
+      5905,
+      11,
+      18
+    ],
+    "upper": "5729776813/4000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      11,
+      19
+    ],
+    "upper": "5728817979/4000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      11,
+      20
+    ],
+    "upper": "143427573/100000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      11,
+      21
+    ],
+    "upper": "1115090089/800000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      11,
+      22
+    ],
+    "upper": "5575447849/4000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      11,
+      23
+    ],
+    "upper": "5729771081/4000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      11,
+      24
+    ],
+    "upper": "220885371/160000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      11,
+      25
+    ],
+    "upper": "1/sqrt(4 - 2*sqrt(3))",
+    "outcome": "metric_exclusion"
+  },
+  {
+    "key": [
+      5905,
+      12,
+      0
+    ],
+    "upper": "716221317/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      12,
+      1
+    ],
+    "upper": "1145764067/800000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      12,
+      2
+    ],
+    "upper": "sqrt(2)",
+    "outcome": "metric_exclusion"
+  },
+  {
+    "key": [
+      5905,
+      12,
+      3
+    ],
+    "upper": "5631041289/4000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      12,
+      4
+    ],
+    "upper": "sqrt(2)",
+    "outcome": "metric_exclusion"
+  },
+  {
+    "key": [
+      5905,
+      12,
+      5
+    ],
+    "upper": "703880391/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      12,
+      6
+    ],
+    "upper": "sqrt(2)",
+    "outcome": "metric_exclusion"
+  },
+  {
+    "key": [
+      5905,
+      12,
+      7
+    ],
+    "upper": "sqrt(2)",
+    "outcome": "metric_exclusion"
+  },
+  {
+    "key": [
+      5905,
+      12,
+      8
+    ],
+    "upper": "5737099201/4000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      12,
+      9
+    ],
+    "upper": "114741907/80000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      12,
+      10
+    ],
+    "upper": "2868547959/2000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      12,
+      11
+    ],
+    "upper": "350754517/250000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      12,
+      12
+    ],
+    "upper": "2864884991/2000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      12,
+      13
+    ],
+    "upper": "5660731669/4000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      12,
+      14
+    ],
+    "upper": "2868548033/2000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      12,
+      15
+    ],
+    "upper": "5737097479/4000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      12,
+      16
+    ],
+    "upper": "717137293/500000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      12,
+      17
+    ],
+    "upper": "5575454873/4000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      12,
+      18
+    ],
+    "upper": "2787725129/2000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      12,
+      19
+    ],
+    "upper": "sqrt(2)",
+    "outcome": "metric_exclusion"
+  },
+  {
+    "key": [
+      5905,
+      12,
+      20
+    ],
+    "upper": "22919107/16000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      12,
+      21
+    ],
+    "upper": "5575448587/4000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      12,
+      22
+    ],
+    "upper": "1/sqrt(4 - 2*sqrt(3))",
+    "outcome": "metric_exclusion"
+  },
+  {
+    "key": [
+      5905,
+      13,
+      0
+    ],
+    "upper": "1432442731/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      13,
+      1
+    ],
+    "upper": "sqrt(2)",
+    "outcome": "metric_exclusion"
+  },
+  {
+    "key": [
+      5905,
+      13,
+      2
+    ],
+    "upper": "sqrt(2)",
+    "outcome": "metric_exclusion"
+  },
+  {
+    "key": [
+      5905,
+      13,
+      3
+    ],
+    "upper": "1407763071/1000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      13,
+      4
+    ],
+    "upper": "sqrt(2)",
+    "outcome": "metric_exclusion"
+  },
+  {
+    "key": [
+      5905,
+      13,
+      5
+    ],
+    "upper": "sqrt(2)",
+    "outcome": "metric_exclusion"
+  },
+  {
+    "key": [
+      5905,
+      13,
+      6
+    ],
+    "upper": "5737096621/4000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      13,
+      7
+    ],
+    "upper": "5737096613/4000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      13,
+      8
+    ],
+    "upper": "2868552663/2000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      13,
+      9
+    ],
+    "upper": "2868549321/2000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      13,
+      10
+    ],
+    "upper": "2787731181/2000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      14,
+      0
+    ],
+    "upper": "sqrt(2)",
+    "outcome": "metric_exclusion"
+  },
+  {
+    "key": [
+      5905,
+      14,
+      1
+    ],
+    "upper": "sqrt(2)",
+    "outcome": "metric_exclusion"
+  },
+  {
+    "key": [
+      5905,
+      14,
+      2
+    ],
+    "upper": "2868561219/2000000000",
+    "outcome": "strict_gap"
+  },
+  {
+    "key": [
+      5905,
+      15,
+      0
+    ],
+    "upper": "sqrt(2)",
+    "outcome": "metric_exclusion"
+  }
+]

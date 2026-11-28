@@ -1,0 +1,45 @@
+{
+  "status": "complete_exhaustion_and_witness_checks_passed",
+  "python": "3.14.2 (main, Dec  5 2025, 16:49:16) [Clang 17.0.0 (clang-1700.4.4.1)]",
+  "source_sha256": {
+    "search.cpp": "1f17c41d7a00751e78ca451d9bb600bdc50b911fbe5ff044d3513bd8520c0d48",
+    "verify.py": "c883da8008faf88dfe28e722f7cb4cb73e3e56792501c861217dd27c5de37f49",
+    "test_rejection.py": "5e76fb50a82b2aaaff2264bf1440643a7a5cc1f174fa0bb100be7fc8c162b900",
+    "run.py": "c7dc6d7a53e22c9885c104be48556d65947b8a290df8f1a834c83cf2682fb291"
+  },
+  "compiler": "g++-15",
+  "steps": [
+    {
+      "label": "compiler_version",
+      "seconds": 0.26513300000078743,
+      "exit_code": 0
+    },
+    {
+      "label": "compile",
+      "seconds": 1.3594113750004908,
+      "exit_code": 0
+    },
+    {
+      "label": "exhaustive_search",
+      "seconds": 0.5798232080051093,
+      "exit_code": 0
+    },
+    {
+      "label": "independent_witness_check",
+      "seconds": 0.10745250000036322,
+      "exit_code": 0
+    },
+    {
+      "label": "negative_tests",
+      "seconds": 0.10248362499987707,
+      "exit_code": 0
+    }
+  ],
+  "saved_outputs_read": 0,
+  "seconds": 2.41887583299831,
+  "maximum_index": 4,
+  "maximum_ambient_determinant": 64,
+  "prefixes": 5925544,
+  "leaves": 14120,
+  "sources_unchanged": true
+}

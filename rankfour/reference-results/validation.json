@@ -1,0 +1,281 @@
+{
+  "status": "complete_source_regeneration_and_exact_acceptance_passed",
+  "expected_comparison_enabled": false,
+  "expected_files_compared": 0,
+  "source_sha256": {
+    "classification/canonical_basis_check.py": "b6f0db2503f42e712caa79352c7478fe089e557f39dff19d2b92bb90576aa011",
+    "classification/canonical_full_cover_check.py": "14c4471f7ff8d61a3d6633a7a52d6e0009236e37313523fcc89b6f919c37f944",
+    "classification/canonical_pair_exchange_check.py": "dba417aa3859ade303d493c45c6a4322c8eb18811570b99bb54d6efbad79a36d",
+    "classification/canonical_residual_reference.py": "2cfe9c97fcf40be95c9565ea10be6cee8066fee4bee2be522f6144be62287168",
+    "classification/canonical_small_charts_check.py": "8c596c1ca4622d9fab4a10c47fc6158f774bffb760d366fa72e2ae40632a0068",
+    "classification/chart659_pairing_audit.py": "c1d21341321d47617acd06b6478c8060670bb973f49a4b02d8539ae4e5f32326",
+    "classification/chart659_reference_metric_check.py": "ae3ef1e03bead56b3047b494d0b9f2a2ceace80e100edbc583bb85ee0b5c6c87",
+    "classification/chart659_two_sided.py": "6d422e01636e00237d2321bc7cdf6085571e7400be384018a973942014591c28",
+    "classification/config_656_a4_identification.py": "d356a3ec015089321238c91407b43b651034dd23d8d89600b4f3b74598780177",
+    "classification/config_656_singular_six_check.py": "f6791b68d7684618f2158bba92ad3a6ee046775267dbe128a779099a74e006c8",
+    "classification/config_657_saturation.py": "1fa68fcaf5e0cdd7da91abe1361217b5db62fd1ebcdb520298f3f9ac0210f356",
+    "classification/config_662_two_sided_check.py": "5ca3b11a8d30c515aa9b666f000fec07bf75af1ddae2ca92e289a681d44d114a",
+    "classification/config_691_check.py": "201f600777ffd87118be4b099db1094e161b2c1d0330b747b0ba69df476559c7",
+    "classification/config_full_survivors_check.py": "f9c89da7c0ec28ae07ed505a0ffae67ca4cacb91abc293a3afbdfaf54f99a667",
+    "classification/config_triangle_residual_check.py": "5b912df86cfbbc5d473091eb36939b678d7e822af7d6fd3819a6d9821bcf9c8a",
+    "classification/full_cover_two_sided.py": "a69ad8199c75ae2378e1a32cd152ca667dc043fc9cf15bfe07c810d7b0f148f5",
+    "classification/index_one_equality_check.py": "0fe1cfbec7d8cd07ae05a9d6ed2da7ec7ab6ede1018e9894ee33e5958a335b50",
+    "classification/index_one_relaxation_check.py": "7fe34dcd33ea4d418e360966e3864f0cb2660d48061e00802d5c37d62d16161e",
+    "classification/index_two_residual_check.py": "36f9456508998e38268c5b5d3b3e1edc472064ed56fc44a887fac582d4c6baf4",
+    "classification/metric_coverage_check.py": "ee6f6b7c4bdcaa9bdc6bc6d7d313e8d521da3ac3ede155971003c287870ac5d5",
+    "classification/narain_transport_check.py": "8b243dcb03403d132fddd2207b18559297cb3a157e1ae15b4c97838c235a0779",
+    "classification/six_basis_check.py": "3f9e9c256e795f2e490230c73e4c1946ee3b98d3961c2b59a2dc7503881b5db5",
+    "classification/triangle_full_cover.py": "593bc9aafa956805d2d2d1192f04dc0fe3c806e67bdf9bc31518f05ea24e67e9",
+    "classification/triangle_metric_check.py": "95b796184de0afd1e8e53b9c52f62f84ab2fa37e674fa431966e11627b9addc8",
+    "classification/triangle_root_only_check.py": "7d6961d6780999ae5c7a3e5367451d6113bc0d45350ebc17e9a1249d1aa1bc8e",
+    "classification/weighted_basis_check.py": "8e0dc707734ce521b9f618db965b034d804719026061c69da9797ca3079eb9e6",
+    "run.py": "250d8e62e4c99d5b905c6922f5f82c1eff215116278b14f68a1d0fa2fbb327f6",
+    "selected_eight/check_binary_quadric.py": "7a956657810b1fcec2feceeade37085a7ca950a5fd4bdcec860769c91b0976be",
+    "selected_eight/check_d4.py": "3be5749c4312b16a1f0b05c14b8a82b288c7d9b0fdb5e75e8f6e7b1899228877",
+    "selected_eight/check_four_circuit.py": "ce21e3c673bc73f9d564abb529efba0ba583bf9c121cfcc285b75cdf579312db",
+    "selected_eight/check_type36.py": "29e640d2489001572a1e28fac49ae91bbf18b15162a5a283fd36ab9519081b1c",
+    "selected_eight/check_type7.py": "652131f56909d321c3ad586efd48b259828de5be83488f41c16b728524bd15fc",
+    "selected_eight/nuclear_certificates.py": "6464e4bf762f82837088501ae974dbca04f7651bf3f74f2cea033945d0061e54",
+    "selected_eight/signed_scan.py": "3e70b93a51048e9c716d90c5574dfebb2913cb11feb3b3c4756f8846a72f175a",
+    "selected_eight/weighted_certificates.py": "52046dcbdc35f9e27e171b9d7149c1a84f80ad4271c26ad9511b046f1d83595c",
+    "selected_eight/weighted_scan.py": "6045d34364d14a7e285c9517196a9ab259b082d85f81246df48621dc51ebdaa8",
+    "stages.json": "bea44a11650e065296a7be8cf8c57d92859d2fb56bb497dacc4a13eb005992c6"
+  },
+  "expected_sha256": {},
+  "source_snapshot_verified_unchanged": true,
+  "python_version": "3.14.2",
+  "packages": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "sympy": "1.14.0",
+    "mpmath": "1.3.0"
+  },
+  "stages": [
+    {
+      "family": "selected_eight",
+      "script": "check_binary_quadric.py",
+      "generation_and_acceptance_seconds": 4.950717542000348
+    },
+    {
+      "family": "selected_eight",
+      "script": "signed_scan.py",
+      "generation_and_acceptance_seconds": 1.4531223340018187
+    },
+    {
+      "family": "selected_eight",
+      "script": "nuclear_certificates.py",
+      "generation_and_acceptance_seconds": 0.611763749999227
+    },
+    {
+      "family": "selected_eight",
+      "script": "weighted_scan.py",
+      "generation_and_acceptance_seconds": 1.6401797080034157
+    },
+    {
+      "family": "selected_eight",
+      "script": "weighted_certificates.py",
+      "generation_and_acceptance_seconds": 0.22655362500518095
+    },
+    {
+      "family": "selected_eight",
+      "script": "check_four_circuit.py",
+      "generation_and_acceptance_seconds": 0.12719229200592963
+    },
+    {
+      "family": "selected_eight",
+      "script": "check_type7.py",
+      "generation_and_acceptance_seconds": 0.10697258300206158
+    },
+    {
+      "family": "selected_eight",
+      "script": "check_type36.py",
+      "generation_and_acceptance_seconds": 0.10550583300209837
+    },
+    {
+      "family": "selected_eight",
+      "script": "check_d4.py",
+      "generation_and_acceptance_seconds": 0.13918954099790426
+    },
+    {
+      "family": "classification",
+      "script": "six_basis_check.py",
+      "generation_and_acceptance_seconds": 0.878923209005734
+    },
+    {
+      "family": "classification",
+      "script": "weighted_basis_check.py",
+      "generation_and_acceptance_seconds": 12.464022041000135
+    },
+    {
+      "family": "classification",
+      "script": "index_two_residual_check.py",
+      "generation_and_acceptance_seconds": 0.6749955420018523
+    },
+    {
+      "family": "classification",
+      "script": "index_one_relaxation_check.py",
+      "generation_and_acceptance_seconds": 6.27540004200273
+    },
+    {
+      "family": "classification",
+      "script": "canonical_basis_check.py",
+      "generation_and_acceptance_seconds": 0.40721649999613874
+    },
+    {
+      "family": "classification",
+      "script": "index_one_equality_check.py",
+      "generation_and_acceptance_seconds": 1.2955729590030387
+    },
+    {
+      "family": "classification",
+      "script": "canonical_small_charts_check.py",
+      "generation_and_acceptance_seconds": 0.8983395830000518
+    },
+    {
+      "family": "classification",
+      "script": "canonical_pair_exchange_check.py",
+      "generation_and_acceptance_seconds": 0.9790242090020911
+    },
+    {
+      "family": "classification",
+      "script": "config_691_check.py",
+      "generation_and_acceptance_seconds": 0.7070587079942925
+    },
+    {
+      "family": "classification",
+      "script": "config_662_two_sided_check.py",
+      "generation_and_acceptance_seconds": 1.339666459003638
+    },
+    {
+      "family": "classification",
+      "script": "triangle_metric_check.py",
+      "generation_and_acceptance_seconds": 0.8057063749947702
+    },
+    {
+      "family": "classification",
+      "script": "triangle_root_only_check.py",
+      "generation_and_acceptance_seconds": 0.5253735419973964
+    },
+    {
+      "family": "classification",
+      "script": "canonical_full_cover_check.py",
+      "generation_and_acceptance_seconds": 26.291766750000534
+    },
+    {
+      "family": "classification",
+      "script": "triangle_full_cover.py",
+      "generation_and_acceptance_seconds": 1.423674874997232
+    },
+    {
+      "family": "classification",
+      "script": "full_cover_two_sided.py",
+      "generation_and_acceptance_seconds": 28.380636916001095
+    },
+    {
+      "family": "classification",
+      "script": "canonical_residual_reference.py",
+      "generation_and_acceptance_seconds": 4.428530541001237
+    },
+    {
+      "family": "classification",
+      "script": "config_triangle_residual_check.py",
+      "generation_and_acceptance_seconds": 23.305580833999556
+    },
+    {
+      "family": "classification",
+      "script": "config_full_survivors_check.py",
+      "generation_and_acceptance_seconds": 1.2780881250000675
+    },
+    {
+      "family": "classification",
+      "script": "config_657_saturation.py",
+      "generation_and_acceptance_seconds": 0.7283113749945187
+    },
+    {
+      "family": "classification",
+      "script": "config_656_a4_identification.py",
+      "generation_and_acceptance_seconds": 0.5163811669990537
+    },
+    {
+      "family": "classification",
+      "script": "config_656_singular_six_check.py",
+      "generation_and_acceptance_seconds": 0.8963434580000467
+    },
+    {
+      "family": "classification",
+      "script": "chart659_pairing_audit.py",
+      "generation_and_acceptance_seconds": 0.14105129199742805
+    },
+    {
+      "family": "classification",
+      "script": "chart659_reference_metric_check.py",
+      "generation_and_acceptance_seconds": 0.4855299170012586
+    },
+    {
+      "family": "classification",
+      "script": "chart659_two_sided.py",
+      "generation_and_acceptance_seconds": 2.081300124998961
+    },
+    {
+      "family": "classification",
+      "script": "metric_coverage_check.py",
+      "generation_and_acceptance_seconds": 0.14619483300339198
+    },
+    {
+      "family": "classification",
+      "script": "narain_transport_check.py",
+      "generation_and_acceptance_seconds": 0.12921062499663094
+    }
+  ],
+  "total_generation_and_acceptance_seconds": 127.03963333299907,
+  "timing_scope": "Generation and exact acceptance are interleaved; package installation is excluded.",
+  "metric_cases": {
+    "covered": 469,
+    "excluded": 468,
+    "identified": [
+      {
+        "key": [
+          656,
+          10,
+          117
+        ],
+        "result": "A4_or_A4_dual_by_integral_exterior_identification"
+      }
+    ],
+    "unresolved": []
+  },
+  "selected_eight": {
+    "binary_families": 282100,
+    "binary_orbits": 36,
+    "sign_choices": 55552,
+    "necessary_survivors": 688,
+    "unweighted_exclusions": 644,
+    "weighted_exclusions": 38,
+    "remaining": [
+      [
+        7,
+        0
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        11,
+        0
+      ],
+      [
+        11,
+        1
+      ],
+      [
+        36,
+        0
+      ],
+      [
+        36,
+        1
+      ]
+    ]
+  }
+}

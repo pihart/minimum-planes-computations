@@ -1,0 +1,220 @@
+{
+  "selected_eight": [
+    {
+      "script": "check_binary_quadric.py",
+      "arguments": [],
+      "output": "binary-output.txt",
+      "compare": true
+    },
+    {
+      "script": "signed_scan.py",
+      "arguments": [],
+      "output": "signed-output.json",
+      "compare": true
+    },
+    {
+      "script": "nuclear_certificates.py",
+      "arguments": [
+        "--generate"
+      ],
+      "output": "nuclear-certificates.json",
+      "compare": true
+    },
+    {
+      "script": "weighted_scan.py",
+      "arguments": [],
+      "output": "weighted-output.json",
+      "compare": false
+    },
+    {
+      "script": "weighted_certificates.py",
+      "arguments": [
+        "--generate"
+      ],
+      "output": "weighted-certificates.json",
+      "compare": true
+    },
+    {
+      "script": "check_four_circuit.py",
+      "arguments": [],
+      "output": null,
+      "compare": false
+    },
+    {
+      "script": "check_type7.py",
+      "arguments": [],
+      "output": null,
+      "compare": false
+    },
+    {
+      "script": "check_type36.py",
+      "arguments": [],
+      "output": "type36-output.json",
+      "compare": true
+    },
+    {
+      "script": "check_d4.py",
+      "arguments": [],
+      "output": "d4-output.json",
+      "compare": true
+    }
+  ],
+  "classification": [
+    {
+      "script": "six_basis_check.py",
+      "arguments": [],
+      "output": "six-basis-output.json",
+      "compare": true
+    },
+    {
+      "script": "weighted_basis_check.py",
+      "arguments": [],
+      "output": "weighted-basis-output.json",
+      "compare": true
+    },
+    {
+      "script": "index_two_residual_check.py",
+      "arguments": [],
+      "output": "index-two-residual-output.json",
+      "compare": true
+    },
+    {
+      "script": "index_one_relaxation_check.py",
+      "arguments": [],
+      "output": "index-one-relaxation-output.json",
+      "compare": true
+    },
+    {
+      "script": "canonical_basis_check.py",
+      "arguments": [],
+      "output": "canonical-basis-output.json",
+      "compare": true
+    },
+    {
+      "script": "index_one_equality_check.py",
+      "arguments": [],
+      "output": "index-one-equality-output.json",
+      "compare": true
+    },
+    {
+      "script": "canonical_small_charts_check.py",
+      "arguments": [],
+      "output": "canonical-small-charts-output.json",
+      "compare": true
+    },
+    {
+      "script": "canonical_pair_exchange_check.py",
+      "arguments": [],
+      "output": "canonical-pair-exchange-output.json",
+      "compare": true
+    },
+    {
+      "script": "config_691_check.py",
+      "arguments": [],
+      "output": "config-691-output.json",
+      "compare": true
+    },
+    {
+      "script": "config_662_two_sided_check.py",
+      "arguments": [],
+      "output": "config-662-two-sided-output.json",
+      "compare": true
+    },
+    {
+      "script": "triangle_metric_check.py",
+      "arguments": [],
+      "output": "triangle-metric-output.json",
+      "compare": true
+    },
+    {
+      "script": "triangle_root_only_check.py",
+      "arguments": [],
+      "output": "triangle-root-only-output.json",
+      "compare": true
+    },
+    {
+      "script": "canonical_full_cover_check.py",
+      "arguments": [],
+      "output": "canonical-full-cover-output.json",
+      "compare": true
+    },
+    {
+      "script": "triangle_full_cover.py",
+      "arguments": [],
+      "output": "triangle-full-cover-output.json",
+      "compare": true
+    },
+    {
+      "script": "full_cover_two_sided.py",
+      "arguments": [],
+      "output": "full-cover-two-sided-output.json",
+      "compare": true
+    },
+    {
+      "script": "canonical_residual_reference.py",
+      "arguments": [],
+      "output": "canonical-residual-reference-output.json",
+      "compare": true
+    },
+    {
+      "script": "config_triangle_residual_check.py",
+      "arguments": [],
+      "output": "triangle-residual-reference-output.json",
+      "compare": true
+    },
+    {
+      "script": "config_full_survivors_check.py",
+      "arguments": [],
+      "output": "config-full-survivors-output.json",
+      "compare": true
+    },
+    {
+      "script": "config_657_saturation.py",
+      "arguments": [],
+      "output": "config-657-saturation-output.json",
+      "compare": true
+    },
+    {
+      "script": "config_656_a4_identification.py",
+      "arguments": [],
+      "output": "config-656-a4-identification-output.json",
+      "compare": true
+    },
+    {
+      "script": "config_656_singular_six_check.py",
+      "arguments": [],
+      "output": "config-656-singular-six-output.json",
+      "compare": true
+    },
+    {
+      "script": "chart659_pairing_audit.py",
+      "arguments": [],
+      "output": "chart659-pairing-audit-output.json",
+      "compare": true
+    },
+    {
+      "script": "chart659_reference_metric_check.py",
+      "arguments": [],
+      "output": "chart659-reference-metric-output.json",
+      "compare": true
+    },
+    {
+      "script": "chart659_two_sided.py",
+      "arguments": [],
+      "output": "chart659-two-sided-v4-output.json",
+      "compare": true
+    },
+    {
+      "script": "metric_coverage_check.py",
+      "arguments": [],
+      "output": "metric-coverage-output.json",
+      "compare": true
+    },
+    {
+      "script": "narain_transport_check.py",
+      "arguments": [],
+      "output": "narain-transport-output.json",
+      "compare": true
+    }
+  ]
+}

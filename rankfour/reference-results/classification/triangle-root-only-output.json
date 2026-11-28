@@ -1,0 +1,573 @@
+{
+  "source_chart": [
+    5905,
+    256
+  ],
+  "cross_sum_exchanges": 36,
+  "constant_half_exchanges": 12,
+  "cross_target": [
+    5911,
+    256
+  ],
+  "cross_target_status": "Globally impossible for a minimum six-basis with its index-two glue.",
+  "constant_target": [
+    5919,
+    256
+  ],
+  "constant_target_status": "Globally forces D4; not merely excluded as maximal index one.",
+  "conclusion_outside_D4": "No exceptional candidate can be minimal; full minimum set lies in the24 simple D6 coordinate roots.",
+  "exchange_checks": [
+    {
+      "kind": "cross_sum",
+      "i": 0,
+      "j": 0,
+      "sign": -1,
+      "replaced": 0,
+      "new_index": 2,
+      "target": [
+        5911,
+        256
+      ]
+    },
+    {
+      "kind": "cross_sum",
+      "i": 0,
+      "j": 0,
+      "sign": -1,
+      "replaced": 3,
+      "new_index": 2,
+      "target": [
+        5911,
+        256
+      ]
+    },
+    {
+      "kind": "cross_sum",
+      "i": 0,
+      "j": 0,
+      "sign": 1,
+      "replaced": 0,
+      "new_index": 2,
+      "target": [
+        5911,
+        256
+      ]
+    },
+    {
+      "kind": "cross_sum",
+      "i": 0,
+      "j": 0,
+      "sign": 1,
+      "replaced": 3,
+      "new_index": 2,
+      "target": [
+        5911,
+        256
+      ]
+    },
+    {
+      "kind": "cross_sum",
+      "i": 0,
+      "j": 1,
+      "sign": -1,
+      "replaced": 0,
+      "new_index": 2,
+      "target": [
+        5911,
+        256
+      ]
+    },
+    {
+      "kind": "cross_sum",
+      "i": 0,
+      "j": 1,
+      "sign": -1,
+      "replaced": 4,
+      "new_index": 2,
+      "target": [
+        5911,
+        256
+      ]
+    },
+    {
+      "kind": "cross_sum",
+      "i": 0,
+      "j": 1,
+      "sign": 1,
+      "replaced": 0,
+      "new_index": 2,
+      "target": [
+        5911,
+        256
+      ]
+    },
+    {
+      "kind": "cross_sum",
+      "i": 0,
+      "j": 1,
+      "sign": 1,
+      "replaced": 4,
+      "new_index": 2,
+      "target": [
+        5911,
+        256
+      ]
+    },
+    {
+      "kind": "cross_sum",
+      "i": 0,
+      "j": 2,
+      "sign": -1,
+      "replaced": 0,
+      "new_index": 2,
+      "target": [
+        5911,
+        256
+      ]
+    },
+    {
+      "kind": "cross_sum",
+      "i": 0,
+      "j": 2,
+      "sign": -1,
+      "replaced": 5,
+      "new_index": 2,
+      "target": [
+        5911,
+        256
+      ]
+    },
+    {
+      "kind": "cross_sum",
+      "i": 0,
+      "j": 2,
+      "sign": 1,
+      "replaced": 0,
+      "new_index": 2,
+      "target": [
+        5911,
+        256
+      ]
+    },
+    {
+      "kind": "cross_sum",
+      "i": 0,
+      "j": 2,
+      "sign": 1,
+      "replaced": 5,
+      "new_index": 2,
+      "target": [
+        5911,
+        256
+      ]
+    },
+    {
+      "kind": "cross_sum",
+      "i": 1,
+      "j": 0,
+      "sign": -1,
+      "replaced": 1,
+      "new_index": 2,
+      "target": [
+        5911,
+        256
+      ]
+    },
+    {
+      "kind": "cross_sum",
+      "i": 1,
+      "j": 0,
+      "sign": -1,
+      "replaced": 3,
+      "new_index": 2,
+      "target": [
+        5911,
+        256
+      ]
+    },
+    {
+      "kind": "cross_sum",
+      "i": 1,
+      "j": 0,
+      "sign": 1,
+      "replaced": 1,
+      "new_index": 2,
+      "target": [
+        5911,
+        256
+      ]
+    },
+    {
+      "kind": "cross_sum",
+      "i": 1,
+      "j": 0,
+      "sign": 1,
+      "replaced": 3,
+      "new_index": 2,
+      "target": [
+        5911,
+        256
+      ]
+    },
+    {
+      "kind": "cross_sum",
+      "i": 1,
+      "j": 1,
+      "sign": -1,
+      "replaced": 1,
+      "new_index": 2,
+      "target": [
+        5911,
+        256
+      ]
+    },
+    {
+      "kind": "cross_sum",
+      "i": 1,
+      "j": 1,
+      "sign": -1,
+      "replaced": 4,
+      "new_index": 2,
+      "target": [
+        5911,
+        256
+      ]
+    },
+    {
+      "kind": "cross_sum",
+      "i": 1,
+      "j": 1,
+      "sign": 1,
+      "replaced": 1,
+      "new_index": 2,
+      "target": [
+        5911,
+        256
+      ]
+    },
+    {
+      "kind": "cross_sum",
+      "i": 1,
+      "j": 1,
+      "sign": 1,
+      "replaced": 4,
+      "new_index": 2,
+      "target": [
+        5911,
+        256
+      ]
+    },
+    {
+      "kind": "cross_sum",
+      "i": 1,
+      "j": 2,
+      "sign": -1,
+      "replaced": 1,
+      "new_index": 2,
+      "target": [
+        5911,
+        256
+      ]
+    },
+    {
+      "kind": "cross_sum",
+      "i": 1,
+      "j": 2,
+      "sign": -1,
+      "replaced": 5,
+      "new_index": 2,
+      "target": [
+        5911,
+        256
+      ]
+    },
+    {
+      "kind": "cross_sum",
+      "i": 1,
+      "j": 2,
+      "sign": 1,
+      "replaced": 1,
+      "new_index": 2,
+      "target": [
+        5911,
+        256
+      ]
+    },
+    {
+      "kind": "cross_sum",
+      "i": 1,
+      "j": 2,
+      "sign": 1,
+      "replaced": 5,
+      "new_index": 2,
+      "target": [
+        5911,
+        256
+      ]
+    },
+    {
+      "kind": "cross_sum",
+      "i": 2,
+      "j": 0,
+      "sign": -1,
+      "replaced": 2,
+      "new_index": 2,
+      "target": [
+        5911,
+        256
+      ]
+    },
+    {
+      "kind": "cross_sum",
+      "i": 2,
+      "j": 0,
+      "sign": -1,
+      "replaced": 3,
+      "new_index": 2,
+      "target": [
+        5911,
+        256
+      ]
+    },
+    {
+      "kind": "cross_sum",
+      "i": 2,
+      "j": 0,
+      "sign": 1,
+      "replaced": 2,
+      "new_index": 2,
+      "target": [
+        5911,
+        256
+      ]
+    },
+    {
+      "kind": "cross_sum",
+      "i": 2,
+      "j": 0,
+      "sign": 1,
+      "replaced": 3,
+      "new_index": 2,
+      "target": [
+        5911,
+        256
+      ]
+    },
+    {
+      "kind": "cross_sum",
+      "i": 2,
+      "j": 1,
+      "sign": -1,
+      "replaced": 2,
+      "new_index": 2,
+      "target": [
+        5911,
+        256
+      ]
+    },
+    {
+      "kind": "cross_sum",
+      "i": 2,
+      "j": 1,
+      "sign": -1,
+      "replaced": 4,
+      "new_index": 2,
+      "target": [
+        5911,
+        256
+      ]
+    },
+    {
+      "kind": "cross_sum",
+      "i": 2,
+      "j": 1,
+      "sign": 1,
+      "replaced": 2,
+      "new_index": 2,
+      "target": [
+        5911,
+        256
+      ]
+    },
+    {
+      "kind": "cross_sum",
+      "i": 2,
+      "j": 1,
+      "sign": 1,
+      "replaced": 4,
+      "new_index": 2,
+      "target": [
+        5911,
+        256
+      ]
+    },
+    {
+      "kind": "cross_sum",
+      "i": 2,
+      "j": 2,
+      "sign": -1,
+      "replaced": 2,
+      "new_index": 2,
+      "target": [
+        5911,
+        256
+      ]
+    },
+    {
+      "kind": "cross_sum",
+      "i": 2,
+      "j": 2,
+      "sign": -1,
+      "replaced": 5,
+      "new_index": 2,
+      "target": [
+        5911,
+        256
+      ]
+    },
+    {
+      "kind": "cross_sum",
+      "i": 2,
+      "j": 2,
+      "sign": 1,
+      "replaced": 2,
+      "new_index": 2,
+      "target": [
+        5911,
+        256
+      ]
+    },
+    {
+      "kind": "cross_sum",
+      "i": 2,
+      "j": 2,
+      "sign": 1,
+      "replaced": 5,
+      "new_index": 2,
+      "target": [
+        5911,
+        256
+      ]
+    },
+    {
+      "kind": "constant_half",
+      "sign": -1,
+      "replaced": 0,
+      "new_index": 1,
+      "target": [
+        5919,
+        256
+      ]
+    },
+    {
+      "kind": "constant_half",
+      "sign": -1,
+      "replaced": 1,
+      "new_index": 1,
+      "target": [
+        5919,
+        256
+      ]
+    },
+    {
+      "kind": "constant_half",
+      "sign": -1,
+      "replaced": 2,
+      "new_index": 1,
+      "target": [
+        5919,
+        256
+      ]
+    },
+    {
+      "kind": "constant_half",
+      "sign": -1,
+      "replaced": 3,
+      "new_index": 1,
+      "target": [
+        5919,
+        256
+      ]
+    },
+    {
+      "kind": "constant_half",
+      "sign": -1,
+      "replaced": 4,
+      "new_index": 1,
+      "target": [
+        5919,
+        256
+      ]
+    },
+    {
+      "kind": "constant_half",
+      "sign": -1,
+      "replaced": 5,
+      "new_index": 1,
+      "target": [
+        5919,
+        256
+      ]
+    },
+    {
+      "kind": "constant_half",
+      "sign": 1,
+      "replaced": 0,
+      "new_index": 1,
+      "target": [
+        5919,
+        256
+      ]
+    },
+    {
+      "kind": "constant_half",
+      "sign": 1,
+      "replaced": 1,
+      "new_index": 1,
+      "target": [
+        5919,
+        256
+      ]
+    },
+    {
+      "kind": "constant_half",
+      "sign": 1,
+      "replaced": 2,
+      "new_index": 1,
+      "target": [
+        5919,
+        256
+      ]
+    },
+    {
+      "kind": "constant_half",
+      "sign": 1,
+      "replaced": 3,
+      "new_index": 1,
+      "target": [
+        5919,
+        256
+      ]
+    },
+    {
+      "kind": "constant_half",
+      "sign": 1,
+      "replaced": 4,
+      "new_index": 1,
+      "target": [
+        5919,
+        256
+      ]
+    },
+    {
+      "kind": "constant_half",
+      "sign": 1,
+      "replaced": 5,
+      "new_index": 1,
+      "target": [
+        5919,
+        256
+      ]
+    }
+  ]
+}

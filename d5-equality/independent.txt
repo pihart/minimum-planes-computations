@@ -1,0 +1,4 @@
+anchored 5328 total 21312
+orbit size 192 multiplicity 1
+orbit size 960 multiplicity 12
+orbit size 1920 multiplicity 5

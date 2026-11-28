@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "cases": [
+    {
+      "case": "truncated",
+      "rejected": true
+    },
+    {
+      "case": "duplicate",
+      "rejected": true
+    },
+    {
+      "case": "wrong_cardinality",
+      "rejected": true
+    },
+    {
+      "case": "out_of_range",
+      "rejected": true
+    },
+    {
+      "case": "malformed",
+      "rejected": true
+    },
+    {
+      "case": "disabled_assertions",
+      "rejected": true
+    }
+  ]
+}

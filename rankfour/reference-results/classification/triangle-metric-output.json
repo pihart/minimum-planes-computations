@@ -1,0 +1,29 @@
+{
+  "chart": [
+    5905,
+    256
+  ],
+  "candidate_counts": {
+    "basis": 6,
+    "cross_sums": 18,
+    "constant_halves": 2,
+    "mixed_halves": 18,
+    "total": 44
+  },
+  "exceptional_pairs_checked_star_free_with_basis": 190,
+  "ambient_parity_lattice": "{z in Z^6 : sum(z) even}",
+  "coordinate_root_directions": 30,
+  "simple_coordinate_root_directions": 24,
+  "trace_identity": "tr(B_new^-1 H)=2*(sum(d_i)-sum(e_j))",
+  "nonsimple_bounds": [
+    "d_i >= V/2",
+    "e_j >= V/2",
+    "d_i+d_k >= V+m/2",
+    "e_j+e_l >= V+m/2"
+  ],
+  "cross_root_bounds": [
+    "d_i+e_j >= m",
+    "abs(c_ij) <= (d_i+e_j-m)/2"
+  ],
+  "classification_status": "Not proved; at most one exceptional minimum outside D4 is a necessary condition."
+}

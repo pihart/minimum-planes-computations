@@ -1,0 +1,2841 @@
+{
+  "scope": "No least-key or chart-specific direction restrictions; global exclusions retained. Configuration enumeration only, not metric classification.",
+  "globally_allowed_index_one": [
+    [
+      656,
+      0
+    ],
+    [
+      657,
+      0
+    ],
+    [
+      659,
+      0
+    ],
+    [
+      662,
+      0
+    ],
+    [
+      663,
+      0
+    ],
+    [
+      671,
+      128
+    ],
+    [
+      691,
+      0
+    ],
+    [
+      692,
+      0
+    ],
+    [
+      693,
+      0
+    ],
+    [
+      693,
+      512
+    ],
+    [
+      694,
+      0
+    ],
+    [
+      695,
+      0
+    ],
+    [
+      700,
+      0
+    ],
+    [
+      701,
+      0
+    ],
+    [
+      758,
+      0
+    ],
+    [
+      760,
+      0
+    ],
+    [
+      761,
+      128
+    ],
+    [
+      762,
+      0
+    ],
+    [
+      766,
+      0
+    ],
+    [
+      1884,
+      0
+    ],
+    [
+      1884,
+      256
+    ],
+    [
+      1885,
+      0
+    ],
+    [
+      1916,
+      0
+    ],
+    [
+      5949,
+      256
+    ]
+  ],
+  "globally_allowed_index_two": [
+    [
+      5905,
+      256
+    ]
+  ],
+  "charts": [
+    {
+      "chart": [
+        656,
+        0
+      ],
+      "index": 1,
+      "candidate_count": 122,
+      "status": "complete",
+      "layers": [
+        {
+          "extra_count": 1,
+          "counts": {
+            "joins": 116,
+            "hereditary_pass": 116,
+            "retained": 116
+          },
+          "complete": true,
+          "sha256": "f57feafabfee22cfc37ac5f02e41df21856a1efe99b112348ac27073ce419461"
+        },
+        {
+          "extra_count": 2,
+          "counts": {
+            "joins": 6670,
+            "hereditary_pass": 6670,
+            "basis": 2280,
+            "pair": 2170,
+            "retained": 2220
+          },
+          "complete": true,
+          "sha256": "61fd083b37dc4e7815667985b89b723d7896f683d19d2a9f0bf9f901bea99f30"
+        },
+        {
+          "extra_count": 3,
+          "counts": {
+            "joins": 41242,
+            "hereditary_pass": 20664,
+            "basis": 6464,
+            "retained": 14200
+          },
+          "complete": true,
+          "sha256": "c4dff0dd0a10170861b96555d4003dfdcc6ddb0294a2fc4623095c96680d6462"
+        },
+        {
+          "extra_count": 4,
+          "counts": {
+            "joins": 100945,
+            "hereditary_pass": 43836,
+            "basis": 3120,
+            "starfree8": 60,
+            "retained": 40656
+          },
+          "complete": true,
+          "sha256": "13463639870399377104e4c388b015c4967d579c3840c152e0c904121f1e6e1c"
+        },
+        {
+          "extra_count": 5,
+          "counts": {
+            "joins": 116456,
+            "hereditary_pass": 52848,
+            "starfree8": 384,
+            "retained": 52464
+          },
+          "complete": true,
+          "sha256": "5092294f5c8bf8d523586de7b12be020e06e1235e957ab9249542dbde10200e2"
+        },
+        {
+          "extra_count": 6,
+          "counts": {
+            "joins": 56265,
+            "hereditary_pass": 25808,
+            "starfree8": 192,
+            "basis": 32,
+            "retained": 25584
+          },
+          "complete": true,
+          "sha256": "67ff01aa01f38a0290729061cec54e0b8cc09e38ee964a59637e61c5c4d84847"
+        },
+        {
+          "extra_count": 7,
+          "counts": {
+            "joins": 9223,
+            "hereditary_pass": 2944,
+            "retained": 2944
+          },
+          "complete": true,
+          "sha256": "ad8540bc0c09c736fc7c137440aab45f6c722d3f64721370e03d562b394e2156"
+        },
+        {
+          "extra_count": 8,
+          "counts": {
+            "joins": 158,
+            "retained": 0
+          },
+          "complete": true,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      ],
+      "basis_cache": 1315561,
+      "star_cache": 2154048,
+      "basis_reasons": {
+        "excess_index": 1488,
+        "global_chart": 10408
+      },
+      "seconds": 16.24554275000264,
+      "data_file": "chart-656-0.json.gz"
+    },
+    {
+      "chart": [
+        657,
+        0
+      ],
+      "index": 1,
+      "candidate_count": 86,
+      "status": "complete",
+      "layers": [
+        {
+          "extra_count": 1,
+          "counts": {
+            "joins": 80,
+            "hereditary_pass": 80,
+            "basis": 4,
+            "retained": 76
+          },
+          "complete": true,
+          "sha256": "9aa7292aedc007ed23788920ab47bdc383ed0e2f2b1ebb89a002dfb9aa92a81f"
+        },
+        {
+          "extra_count": 2,
+          "counts": {
+            "joins": 2850,
+            "hereditary_pass": 2850,
+            "basis": 1067,
+            "pair": 684,
+            "retained": 1099
+          },
+          "complete": true,
+          "sha256": "4dd2ed6690d2c15a3895aceff7999e5c19265f35662e17f7a1f10a8b0549f908"
+        },
+        {
+          "extra_count": 3,
+          "counts": {
+            "joins": 13492,
+            "hereditary_pass": 7664,
+            "basis": 1804,
+            "retained": 5860
+          },
+          "complete": true,
+          "sha256": "b996c64d3ba91f9254c7a1dcd8dcbff5f956b053485e8d23c0c3f4eda9efd8e6"
+        },
+        {
+          "extra_count": 4,
+          "counts": {
+            "joins": 28329,
+            "hereditary_pass": 15038,
+            "basis": 528,
+            "starfree8": 54,
+            "retained": 14456
+          },
+          "complete": true,
+          "sha256": "d8eb4536a87b792ac8bbb5f5caf3b6cccbd52ef4e70f95f62df8e7687c94dd7c"
+        },
+        {
+          "extra_count": 5,
+          "counts": {
+            "joins": 31287,
+            "hereditary_pass": 17324,
+            "basis": 112,
+            "starfree8": 192,
+            "retained": 17020
+          },
+          "complete": true,
+          "sha256": "dee8f95fcde948acc2b15accd17bd217f72fac0366328616f6fcb43b5645d197"
+        },
+        {
+          "extra_count": 6,
+          "counts": {
+            "joins": 16171,
+            "hereditary_pass": 8140,
+            "starfree8": 36,
+            "retained": 8104
+          },
+          "complete": true,
+          "sha256": "0e88558fe263e3295757dedbbea4cfb906d27b0ebfe78bbc660a3471ca0a8c2f"
+        },
+        {
+          "extra_count": 7,
+          "counts": {
+            "joins": 2865,
+            "hereditary_pass": 984,
+            "starfree8": 24,
+            "retained": 960
+          },
+          "complete": true,
+          "sha256": "04f26475f0d2b5395bc6d3710caabe1f2509ae58be7de694cd37908506e9e3fd"
+        },
+        {
+          "extra_count": 8,
+          "counts": {
+            "joins": 57,
+            "retained": 0
+          },
+          "complete": true,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      ],
+      "basis_cache": 475869,
+      "star_cache": 723691,
+      "basis_reasons": {
+        "global_chart": 3012,
+        "excess_index": 503
+      },
+      "seconds": 5.098939875002543,
+      "data_file": "chart-657-0.json.gz"
+    },
+    {
+      "chart": [
+        659,
+        0
+      ],
+      "index": 1,
+      "candidate_count": 69,
+      "status": "complete",
+      "layers": [
+        {
+          "extra_count": 1,
+          "counts": {
+            "joins": 63,
+            "hereditary_pass": 63,
+            "basis": 16,
+            "retained": 47
+          },
+          "complete": true,
+          "sha256": "8b2ab09ce5d785967a733697db445ae9452e9e443ce88dd543a7c6fe8ee2ea11"
+        },
+        {
+          "extra_count": 2,
+          "counts": {
+            "joins": 1081,
+            "hereditary_pass": 1081,
+            "basis": 452,
+            "pair": 144,
+            "retained": 485
+          },
+          "complete": true,
+          "sha256": "a3774a5731d1c37641efa173048295e9671c3dfb86d5458a4172358108d21d6c"
+        },
+        {
+          "extra_count": 3,
+          "counts": {
+            "joins": 3912,
+            "hereditary_pass": 2429,
+            "basis": 301,
+            "retained": 2128
+          },
+          "complete": true,
+          "sha256": "ef318afeac5824c576a7090ff56e6e803af50d984a5f28dca2d287f24bceacc9"
+        },
+        {
+          "extra_count": 4,
+          "counts": {
+            "joins": 8187,
+            "hereditary_pass": 4881,
+            "basis": 182,
+            "starfree8": 38,
+            "retained": 4661
+          },
+          "complete": true,
+          "sha256": "51353f96519cd5a540e6596cc6b3f4f2a88aaa09a0a65ffc455963aff627cbec"
+        },
+        {
+          "extra_count": 5,
+          "counts": {
+            "joins": 9041,
+            "hereditary_pass": 5149,
+            "basis": 16,
+            "starfree8": 44,
+            "retained": 5089
+          },
+          "complete": true,
+          "sha256": "81185ac78329b6862e7f93a1a76306f2733586a313433535a4adb3da01abe19a"
+        },
+        {
+          "extra_count": 6,
+          "counts": {
+            "joins": 4749,
+            "hereditary_pass": 2427,
+            "starfree8": 32,
+            "basis": 6,
+            "retained": 2389
+          },
+          "complete": true,
+          "sha256": "867e9ecf28ad7c56ebee41c0bc9fd7c6af395af471edbbfb36ebf680cc2e8db4"
+        },
+        {
+          "extra_count": 7,
+          "counts": {
+            "joins": 893,
+            "hereditary_pass": 292,
+            "starfree8": 4,
+            "retained": 288
+          },
+          "complete": true,
+          "sha256": "d55ef02dbc2e03a84c5933ae04fd34332a1063cc5f5642b9fe1ce049edd3ef29"
+        },
+        {
+          "extra_count": 8,
+          "counts": {
+            "joins": 13,
+            "retained": 0
+          },
+          "complete": true,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      ],
+      "basis_cache": 157381,
+      "star_cache": 223607,
+      "basis_reasons": {
+        "global_chart": 838,
+        "excess_index": 135
+      },
+      "seconds": 1.6385931250042631,
+      "data_file": "chart-659-0.json.gz"
+    },
+    {
+      "chart": [
+        662,
+        0
+      ],
+      "index": 1,
+      "candidate_count": 63,
+      "status": "complete",
+      "layers": [
+        {
+          "extra_count": 1,
+          "counts": {
+            "joins": 57,
+            "hereditary_pass": 57,
+            "basis": 16,
+            "retained": 41
+          },
+          "complete": true,
+          "sha256": "16a01fe647ed4a550d069801cc8420c1d9dfb53b10f81fc9d4556cf42841713f"
+        },
+        {
+          "extra_count": 2,
+          "counts": {
+            "joins": 820,
+            "hereditary_pass": 820,
+            "basis": 348,
+            "pair": 72,
+            "retained": 400
+          },
+          "complete": true,
+          "sha256": "414e7094aaf99776f1f54518756e67d820d8094c741a2640c9a78702fa22299f"
+        },
+        {
+          "extra_count": 3,
+          "counts": {
+            "joins": 2865,
+            "hereditary_pass": 1856,
+            "basis": 166,
+            "retained": 1690
+          },
+          "complete": true,
+          "sha256": "c6bbf4d8d7319d79911c7dc2090fe9c2c19314cd49d51534911c7c7332b598d7"
+        },
+        {
+          "extra_count": 4,
+          "counts": {
+            "joins": 5763,
+            "hereditary_pass": 3843,
+            "basis": 174,
+            "starfree8": 5,
+            "retained": 3664
+          },
+          "complete": true,
+          "sha256": "7164fa0e9e566db4a99231d1398b79c4b1460598310557dfc61a64e0a684839e"
+        },
+        {
+          "extra_count": 5,
+          "counts": {
+            "joins": 6561,
+            "hereditary_pass": 4064,
+            "basis": 24,
+            "starfree8": 36,
+            "retained": 4004
+          },
+          "complete": true,
+          "sha256": "e2338343c742f2eba1a72e619f31f2f096f5c60c9f58e42c9a0aec3fa526e04e"
+        },
+        {
+          "extra_count": 6,
+          "counts": {
+            "joins": 3569,
+            "hereditary_pass": 1776,
+            "starfree8": 20,
+            "retained": 1756
+          },
+          "complete": true,
+          "sha256": "a4788d85dc02f231477672014b53943feabd48911522725c6f67d8f19ca8ba3d"
+        },
+        {
+          "extra_count": 7,
+          "counts": {
+            "joins": 662,
+            "hereditary_pass": 212,
+            "retained": 212
+          },
+          "complete": true,
+          "sha256": "bd4d1dcf8aa0a963da2c389cd81a211c8b6fe3bbfeb1fd41b306f543237ecac0"
+        },
+        {
+          "extra_count": 8,
+          "counts": {
+            "joins": 8,
+            "retained": 0
+          },
+          "complete": true,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      ],
+      "basis_cache": 123853,
+      "star_cache": 173738,
+      "basis_reasons": {
+        "global_chart": 602,
+        "excess_index": 126
+      },
+      "seconds": 1.2586642919995938,
+      "data_file": "chart-662-0.json.gz"
+    },
+    {
+      "chart": [
+        663,
+        0
+      ],
+      "index": 1,
+      "candidate_count": 52,
+      "status": "complete",
+      "layers": [
+        {
+          "extra_count": 1,
+          "counts": {
+            "joins": 46,
+            "hereditary_pass": 46,
+            "basis": 24,
+            "retained": 22
+          },
+          "complete": true,
+          "sha256": "4080a486edcb04b402ff2a61faeed62671250cbdb6d5dc536236bd4ddafcaa5f"
+        },
+        {
+          "extra_count": 2,
+          "counts": {
+            "joins": 231,
+            "hereditary_pass": 231,
+            "basis": 55,
+            "pair": 6,
+            "retained": 170
+          },
+          "complete": true,
+          "sha256": "fe708d43392f570cb4bbfb2ba69cc2b161efc4267446d623bc80a846cf74a032"
+        },
+        {
+          "extra_count": 3,
+          "counts": {
+            "joins": 908,
+            "hereditary_pass": 708,
+            "basis": 75,
+            "retained": 633
+          },
+          "complete": true,
+          "sha256": "64e399e4ae6d9b73c9450e02b359cd3a05595bac6e7e3936a87ff8b0ab902c5d"
+        },
+        {
+          "extra_count": 4,
+          "counts": {
+            "joins": 1909,
+            "hereditary_pass": 1292,
+            "basis": 39,
+            "starfree8": 5,
+            "retained": 1248
+          },
+          "complete": true,
+          "sha256": "0c0b711656baab9288ea99cbc47138746b5872a38af5efc43925599c5c0bdcad"
+        },
+        {
+          "extra_count": 5,
+          "counts": {
+            "joins": 2143,
+            "hereditary_pass": 1292,
+            "basis": 8,
+            "starfree8": 19,
+            "retained": 1265
+          },
+          "complete": true,
+          "sha256": "5b7cf1acab55e1c28924d6ce8f2e2513435d40d2ba683ec003a889e99d53151c"
+        },
+        {
+          "extra_count": 6,
+          "counts": {
+            "joins": 1133,
+            "hereditary_pass": 562,
+            "retained": 562
+          },
+          "complete": true,
+          "sha256": "be98781d499c7433433db24804ff9c621c483f823aed44cb9ec082860192582b"
+        },
+        {
+          "extra_count": 7,
+          "counts": {
+            "joins": 212,
+            "hereditary_pass": 72,
+            "starfree8": 1,
+            "retained": 71
+          },
+          "complete": true,
+          "sha256": "0f2537804daadb17673de598cf73fd58ba3d0f841cab66ba92b4518301e6f791"
+        },
+        {
+          "extra_count": 8,
+          "counts": {
+            "joins": 3,
+            "retained": 0
+          },
+          "complete": true,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      ],
+      "basis_cache": 43146,
+      "star_cache": 57094,
+      "basis_reasons": {
+        "global_chart": 173,
+        "excess_index": 28
+      },
+      "seconds": 0.4373194580039126,
+      "data_file": "chart-663-0.json.gz"
+    },
+    {
+      "chart": [
+        671,
+        128
+      ],
+      "index": 1,
+      "candidate_count": 50,
+      "status": "complete",
+      "layers": [
+        {
+          "extra_count": 1,
+          "counts": {
+            "joins": 44,
+            "hereditary_pass": 44,
+            "basis": 26,
+            "retained": 18
+          },
+          "complete": true,
+          "sha256": "20d943780604e3ba6a81999b731c6e69a81bdf6eb2ee0166a1fbd6c8edd31f7f"
+        },
+        {
+          "extra_count": 2,
+          "counts": {
+            "joins": 153,
+            "hereditary_pass": 153,
+            "basis": 34,
+            "retained": 119
+          },
+          "complete": true,
+          "sha256": "bad79df6b3eb1c06e2fd82360cdb44c8be26afcb00036f1a98cf206c892c4df2"
+        },
+        {
+          "extra_count": 3,
+          "counts": {
+            "joins": 534,
+            "hereditary_pass": 434,
+            "basis": 36,
+            "retained": 398
+          },
+          "complete": true,
+          "sha256": "a564f845fd20840e591f53f90a992cd788210248af26a89df717f4ad46252014"
+        },
+        {
+          "extra_count": 4,
+          "counts": {
+            "joins": 1069,
+            "hereditary_pass": 758,
+            "basis": 24,
+            "starfree8": 9,
+            "retained": 725
+          },
+          "complete": true,
+          "sha256": "f04d3c575dfe1d99d6be3838a1db51e4326f169f940100f549869fe1c9dc576a"
+        },
+        {
+          "extra_count": 5,
+          "counts": {
+            "joins": 1123,
+            "hereditary_pass": 690,
+            "starfree8": 4,
+            "retained": 686
+          },
+          "complete": true,
+          "sha256": "f30d2e581d8354cd61a51b847f64979f3b14c0efe12343b073f11c48fc0f39cc"
+        },
+        {
+          "extra_count": 6,
+          "counts": {
+            "joins": 529,
+            "hereditary_pass": 298,
+            "retained": 298
+          },
+          "complete": true,
+          "sha256": "20adf01eb521ac58969ed51e8afe232e09f6ca6768c863572bbc035e345240dc"
+        },
+        {
+          "extra_count": 7,
+          "counts": {
+            "joins": 104,
+            "hereditary_pass": 40,
+            "retained": 40
+          },
+          "complete": true,
+          "sha256": "e150228595503a6a6bf806704860ad07eeb006e58b21d2810af3fa54df9e39bd"
+        },
+        {
+          "extra_count": 8,
+          "counts": {
+            "joins": 4,
+            "retained": 0
+          },
+          "complete": true,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      ],
+      "basis_cache": 25843,
+      "star_cache": 31949,
+      "basis_reasons": {
+        "global_chart": 100,
+        "excess_index": 20
+      },
+      "seconds": 0.30296904200076824,
+      "data_file": "chart-671-128.json.gz"
+    },
+    {
+      "chart": [
+        691,
+        0
+      ],
+      "index": 1,
+      "candidate_count": 59,
+      "status": "complete",
+      "layers": [
+        {
+          "extra_count": 1,
+          "counts": {
+            "joins": 53,
+            "hereditary_pass": 53,
+            "basis": 32,
+            "retained": 21
+          },
+          "complete": true,
+          "sha256": "c7b37178256a5d2b3f18dafc53ec651ff379cfa45fa2b0f9725fbca6325d8985"
+        },
+        {
+          "extra_count": 2,
+          "counts": {
+            "joins": 210,
+            "hereditary_pass": 210,
+            "basis": 36,
+            "pair": 3,
+            "retained": 171
+          },
+          "complete": true,
+          "sha256": "e8caf44b3a32f8c155d3ab65c4347733bf3957b7c5109cfefefcb26706a0103f"
+        },
+        {
+          "extra_count": 3,
+          "counts": {
+            "joins": 873,
+            "hereditary_pass": 758,
+            "basis": 103,
+            "retained": 655
+          },
+          "complete": true,
+          "sha256": "a78fc59baa6f2b7ee8ce3d43afc2848fa719e8b30e97f84af985068fcc25f2bb"
+        },
+        {
+          "extra_count": 4,
+          "counts": {
+            "joins": 1828,
+            "hereditary_pass": 1332,
+            "basis": 27,
+            "starfree8": 24,
+            "retained": 1281
+          },
+          "complete": true,
+          "sha256": "8dec70ac335a49fe958e6daf8cb6cee4d3cf12104c2612f0d37f247f91aff551"
+        },
+        {
+          "extra_count": 5,
+          "counts": {
+            "joins": 1882,
+            "hereditary_pass": 1260,
+            "basis": 9,
+            "retained": 1251
+          },
+          "complete": true,
+          "sha256": "7624b1253eb7102e111fcb82b45442c250623d151a62581ef363393df05c9f70"
+        },
+        {
+          "extra_count": 6,
+          "counts": {
+            "joins": 892,
+            "hereditary_pass": 555,
+            "starfree8": 3,
+            "retained": 552
+          },
+          "complete": true,
+          "sha256": "235222226f8c5b4d227448d15bbdfe6a46c9dd3c1215b46c3d508d7d82588110"
+        },
+        {
+          "extra_count": 7,
+          "counts": {
+            "joins": 153,
+            "hereditary_pass": 66,
+            "retained": 66
+          },
+          "complete": true,
+          "sha256": "b850785ea11dc86e67fe68973fe590d05b52fb5bb002802765db25d67801218d"
+        },
+        {
+          "extra_count": 8,
+          "counts": {
+            "joins": 2,
+            "retained": 0
+          },
+          "complete": true,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      ],
+      "basis_cache": 44272,
+      "star_cache": 57197,
+      "basis_reasons": {
+        "global_chart": 173,
+        "excess_index": 34
+      },
+      "seconds": 0.4688347920018714,
+      "data_file": "chart-691-0.json.gz"
+    },
+    {
+      "chart": [
+        692,
+        0
+      ],
+      "index": 1,
+      "candidate_count": 64,
+      "status": "complete",
+      "layers": [
+        {
+          "extra_count": 1,
+          "counts": {
+            "joins": 58,
+            "hereditary_pass": 58,
+            "basis": 8,
+            "retained": 50
+          },
+          "complete": true,
+          "sha256": "c2e936fbb27d30185d888e26badb4069ea3c3d79a38db54e4a4aa61a84c3fa4f"
+        },
+        {
+          "extra_count": 2,
+          "counts": {
+            "joins": 1225,
+            "hereditary_pass": 1225,
+            "basis": 522,
+            "pair": 184,
+            "retained": 519
+          },
+          "complete": true,
+          "sha256": "0ef21955569020dc7c7ae0e75c79126515c92d33b6f572e1ac9623f889b269fc"
+        },
+        {
+          "extra_count": 3,
+          "counts": {
+            "joins": 4688,
+            "hereditary_pass": 2616,
+            "basis": 342,
+            "retained": 2274
+          },
+          "complete": true,
+          "sha256": "bafadb84be8259e5459639e3b1687f0cb5fd9b418da7e5e2b91035576abd84c5"
+        },
+        {
+          "extra_count": 4,
+          "counts": {
+            "joins": 9333,
+            "hereditary_pass": 5109,
+            "basis": 120,
+            "starfree8": 34,
+            "retained": 4955
+          },
+          "complete": true,
+          "sha256": "f07a6ba676582026eccdc1848acae2a988e6ef374f6fdac7330ac671efe75809"
+        },
+        {
+          "extra_count": 5,
+          "counts": {
+            "joins": 9988,
+            "hereditary_pass": 5538,
+            "basis": 44,
+            "starfree8": 60,
+            "retained": 5434
+          },
+          "complete": true,
+          "sha256": "407aa4342022085dbe5c87bd9ea61b545cc0b28af85bde5a91e94a705c3fed7b"
+        },
+        {
+          "extra_count": 6,
+          "counts": {
+            "joins": 5144,
+            "hereditary_pass": 2623,
+            "starfree8": 42,
+            "retained": 2581
+          },
+          "complete": true,
+          "sha256": "81bce028269e1d37ca87f9805b3caa607ea3513eece144e8086a19b78e9c0da1"
+        },
+        {
+          "extra_count": 7,
+          "counts": {
+            "joins": 933,
+            "hereditary_pass": 312,
+            "retained": 312
+          },
+          "complete": true,
+          "sha256": "76e6a4dd247afc8c535aff0f1386eb164b92d66882ef63373d6d69a8176cc356"
+        },
+        {
+          "extra_count": 8,
+          "counts": {
+            "joins": 14,
+            "retained": 0
+          },
+          "complete": true,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      ],
+      "basis_cache": 167720,
+      "star_cache": 239055,
+      "basis_reasons": {
+        "global_chart": 888,
+        "excess_index": 148
+      },
+      "seconds": 1.8650519590009935,
+      "data_file": "chart-692-0.json.gz"
+    },
+    {
+      "chart": [
+        693,
+        0
+      ],
+      "index": 1,
+      "candidate_count": 64,
+      "status": "complete",
+      "layers": [
+        {
+          "extra_count": 1,
+          "counts": {
+            "joins": 58,
+            "hereditary_pass": 58,
+            "basis": 16,
+            "retained": 42
+          },
+          "complete": true,
+          "sha256": "3a5819f5cd572839ffccd07fda4390bb3a3cc1f7ed63e4fc057b1d034ba031d8"
+        },
+        {
+          "extra_count": 2,
+          "counts": {
+            "joins": 861,
+            "hereditary_pass": 861,
+            "basis": 370,
+            "pair": 112,
+            "retained": 379
+          },
+          "complete": true,
+          "sha256": "db681ab7cb849ccadabf2dd7ce762ae04bd3fa103192390d4da37b73d03e44b2"
+        },
+        {
+          "extra_count": 3,
+          "counts": {
+            "joins": 2669,
+            "hereditary_pass": 1622,
+            "basis": 200,
+            "retained": 1422
+          },
+          "complete": true,
+          "sha256": "fc45632550f36ddcbc39f89d6e65045bd9382877c19e74dfb7965127181aee5c"
+        },
+        {
+          "extra_count": 4,
+          "counts": {
+            "joins": 4742,
+            "hereditary_pass": 2751,
+            "basis": 28,
+            "starfree8": 24,
+            "retained": 2699
+          },
+          "complete": true,
+          "sha256": "907826677708cc5c09243709a1abe52c122223ed434c279d65541012c565ac84"
+        },
+        {
+          "extra_count": 5,
+          "counts": {
+            "joins": 4671,
+            "hereditary_pass": 2662,
+            "basis": 12,
+            "starfree8": 40,
+            "retained": 2610
+          },
+          "complete": true,
+          "sha256": "b84dde7c4c22c8ce418dffd6cc132faadb79c89e0b45485e783d1de79c305fda"
+        },
+        {
+          "extra_count": 6,
+          "counts": {
+            "joins": 2242,
+            "hereditary_pass": 1163,
+            "starfree8": 32,
+            "retained": 1131
+          },
+          "complete": true,
+          "sha256": "f72a39bad4273c76bd0ae4cff66cd72b673a4c8c619c82399d8a6be53c591f85"
+        },
+        {
+          "extra_count": 7,
+          "counts": {
+            "joins": 391,
+            "hereditary_pass": 142,
+            "retained": 142
+          },
+          "complete": true,
+          "sha256": "34dc998ddf4d843e179b259a1db82f1cfa8aa0873dfa5f25f46c143a89e478b6"
+        },
+        {
+          "extra_count": 8,
+          "counts": {
+            "joins": 7,
+            "retained": 0
+          },
+          "complete": true,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      ],
+      "basis_cache": 94432,
+      "star_cache": 120395,
+      "basis_reasons": {
+        "global_chart": 514,
+        "excess_index": 112
+      },
+      "seconds": 1.0022412079997594,
+      "data_file": "chart-693-0.json.gz"
+    },
+    {
+      "chart": [
+        693,
+        512
+      ],
+      "index": 1,
+      "candidate_count": 44,
+      "status": "complete",
+      "layers": [
+        {
+          "extra_count": 1,
+          "counts": {
+            "joins": 38,
+            "hereditary_pass": 38,
+            "basis": 32,
+            "retained": 6
+          },
+          "complete": true,
+          "sha256": "af65a8f0a4bb65266da139a005dc2a36c553c2d0b9c3d0c9e9a081f98657dd5f"
+        },
+        {
+          "extra_count": 2,
+          "counts": {
+            "joins": 15,
+            "hereditary_pass": 15,
+            "retained": 15
+          },
+          "complete": true,
+          "sha256": "d9b85eba90894d129a8ec9e9e0cd4d3bdc4646145283017dfb5f6fc8696fbb89"
+        },
+        {
+          "extra_count": 3,
+          "counts": {
+            "joins": 20,
+            "hereditary_pass": 20,
+            "retained": 20
+          },
+          "complete": true,
+          "sha256": "9fff5f7aec671c6e77fbbcf1b07349e6e62a21e11b84439bc565ed45052c02a9"
+        },
+        {
+          "extra_count": 4,
+          "counts": {
+            "joins": 15,
+            "hereditary_pass": 15,
+            "retained": 15
+          },
+          "complete": true,
+          "sha256": "c92aac44f80650c678ca8fd80397ab3bc6ecc75583e1cd5ec3848772566a78a1"
+        },
+        {
+          "extra_count": 5,
+          "counts": {
+            "joins": 6,
+            "hereditary_pass": 6,
+            "retained": 6
+          },
+          "complete": true,
+          "sha256": "75e3c7012b17b1cc40904d7e5ce2e44630110bcd4419cd0303e30df6b341ad89"
+        },
+        {
+          "extra_count": 6,
+          "counts": {
+            "joins": 1,
+            "hereditary_pass": 1,
+            "retained": 1
+          },
+          "complete": true,
+          "sha256": "6bf02bf50c939417cdc291012740404e4d97c5896462ee002674d2157aede2e1"
+        },
+        {
+          "extra_count": 7,
+          "counts": {
+            "retained": 0
+          },
+          "complete": true,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      ],
+      "basis_cache": 963,
+      "star_cache": 495,
+      "basis_reasons": {
+        "global_chart": 32
+      },
+      "seconds": 0.03605816700292053,
+      "data_file": "chart-693-512.json.gz"
+    },
+    {
+      "chart": [
+        694,
+        0
+      ],
+      "index": 1,
+      "candidate_count": 52,
+      "status": "complete",
+      "layers": [
+        {
+          "extra_count": 1,
+          "counts": {
+            "joins": 46,
+            "hereditary_pass": 46,
+            "basis": 24,
+            "retained": 22
+          },
+          "complete": true,
+          "sha256": "e74e683888a8e3967496b06f71f70038f81b89ec9b551f9edaf2134ba78a87b5"
+        },
+        {
+          "extra_count": 2,
+          "counts": {
+            "joins": 231,
+            "hereditary_pass": 231,
+            "basis": 56,
+            "pair": 5,
+            "retained": 170
+          },
+          "complete": true,
+          "sha256": "cb2e01f66e354c56682d650551e11574c8dc3e11bcf25f4fd2a1a1f2317c74a5"
+        },
+        {
+          "extra_count": 3,
+          "counts": {
+            "joins": 898,
+            "hereditary_pass": 702,
+            "basis": 71,
+            "retained": 631
+          },
+          "complete": true,
+          "sha256": "8f931752ca1fd177f7d00c867ff2e185ee19b00994da1fab106bf58adfe7fd13"
+        },
+        {
+          "extra_count": 4,
+          "counts": {
+            "joins": 1825,
+            "hereditary_pass": 1269,
+            "basis": 30,
+            "starfree8": 8,
+            "retained": 1231
+          },
+          "complete": true,
+          "sha256": "06fc77bbd483d73529e157e4b2b70f533d5941917a3edf3acefe50907735e5dc"
+        },
+        {
+          "extra_count": 5,
+          "counts": {
+            "joins": 1962,
+            "hereditary_pass": 1270,
+            "starfree8": 17,
+            "basis": 11,
+            "retained": 1242
+          },
+          "complete": true,
+          "sha256": "7f2d3b49dbe8ee878252ee392ec0ce8646fa3289012c5ff5ccf44ed962226d9e"
+        },
+        {
+          "extra_count": 6,
+          "counts": {
+            "joins": 1027,
+            "hereditary_pass": 555,
+            "starfree8": 2,
+            "retained": 553
+          },
+          "complete": true,
+          "sha256": "e96e4efe11f6ff811242b5a98cd8d55e92fb81d408ee94953b051d47eda1a73f"
+        },
+        {
+          "extra_count": 7,
+          "counts": {
+            "joins": 200,
+            "hereditary_pass": 67,
+            "retained": 67
+          },
+          "complete": true,
+          "sha256": "ccc1e414dcf6c5d854d9a8664c032d2dd7727dcefa1579e010f967f755294795"
+        },
+        {
+          "extra_count": 8,
+          "counts": {
+            "joins": 4,
+            "retained": 0
+          },
+          "complete": true,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      ],
+      "basis_cache": 42683,
+      "star_cache": 56181,
+      "basis_reasons": {
+        "global_chart": 165,
+        "excess_index": 27
+      },
+      "seconds": 0.4351314170053229,
+      "data_file": "chart-694-0.json.gz"
+    },
+    {
+      "chart": [
+        695,
+        0
+      ],
+      "index": 1,
+      "candidate_count": 49,
+      "status": "complete",
+      "layers": [
+        {
+          "extra_count": 1,
+          "counts": {
+            "joins": 43,
+            "hereditary_pass": 43,
+            "basis": 29,
+            "retained": 14
+          },
+          "complete": true,
+          "sha256": "5103580ade29e4ed7cbecd72a50763144d1e80a3ba071fd9921b9af0efcb9a7c"
+        },
+        {
+          "extra_count": 2,
+          "counts": {
+            "joins": 91,
+            "hereditary_pass": 91,
+            "basis": 18,
+            "retained": 73
+          },
+          "complete": true,
+          "sha256": "c65fdea6646f96943f7798455442d43a762dbdf384c706cad0bc9cd0e4702cf9"
+        },
+        {
+          "extra_count": 3,
+          "counts": {
+            "joins": 241,
+            "hereditary_pass": 204,
+            "basis": 4,
+            "retained": 200
+          },
+          "complete": true,
+          "sha256": "d8ceeeccbbd245fb12f0a16a745476320fcf64b91c0e2f380384be428b4ed338"
+        },
+        {
+          "extra_count": 4,
+          "counts": {
+            "joins": 367,
+            "hereditary_pass": 325,
+            "basis": 8,
+            "starfree8": 7,
+            "retained": 310
+          },
+          "complete": true,
+          "sha256": "cd490d4c54691ef7c7e44d584c686a04d131fb7316e601acbe4fe4cde41aa3da"
+        },
+        {
+          "extra_count": 5,
+          "counts": {
+            "joins": 342,
+            "hereditary_pass": 256,
+            "basis": 2,
+            "starfree8": 1,
+            "retained": 253
+          },
+          "complete": true,
+          "sha256": "01425f15e7cb704a3bc2e3f7f084f9f542bd57a133907f6e5de03772b5ce0426"
+        },
+        {
+          "extra_count": 6,
+          "counts": {
+            "joins": 167,
+            "hereditary_pass": 94,
+            "retained": 94
+          },
+          "complete": true,
+          "sha256": "fb77e4db4eaf73228ebd63fdb85894741203775512fd22a88c8e5f3ab892fc6d"
+        },
+        {
+          "extra_count": 7,
+          "counts": {
+            "joins": 29,
+            "hereditary_pass": 11,
+            "retained": 11
+          },
+          "complete": true,
+          "sha256": "db7bcde9a01df805f5d0e915d27f6e921a232afbc3095db2285779b5486b5d11"
+        },
+        {
+          "extra_count": 8,
+          "counts": {
+            "retained": 0
+          },
+          "complete": true,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      ],
+      "basis_cache": 11764,
+      "star_cache": 12506,
+      "basis_reasons": {
+        "global_chart": 50,
+        "excess_index": 11
+      },
+      "seconds": 0.13526550000096904,
+      "data_file": "chart-695-0.json.gz"
+    },
+    {
+      "chart": [
+        700,
+        0
+      ],
+      "index": 1,
+      "candidate_count": 50,
+      "status": "complete",
+      "layers": [
+        {
+          "extra_count": 1,
+          "counts": {
+            "joins": 44,
+            "hereditary_pass": 44,
+            "basis": 20,
+            "retained": 24
+          },
+          "complete": true,
+          "sha256": "1c039df4499daa3307f0dd46575980879e27c8042137f0e3b56a96863b26da60"
+        },
+        {
+          "extra_count": 2,
+          "counts": {
+            "joins": 276,
+            "hereditary_pass": 276,
+            "basis": 65,
+            "pair": 10,
+            "retained": 201
+          },
+          "complete": true,
+          "sha256": "921c55467a11b71fd1c6a5eb70fd3a2ec05e28e5f8c39abac78d0ddf7e91493d"
+        },
+        {
+          "extra_count": 3,
+          "counts": {
+            "joins": 1198,
+            "hereditary_pass": 898,
+            "basis": 99,
+            "retained": 799
+          },
+          "complete": true,
+          "sha256": "e020d5a26717aaa2093cde77160764e4b792c487e1863fdd7374178f9da7ee89"
+        },
+        {
+          "extra_count": 4,
+          "counts": {
+            "joins": 2614,
+            "hereditary_pass": 1710,
+            "basis": 36,
+            "starfree8": 2,
+            "retained": 1672
+          },
+          "complete": true,
+          "sha256": "68517b1d32bc18757e8d97a7d3c1dbf5c4aa579dc662e8490c09ee3c0c7264e7"
+        },
+        {
+          "extra_count": 5,
+          "counts": {
+            "joins": 3038,
+            "hereditary_pass": 1851,
+            "basis": 8,
+            "starfree8": 34,
+            "retained": 1809
+          },
+          "complete": true,
+          "sha256": "ae0d9c04c3f97e002f42b80b658075538dcbaf731c81cd871169f5cbfd9168da"
+        },
+        {
+          "extra_count": 6,
+          "counts": {
+            "joins": 1723,
+            "hereditary_pass": 894,
+            "starfree8": 15,
+            "basis": 2,
+            "retained": 877
+          },
+          "complete": true,
+          "sha256": "90cbd3a34aebb4a115490be62f3cae4b2a91ed44d42be947b97a43a801e99726"
+        },
+        {
+          "extra_count": 7,
+          "counts": {
+            "joins": 351,
+            "hereditary_pass": 110,
+            "starfree8": 2,
+            "retained": 108
+          },
+          "complete": true,
+          "sha256": "2303cee0faa46969c342610000424329997244caa600285e64b9580489b52b03"
+        },
+        {
+          "extra_count": 8,
+          "counts": {
+            "joins": 7,
+            "retained": 0
+          },
+          "complete": true,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      ],
+      "basis_cache": 57133,
+      "star_cache": 80613,
+      "basis_reasons": {
+        "global_chart": 207,
+        "excess_index": 23
+      },
+      "seconds": 0.5944033330015372,
+      "data_file": "chart-700-0.json.gz"
+    },
+    {
+      "chart": [
+        701,
+        0
+      ],
+      "index": 1,
+      "candidate_count": 52,
+      "status": "complete",
+      "layers": [
+        {
+          "extra_count": 1,
+          "counts": {
+            "joins": 46,
+            "hereditary_pass": 46,
+            "basis": 26,
+            "retained": 20
+          },
+          "complete": true,
+          "sha256": "346eae2575a6d7712317b1d4109b856ecf64d96d2536c031fd0439263874f74b"
+        },
+        {
+          "extra_count": 2,
+          "counts": {
+            "joins": 190,
+            "hereditary_pass": 190,
+            "basis": 46,
+            "pair": 3,
+            "retained": 141
+          },
+          "complete": true,
+          "sha256": "e71b4f6f49e83d145a6d19dfeab00e44405e5ccfdfeb21fa009abca8d1a6afec"
+        },
+        {
+          "extra_count": 3,
+          "counts": {
+            "joins": 716,
+            "hereditary_pass": 527,
+            "basis": 47,
+            "retained": 480
+          },
+          "complete": true,
+          "sha256": "f22b455779e71abd56e96f98aa3fa58175ae610e2a0c9368d0ec50b8f2b999f2"
+        },
+        {
+          "extra_count": 4,
+          "counts": {
+            "joins": 1371,
+            "hereditary_pass": 901,
+            "basis": 15,
+            "starfree8": 11,
+            "retained": 875
+          },
+          "complete": true,
+          "sha256": "7d76024924ac777b17a80e8ae10a76d6d566dcdb8d6e16be14af145ab9ec1c9c"
+        },
+        {
+          "extra_count": 5,
+          "counts": {
+            "joins": 1409,
+            "hereditary_pass": 846,
+            "basis": 4,
+            "starfree8": 13,
+            "retained": 829
+          },
+          "complete": true,
+          "sha256": "47f177edcbb5bcd833348dceca5bef198ce85b13ed7148513eab5443076b7954"
+        },
+        {
+          "extra_count": 6,
+          "counts": {
+            "joins": 688,
+            "hereditary_pass": 360,
+            "starfree8": 1,
+            "retained": 359
+          },
+          "complete": true,
+          "sha256": "6ccac01b3dbb82f61ea10af348856276ea14bf6260763ae7f30123be0c9f1852"
+        },
+        {
+          "extra_count": 7,
+          "counts": {
+            "joins": 126,
+            "hereditary_pass": 46,
+            "starfree8": 1,
+            "retained": 45
+          },
+          "complete": true,
+          "sha256": "76a892981dbe9d6860cd9d5bf9bc84a84a6e5d77810c13f7f4cdd1624d36a1ee"
+        },
+        {
+          "extra_count": 8,
+          "counts": {
+            "joins": 3,
+            "retained": 0
+          },
+          "complete": true,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      ],
+      "basis_cache": 31112,
+      "star_cache": 38649,
+      "basis_reasons": {
+        "global_chart": 116,
+        "excess_index": 22
+      },
+      "seconds": 0.31478345800132956,
+      "data_file": "chart-701-0.json.gz"
+    },
+    {
+      "chart": [
+        758,
+        0
+      ],
+      "index": 1,
+      "candidate_count": 43,
+      "status": "complete",
+      "layers": [
+        {
+          "extra_count": 1,
+          "counts": {
+            "joins": 37,
+            "hereditary_pass": 37,
+            "basis": 27,
+            "retained": 10
+          },
+          "complete": true,
+          "sha256": "ef66186dcf8c64999396275627fe141df91d7d280bed2ddc0e9ec7dcc0419a27"
+        },
+        {
+          "extra_count": 2,
+          "counts": {
+            "joins": 45,
+            "hereditary_pass": 45,
+            "basis": 2,
+            "retained": 43
+          },
+          "complete": true,
+          "sha256": "c82cb660ffeafc4658a7f5507d0278802e063c6d88352694f7d8e21212a97c93"
+        },
+        {
+          "extra_count": 3,
+          "counts": {
+            "joins": 105,
+            "hereditary_pass": 105,
+            "basis": 2,
+            "retained": 103
+          },
+          "complete": true,
+          "sha256": "2efd4ab14268388debf20d6e47681dc36fe2de011e7730ce4917c4b8c229807d"
+        },
+        {
+          "extra_count": 4,
+          "counts": {
+            "joins": 158,
+            "hereditary_pass": 149,
+            "basis": 4,
+            "retained": 145
+          },
+          "complete": true,
+          "sha256": "b1c993da8eabd57141bfc17f398f57d31d96f0b976cdde5f3bf0ac92e4b78c0a"
+        },
+        {
+          "extra_count": 5,
+          "counts": {
+            "joins": 146,
+            "hereditary_pass": 118,
+            "starfree8": 4,
+            "retained": 114
+          },
+          "complete": true,
+          "sha256": "434d9adec7f30920bd7aad02d55cb7bc4ce795875359b8dbedaa69fe146f09ad"
+        },
+        {
+          "extra_count": 6,
+          "counts": {
+            "joins": 72,
+            "hereditary_pass": 43,
+            "retained": 43
+          },
+          "complete": true,
+          "sha256": "4b459ec484f1d28520e18ba2b5f42b1e6220152e69750366075f9aaf3e9ad4eb"
+        },
+        {
+          "extra_count": 7,
+          "counts": {
+            "joins": 20,
+            "hereditary_pass": 5,
+            "retained": 5
+          },
+          "complete": true,
+          "sha256": "799d7177509dbf773e1f0ee78a319ceac668f4627c0d9861ecb78d287c38285e"
+        },
+        {
+          "extra_count": 8,
+          "counts": {
+            "joins": 2,
+            "retained": 0
+          },
+          "complete": true,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      ],
+      "basis_cache": 5788,
+      "star_cache": 5823,
+      "basis_reasons": {
+        "global_chart": 33,
+        "excess_index": 2
+      },
+      "seconds": 0.07276295899646357,
+      "data_file": "chart-758-0.json.gz"
+    },
+    {
+      "chart": [
+        760,
+        0
+      ],
+      "index": 1,
+      "candidate_count": 46,
+      "status": "complete",
+      "layers": [
+        {
+          "extra_count": 1,
+          "counts": {
+            "joins": 40,
+            "hereditary_pass": 40,
+            "basis": 20,
+            "retained": 20
+          },
+          "complete": true,
+          "sha256": "7246dc9ef4c9c3f0bbe9cc2dafd7856bee7165ae585364585e438395737a9d5b"
+        },
+        {
+          "extra_count": 2,
+          "counts": {
+            "joins": 190,
+            "hereditary_pass": 190,
+            "basis": 39,
+            "pair": 3,
+            "retained": 148
+          },
+          "complete": true,
+          "sha256": "58c30ac805b4061a2a68800adbfdd761e6b40020a0c322cd7a2908bd044e39af"
+        },
+        {
+          "extra_count": 3,
+          "counts": {
+            "joins": 786,
+            "hereditary_pass": 601,
+            "basis": 60,
+            "retained": 541
+          },
+          "complete": true,
+          "sha256": "45aa0169f274f9ee602a60db9629ea547511ec1478ec75dd3f327d3cb685c1f4"
+        },
+        {
+          "extra_count": 4,
+          "counts": {
+            "joins": 1689,
+            "hereditary_pass": 1105,
+            "basis": 52,
+            "retained": 1053
+          },
+          "complete": true,
+          "sha256": "9ad0194354d209a041710141edd01e10fa1190edb5e3c584c39840d8ad0cef19"
+        },
+        {
+          "extra_count": 5,
+          "counts": {
+            "joins": 1915,
+            "hereditary_pass": 1104,
+            "basis": 4,
+            "starfree8": 19,
+            "retained": 1081
+          },
+          "complete": true,
+          "sha256": "2b9dc8148911bee65d53774d5f8afef30908d8126370d613c2c4ece9716b5f48"
+        },
+        {
+          "extra_count": 6,
+          "counts": {
+            "joins": 1054,
+            "hereditary_pass": 501,
+            "starfree8": 6,
+            "retained": 495
+          },
+          "complete": true,
+          "sha256": "86acb48518074b46fecba111e07f6d63bb64e3c8629bc52bdcb04bb94c0f08da"
+        },
+        {
+          "extra_count": 7,
+          "counts": {
+            "joins": 200,
+            "hereditary_pass": 60,
+            "retained": 60
+          },
+          "complete": true,
+          "sha256": "bf43f26433cb78c9085c0dd3e571afbd83d89c4be31179a9acb39ef579f84d03"
+        },
+        {
+          "extra_count": 8,
+          "counts": {
+            "joins": 1,
+            "retained": 0
+          },
+          "complete": true,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      ],
+      "basis_cache": 36736,
+      "star_cache": 48883,
+      "basis_reasons": {
+        "global_chart": 160,
+        "excess_index": 15
+      },
+      "seconds": 0.37132604100042954,
+      "data_file": "chart-760-0.json.gz"
+    },
+    {
+      "chart": [
+        761,
+        128
+      ],
+      "index": 1,
+      "candidate_count": 48,
+      "status": "complete",
+      "layers": [
+        {
+          "extra_count": 1,
+          "counts": {
+            "joins": 42,
+            "hereditary_pass": 42,
+            "basis": 23,
+            "retained": 19
+          },
+          "complete": true,
+          "sha256": "2a0db103c422a740e7ad02c9a435eac1b6029dbd946fa761926f3dc392df092c"
+        },
+        {
+          "extra_count": 2,
+          "counts": {
+            "joins": 171,
+            "hereditary_pass": 171,
+            "basis": 42,
+            "pair": 2,
+            "retained": 127
+          },
+          "complete": true,
+          "sha256": "9c306386a6b1369200158b6d95e5a7d3a525dff50574483e7b6ca2b730d706dc"
+        },
+        {
+          "extra_count": 3,
+          "counts": {
+            "joins": 642,
+            "hereditary_pass": 450,
+            "basis": 28,
+            "retained": 422
+          },
+          "complete": true,
+          "sha256": "d9c51466ab91852c23856a6891e740b7603ab15f676f95a60b00e03a99e4b11a"
+        },
+        {
+          "extra_count": 4,
+          "counts": {
+            "joins": 1254,
+            "hereditary_pass": 776,
+            "basis": 16,
+            "starfree8": 12,
+            "retained": 748
+          },
+          "complete": true,
+          "sha256": "c7d70c43a710298ba47d0065cac0b290517d7be0dbc66a22f2960eace2e24640"
+        },
+        {
+          "extra_count": 5,
+          "counts": {
+            "joins": 1245,
+            "hereditary_pass": 695,
+            "basis": 5,
+            "starfree8": 2,
+            "retained": 688
+          },
+          "complete": true,
+          "sha256": "581e31c77f8eef99ef0c0cf33828009c903d67c1de1d934d8980d54fd13f2fd8"
+        },
+        {
+          "extra_count": 6,
+          "counts": {
+            "joins": 568,
+            "hereditary_pass": 292,
+            "starfree8": 1,
+            "retained": 291
+          },
+          "complete": true,
+          "sha256": "0b28ec783f78aa57ac7c676990398503dd8674b24443d56421ded463e667fe77"
+        },
+        {
+          "extra_count": 7,
+          "counts": {
+            "joins": 104,
+            "hereditary_pass": 36,
+            "retained": 36
+          },
+          "complete": true,
+          "sha256": "f3f84ae58314baa282cd1a93ce384e678e3de6e45021ea58cb77cdd1d4a62cb5"
+        },
+        {
+          "extra_count": 8,
+          "counts": {
+            "retained": 0
+          },
+          "complete": true,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      ],
+      "basis_cache": 26735,
+      "star_cache": 32330,
+      "basis_reasons": {
+        "global_chart": 95,
+        "excess_index": 19
+      },
+      "seconds": 0.2786718330025906,
+      "data_file": "chart-761-128.json.gz"
+    },
+    {
+      "chart": [
+        762,
+        0
+      ],
+      "index": 1,
+      "candidate_count": 49,
+      "status": "complete",
+      "layers": [
+        {
+          "extra_count": 1,
+          "counts": {
+            "joins": 43,
+            "hereditary_pass": 43,
+            "basis": 22,
+            "retained": 21
+          },
+          "complete": true,
+          "sha256": "fca3194d970ad2edf297e56d7dd209d3d6aac203a768e9bf59bffd6a2ea1e45d"
+        },
+        {
+          "extra_count": 2,
+          "counts": {
+            "joins": 210,
+            "hereditary_pass": 210,
+            "basis": 65,
+            "pair": 3,
+            "retained": 142
+          },
+          "complete": true,
+          "sha256": "4082d2069e8d7e18f9fe9617e0214c9c384ee01a1504a655f753fb478b9d2b91"
+        },
+        {
+          "extra_count": 3,
+          "counts": {
+            "joins": 717,
+            "hereditary_pass": 492,
+            "basis": 21,
+            "retained": 471
+          },
+          "complete": true,
+          "sha256": "0096791d2986103db35209e991eded56b0d7762350139e861b5b8201c08556f0"
+        },
+        {
+          "extra_count": 4,
+          "counts": {
+            "joins": 1326,
+            "hereditary_pass": 880,
+            "basis": 22,
+            "starfree8": 9,
+            "retained": 849
+          },
+          "complete": true,
+          "sha256": "7a34475f6dc3d719c76671a02e2e9e5e578afe51bc4ca9845e17aae0e43ac930"
+        },
+        {
+          "extra_count": 5,
+          "counts": {
+            "joins": 1330,
+            "hereditary_pass": 814,
+            "basis": 3,
+            "starfree8": 4,
+            "retained": 807
+          },
+          "complete": true,
+          "sha256": "a112519ddee00afa84e4650eb8bc96f4815e88af006c906ee2bf63212bd1fbcc"
+        },
+        {
+          "extra_count": 6,
+          "counts": {
+            "joins": 640,
+            "hereditary_pass": 358,
+            "starfree8": 9,
+            "retained": 349
+          },
+          "complete": true,
+          "sha256": "b1364f5e9315ba02e32bd82bcfda3710a3a5c73c9590c4ca849ff372411d09b6"
+        },
+        {
+          "extra_count": 7,
+          "counts": {
+            "joins": 116,
+            "hereditary_pass": 44,
+            "retained": 44
+          },
+          "complete": true,
+          "sha256": "cce6ed8597b549defc7dd8338133c55ec6e2373ee71ef7e2c9015d5544c26b84"
+        },
+        {
+          "extra_count": 8,
+          "counts": {
+            "joins": 1,
+            "retained": 0
+          },
+          "complete": true,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      ],
+      "basis_cache": 30222,
+      "star_cache": 37512,
+      "basis_reasons": {
+        "global_chart": 114,
+        "excess_index": 19
+      },
+      "seconds": 0.30705287500313716,
+      "data_file": "chart-762-0.json.gz"
+    },
+    {
+      "chart": [
+        766,
+        0
+      ],
+      "index": 1,
+      "candidate_count": 48,
+      "status": "complete",
+      "layers": [
+        {
+          "extra_count": 1,
+          "counts": {
+            "joins": 42,
+            "hereditary_pass": 42,
+            "basis": 29,
+            "retained": 13
+          },
+          "complete": true,
+          "sha256": "7a25892c541fc00d0f84bd8fdb776c0ca0c59fcaaea3deb22b285fae8c4b15b5"
+        },
+        {
+          "extra_count": 2,
+          "counts": {
+            "joins": 78,
+            "hereditary_pass": 78,
+            "basis": 15,
+            "retained": 63
+          },
+          "complete": true,
+          "sha256": "94c56ac9ef3a3507aadfe131322433835bed3d862f2eac72fa5d99f8737e7fd4"
+        },
+        {
+          "extra_count": 3,
+          "counts": {
+            "joins": 202,
+            "hereditary_pass": 162,
+            "basis": 5,
+            "retained": 157
+          },
+          "complete": true,
+          "sha256": "232add3cce33108234c6aa301e66f9d471aa4ea819398352749c47b9e86da8ce"
+        },
+        {
+          "extra_count": 4,
+          "counts": {
+            "joins": 327,
+            "hereditary_pass": 226,
+            "basis": 3,
+            "starfree8": 6,
+            "retained": 217
+          },
+          "complete": true,
+          "sha256": "37a7d17b4efbb0780fa5fa7bac1adcff3b41d5e2c72316eba3a1bc5d2efe8fd7"
+        },
+        {
+          "extra_count": 5,
+          "counts": {
+            "joins": 299,
+            "hereditary_pass": 153,
+            "starfree8": 1,
+            "retained": 152
+          },
+          "complete": true,
+          "sha256": "9e2c987fc28fb4e55888368b91bcb46dd481a5330a8b018ee4ec047f22010bcd"
+        },
+        {
+          "extra_count": 6,
+          "counts": {
+            "joins": 132,
+            "hereditary_pass": 47,
+            "retained": 47
+          },
+          "complete": true,
+          "sha256": "c70f3b94035b6873ea981529bdbb3067eecb1073d23701be240af4b7cb46c20d"
+        },
+        {
+          "extra_count": 7,
+          "counts": {
+            "joins": 21,
+            "hereditary_pass": 6,
+            "retained": 6
+          },
+          "complete": true,
+          "sha256": "da9cf193a9aa7ce0d9d26129af7298688c9aa89698544f17c1086f5b7d3f46a6"
+        },
+        {
+          "extra_count": 8,
+          "counts": {
+            "joins": 2,
+            "retained": 0
+          },
+          "complete": true,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      ],
+      "basis_cache": 8683,
+      "star_cache": 8108,
+      "basis_reasons": {
+        "global_chart": 41,
+        "excess_index": 11
+      },
+      "seconds": 0.10397020800155587,
+      "data_file": "chart-766-0.json.gz"
+    },
+    {
+      "chart": [
+        1884,
+        0
+      ],
+      "index": 1,
+      "candidate_count": 54,
+      "status": "complete",
+      "layers": [
+        {
+          "extra_count": 1,
+          "counts": {
+            "joins": 48,
+            "hereditary_pass": 48,
+            "basis": 12,
+            "retained": 36
+          },
+          "complete": true,
+          "sha256": "85cd6ec93dcfc2946204601c7e748c8742932109b82ac4bdede10f40ec5b9980"
+        },
+        {
+          "extra_count": 2,
+          "counts": {
+            "joins": 630,
+            "hereditary_pass": 630,
+            "basis": 314,
+            "pair": 71,
+            "retained": 245
+          },
+          "complete": true,
+          "sha256": "e2a936c12c294e94075da1a50c58abc7e6f8b891088e9dd9d76d7cc6cab87ef1"
+        },
+        {
+          "extra_count": 3,
+          "counts": {
+            "joins": 1772,
+            "hereditary_pass": 772,
+            "basis": 24,
+            "retained": 748
+          },
+          "complete": true,
+          "sha256": "12b62f1c1856210036533827aa0f567c2342469c30c62d5a14e77e25f28c92a9"
+        },
+        {
+          "extra_count": 4,
+          "counts": {
+            "joins": 2532,
+            "hereditary_pass": 1243,
+            "basis": 16,
+            "starfree8": 4,
+            "retained": 1223
+          },
+          "complete": true,
+          "sha256": "4c8706030e6ff6434cbf62c8d7dcfff11a7dde6d7163c6d0b9771f5bb16260cc"
+        },
+        {
+          "extra_count": 5,
+          "counts": {
+            "joins": 2036,
+            "hereditary_pass": 1104,
+            "starfree8": 56,
+            "retained": 1048
+          },
+          "complete": true,
+          "sha256": "ee2712ea5c9a2c378a750206f6b5d70c0a2bd7c4460e7f1fb58a4dca98bba943"
+        },
+        {
+          "extra_count": 6,
+          "counts": {
+            "joins": 823,
+            "hereditary_pass": 419,
+            "retained": 419
+          },
+          "complete": true,
+          "sha256": "3c06e547ec76bfcc8255fb49cb58deec83e50dbb3e7942bf9a27375305e1aa56"
+        },
+        {
+          "extra_count": 7,
+          "counts": {
+            "joins": 131,
+            "hereditary_pass": 56,
+            "retained": 56
+          },
+          "complete": true,
+          "sha256": "881058efcd86bc6105a97f82cf228a4d76e71fbb21ed62c2392d20f63c5465ca"
+        },
+        {
+          "extra_count": 8,
+          "counts": {
+            "joins": 1,
+            "retained": 0
+          },
+          "complete": true,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      ],
+      "basis_cache": 45574,
+      "star_cache": 51235,
+      "basis_reasons": {
+        "global_chart": 306,
+        "excess_index": 60
+      },
+      "seconds": 0.5257390409969958,
+      "data_file": "chart-1884-0.json.gz"
+    },
+    {
+      "chart": [
+        1884,
+        256
+      ],
+      "index": 1,
+      "candidate_count": 44,
+      "status": "complete",
+      "layers": [
+        {
+          "extra_count": 1,
+          "counts": {
+            "joins": 38,
+            "hereditary_pass": 38,
+            "basis": 32,
+            "retained": 6
+          },
+          "complete": true,
+          "sha256": "bf37faef8ad2e9818e3622c31982a4b92e027cca4148949065e2bc3e5715fc8d"
+        },
+        {
+          "extra_count": 2,
+          "counts": {
+            "joins": 15,
+            "hereditary_pass": 15,
+            "retained": 15
+          },
+          "complete": true,
+          "sha256": "ee349748a5013d86f87798704dec62868b67520cbab8103aa9358238e4da24e1"
+        },
+        {
+          "extra_count": 3,
+          "counts": {
+            "joins": 20,
+            "hereditary_pass": 20,
+            "retained": 20
+          },
+          "complete": true,
+          "sha256": "eab426d056f34662633d30419642b77c01fcbb585df82ed289e2edd69e4c5187"
+        },
+        {
+          "extra_count": 4,
+          "counts": {
+            "joins": 15,
+            "hereditary_pass": 15,
+            "retained": 15
+          },
+          "complete": true,
+          "sha256": "7b569869655c88dcc44e5bc07bb4b768781c1f93480c160464ab428490735b42"
+        },
+        {
+          "extra_count": 5,
+          "counts": {
+            "joins": 6,
+            "hereditary_pass": 6,
+            "retained": 6
+          },
+          "complete": true,
+          "sha256": "d62f8d26e8d457a5bf8a420cb6eb9e83a21d17ea481396ae43e1e75143b79eae"
+        },
+        {
+          "extra_count": 6,
+          "counts": {
+            "joins": 1,
+            "hereditary_pass": 1,
+            "retained": 1
+          },
+          "complete": true,
+          "sha256": "b9f0436ee258e8953a2709260d1cfb9c0231073b481bffc98d7cf03ab0aafdf4"
+        },
+        {
+          "extra_count": 7,
+          "counts": {
+            "retained": 0
+          },
+          "complete": true,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      ],
+      "basis_cache": 985,
+      "star_cache": 495,
+      "basis_reasons": {
+        "global_chart": 32
+      },
+      "seconds": 0.04287520800426137,
+      "data_file": "chart-1884-256.json.gz"
+    },
+    {
+      "chart": [
+        1885,
+        0
+      ],
+      "index": 1,
+      "candidate_count": 40,
+      "status": "complete",
+      "layers": [
+        {
+          "extra_count": 1,
+          "counts": {
+            "joins": 34,
+            "hereditary_pass": 34,
+            "basis": 24,
+            "retained": 10
+          },
+          "complete": true,
+          "sha256": "9cd1bef398f0d32a738e17a4751eb49c837e341dd00e24ef33e7dad222edc9ec"
+        },
+        {
+          "extra_count": 2,
+          "counts": {
+            "joins": 45,
+            "hereditary_pass": 45,
+            "basis": 1,
+            "retained": 44
+          },
+          "complete": true,
+          "sha256": "1710327540ab4b690138b5a486462a5704aaff557b865f9ee20c347da4fd2cf1"
+        },
+        {
+          "extra_count": 3,
+          "counts": {
+            "joins": 115,
+            "hereditary_pass": 112,
+            "basis": 5,
+            "retained": 107
+          },
+          "complete": true,
+          "sha256": "9772fc5c7366bed3b8cb03bdceccd9adf907f81ec2f272f1ccb8e129b00c8730"
+        },
+        {
+          "extra_count": 4,
+          "counts": {
+            "joins": 182,
+            "hereditary_pass": 156,
+            "basis": 2,
+            "starfree8": 2,
+            "retained": 152
+          },
+          "complete": true,
+          "sha256": "69cde10c5a3a97eb3d308d8e744e464f89f35ae1c1edf5d746f59af692938626"
+        },
+        {
+          "extra_count": 5,
+          "counts": {
+            "joins": 181,
+            "hereditary_pass": 125,
+            "starfree8": 6,
+            "retained": 119
+          },
+          "complete": true,
+          "sha256": "c7e7d284ee1b05c75d848a41d14cc54d801e41f2f45c061f53de704ae580b092"
+        },
+        {
+          "extra_count": 6,
+          "counts": {
+            "joins": 96,
+            "hereditary_pass": 44,
+            "retained": 44
+          },
+          "complete": true,
+          "sha256": "b225523d7c0b59f0437dd8de3a9077a352b72a86a7d31590b23d0e364a7dc55b"
+        },
+        {
+          "extra_count": 7,
+          "counts": {
+            "joins": 18,
+            "hereditary_pass": 5,
+            "retained": 5
+          },
+          "complete": true,
+          "sha256": "abb2c1b58463eb3c14d9ca53051aea108cdc041ed37daeccf58dac150ae3869c"
+        },
+        {
+          "extra_count": 8,
+          "counts": {
+            "retained": 0
+          },
+          "complete": true,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      ],
+      "basis_cache": 6086,
+      "star_cache": 6068,
+      "basis_reasons": {
+        "global_chart": 29,
+        "excess_index": 3
+      },
+      "seconds": 0.0744862080027815,
+      "data_file": "chart-1885-0.json.gz"
+    },
+    {
+      "chart": [
+        1916,
+        0
+      ],
+      "index": 1,
+      "candidate_count": 46,
+      "status": "complete",
+      "layers": [
+        {
+          "extra_count": 1,
+          "counts": {
+            "joins": 40,
+            "hereditary_pass": 40,
+            "basis": 24,
+            "retained": 16
+          },
+          "complete": true,
+          "sha256": "c33426c9151961245ae22264b8d14053f37adfcebaeb41c5d52259360f6bdcb8"
+        },
+        {
+          "extra_count": 2,
+          "counts": {
+            "joins": 120,
+            "hereditary_pass": 120,
+            "basis": 22,
+            "retained": 98
+          },
+          "complete": true,
+          "sha256": "8821d9d18216509041b668ec4ecbb5451cfa893d3de5df3ec6fcf93953ef77a4"
+        },
+        {
+          "extra_count": 3,
+          "counts": {
+            "joins": 378,
+            "hereditary_pass": 326,
+            "basis": 20,
+            "retained": 306
+          },
+          "complete": true,
+          "sha256": "a560228f1d9ec7605d21ff4a4e6128bf4c95851df1e7fbeb078705b4b29e4dc9"
+        },
+        {
+          "extra_count": 4,
+          "counts": {
+            "joins": 680,
+            "hereditary_pass": 534,
+            "starfree8": 4,
+            "basis": 4,
+            "retained": 526
+          },
+          "complete": true,
+          "sha256": "0750720cfb09406a941e522287b8185f2e2ddc3f2a3cba135c1714e864b73851"
+        },
+        {
+          "extra_count": 5,
+          "counts": {
+            "joins": 687,
+            "hereditary_pass": 494,
+            "basis": 2,
+            "starfree8": 12,
+            "retained": 480
+          },
+          "complete": true,
+          "sha256": "1ea77de9b437ef8fd2170373aee0ef7516ae73bfbcadf677afd6164e014544f5"
+        },
+        {
+          "extra_count": 6,
+          "counts": {
+            "joins": 321,
+            "hereditary_pass": 205,
+            "starfree8": 2,
+            "retained": 203
+          },
+          "complete": true,
+          "sha256": "1854c2a82a58f614b47babd10f596a038f731ab9dfaac916a513b713b6ade796"
+        },
+        {
+          "extra_count": 7,
+          "counts": {
+            "joins": 55,
+            "hereditary_pass": 26,
+            "retained": 26
+          },
+          "complete": true,
+          "sha256": "31bf6e70d52804e93acffcf78d90bd6d2c331d859a0f67823d9a95e1e3884050"
+        },
+        {
+          "extra_count": 8,
+          "counts": {
+            "joins": 1,
+            "retained": 0
+          },
+          "complete": true,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      ],
+      "basis_cache": 19052,
+      "star_cache": 22840,
+      "basis_reasons": {
+        "global_chart": 62,
+        "excess_index": 10
+      },
+      "seconds": 0.21243487500032643,
+      "data_file": "chart-1916-0.json.gz"
+    },
+    {
+      "chart": [
+        5905,
+        256
+      ],
+      "index": 2,
+      "candidate_count": 44,
+      "status": "complete",
+      "layers": [
+        {
+          "extra_count": 1,
+          "counts": {
+            "joins": 38,
+            "hereditary_pass": 38,
+            "basis": 20,
+            "retained": 18
+          },
+          "complete": true,
+          "sha256": "313ebf1712b6d36cec01c3c94610ce6765d6ac9d36ffa2a868e2b2fbe006fb28"
+        },
+        {
+          "extra_count": 2,
+          "counts": {
+            "joins": 153,
+            "hereditary_pass": 153,
+            "basis": 9,
+            "retained": 144
+          },
+          "complete": true,
+          "sha256": "c272f9a485c6a6d4be549e8ba0731f79be8a2c8720c352fb0a0e4b3ab7158566"
+        },
+        {
+          "extra_count": 3,
+          "counts": {
+            "joins": 726,
+            "hereditary_pass": 672,
+            "basis": 12,
+            "retained": 660
+          },
+          "complete": true,
+          "sha256": "5e3459f213e510424d6a9af8b59758d26095a77875befa9cc1ca70847f1ed785"
+        },
+        {
+          "extra_count": 4,
+          "counts": {
+            "joins": 2121,
+            "hereditary_pass": 1872,
+            "basis": 162,
+            "retained": 1710
+          },
+          "complete": true,
+          "sha256": "4973b7323d645b0b2a86005c1b103a6a718095917ac9aec7575ea866073aa43b"
+        },
+        {
+          "extra_count": 5,
+          "counts": {
+            "joins": 3317,
+            "hereditary_pass": 2520,
+            "retained": 2520
+          },
+          "complete": true,
+          "sha256": "2692d130b906b4b8783627d3bfadbde0151877716fcc745560f11ee35cb9e8af"
+        },
+        {
+          "extra_count": 6,
+          "counts": {
+            "joins": 2804,
+            "hereditary_pass": 2148,
+            "starfree8": 36,
+            "retained": 2112
+          },
+          "complete": true,
+          "sha256": "399d0b0623d9e56ed36047324729bd46340f1ca1b3dc10d1a14100b3d5986cae"
+        },
+        {
+          "extra_count": 7,
+          "counts": {
+            "joins": 1270,
+            "hereditary_pass": 936,
+            "retained": 936
+          },
+          "complete": true,
+          "sha256": "869204177c53371482cecc7cd521cdf4860568ab9b982eda5763be382a3d8e1c"
+        },
+        {
+          "extra_count": 8,
+          "counts": {
+            "joins": 258,
+            "hereditary_pass": 180,
+            "retained": 180
+          },
+          "complete": true,
+          "sha256": "4c1af0f46aacfc3d522d74c37d5bc61a536aa31b4cf451f45834c14fdc184210"
+        },
+        {
+          "extra_count": 9,
+          "counts": {
+            "joins": 15,
+            "hereditary_pass": 12,
+            "retained": 12
+          },
+          "complete": true,
+          "sha256": "8455fa1aa884d6f73fd6f0db244f9819b340e9415f6188ea7563ee986c32ae4b"
+        },
+        {
+          "extra_count": 10,
+          "counts": {
+            "retained": 0
+          },
+          "complete": true,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      ],
+      "basis_cache": 58819,
+      "star_cache": 117924,
+      "basis_reasons": {
+        "global_chart": 203
+      },
+      "seconds": 1.0671530420004274,
+      "data_file": "chart-5905-256.json.gz"
+    },
+    {
+      "chart": [
+        5949,
+        256
+      ],
+      "index": 1,
+      "candidate_count": 41,
+      "status": "complete",
+      "layers": [
+        {
+          "extra_count": 1,
+          "counts": {
+            "joins": 35,
+            "hereditary_pass": 35,
+            "basis": 26,
+            "retained": 9
+          },
+          "complete": true,
+          "sha256": "db57efe813a51d10c8c98a6984cf779bebd46df012ce201911f43768d38d4a22"
+        },
+        {
+          "extra_count": 2,
+          "counts": {
+            "joins": 36,
+            "hereditary_pass": 36,
+            "retained": 36
+          },
+          "complete": true,
+          "sha256": "484b5051bf12adca93d3f108d070b70f71806a29b99a9f5a91077fda16a80637"
+        },
+        {
+          "extra_count": 3,
+          "counts": {
+            "joins": 84,
+            "hereditary_pass": 84,
+            "basis": 1,
+            "retained": 83
+          },
+          "complete": true,
+          "sha256": "6ffef221dd9de0e0e1de9b6dd1b91769bb3fa3968cf75858a6863604b1116214"
+        },
+        {
+          "extra_count": 4,
+          "counts": {
+            "joins": 123,
+            "hereditary_pass": 120,
+            "basis": 1,
+            "starfree8": 1,
+            "retained": 118
+          },
+          "complete": true,
+          "sha256": "56dc3a616dad408799d799107dc8bcef44eec9953ac54b3e9e6a430d4560e2b0"
+        },
+        {
+          "extra_count": 5,
+          "counts": {
+            "joins": 112,
+            "hereditary_pass": 101,
+            "starfree8": 1,
+            "retained": 100
+          },
+          "complete": true,
+          "sha256": "e4eeb83b61534e6aacd765f3c695b8aa6099111ab3153dbaf946b0afc75ffba2"
+        },
+        {
+          "extra_count": 6,
+          "counts": {
+            "joins": 58,
+            "hereditary_pass": 43,
+            "retained": 43
+          },
+          "complete": true,
+          "sha256": "b7b4a8f9f675e407cb73518286acfecbb7bd96c9f269925c225c6aee697256bc"
+        },
+        {
+          "extra_count": 7,
+          "counts": {
+            "joins": 14,
+            "hereditary_pass": 6,
+            "retained": 6
+          },
+          "complete": true,
+          "sha256": "6bf422f51279fd9d6d4e9119751ab38dab25c970a6102edc62fc80d2452fe88f"
+        },
+        {
+          "extra_count": 8,
+          "counts": {
+            "joins": 1,
+            "retained": 0
+          },
+          "complete": true,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      ],
+      "basis_cache": 4741,
+      "star_cache": 5006,
+      "basis_reasons": {
+        "global_chart": 26,
+        "excess_index": 2
+      },
+      "seconds": 0.06970462499884889,
+      "data_file": "chart-5949-256.json.gz"
+    }
+  ],
+  "status": "complete",
+  "selected_charts": [
+    [
+      656,
+      0
+    ],
+    [
+      657,
+      0
+    ],
+    [
+      659,
+      0
+    ],
+    [
+      662,
+      0
+    ],
+    [
+      663,
+      0
+    ],
+    [
+      671,
+      128
+    ],
+    [
+      691,
+      0
+    ],
+    [
+      692,
+      0
+    ],
+    [
+      693,
+      0
+    ],
+    [
+      693,
+      512
+    ],
+    [
+      694,
+      0
+    ],
+    [
+      695,
+      0
+    ],
+    [
+      700,
+      0
+    ],
+    [
+      701,
+      0
+    ],
+    [
+      758,
+      0
+    ],
+    [
+      760,
+      0
+    ],
+    [
+      761,
+      128
+    ],
+    [
+      762,
+      0
+    ],
+    [
+      766,
+      0
+    ],
+    [
+      1884,
+      0
+    ],
+    [
+      1884,
+      256
+    ],
+    [
+      1885,
+      0
+    ],
+    [
+      1916,
+      0
+    ],
+    [
+      5905,
+      256
+    ],
+    [
+      5949,
+      256
+    ]
+  ],
+  "omitted_charts": [],
+  "seconds": 33.361976250002044
+}

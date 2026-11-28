@@ -1,0 +1,1038 @@
+{
+  "status": "all129_global_basis_exclusions_common_dual_passed",
+  "records": [
+    {
+      "chart": [
+        767,
+        96
+      ],
+      "kind": "weighted_dual",
+      "lower": "377482/250025"
+    },
+    {
+      "chart": [
+        959,
+        128
+      ],
+      "kind": "weighted_dual",
+      "lower": "4528517/3000300"
+    },
+    {
+      "chart": [
+        959,
+        160
+      ],
+      "kind": "weighted_dual",
+      "lower": "31471/20550"
+    },
+    {
+      "chart": [
+        1022,
+        128
+      ],
+      "kind": "weighted_dual",
+      "lower": "765271/500050"
+    },
+    {
+      "chart": [
+        1022,
+        192
+      ],
+      "kind": "weighted_dual",
+      "lower": "4627213/3000300"
+    },
+    {
+      "chart": [
+        1023,
+        128
+      ],
+      "kind": "weighted_dual",
+      "lower": "390111/250025"
+    },
+    {
+      "chart": [
+        1023,
+        160
+      ],
+      "kind": "weighted_dual",
+      "lower": "317317/200020"
+    },
+    {
+      "chart": [
+        1023,
+        224
+      ],
+      "kind": "weighted_dual",
+      "lower": "4778459/3000300"
+    },
+    {
+      "chart": [
+        1759,
+        64
+      ],
+      "kind": "weighted_dual",
+      "lower": "1530541/1000100"
+    },
+    {
+      "chart": [
+        1783,
+        64
+      ],
+      "kind": "weighted_dual",
+      "lower": "2277031/1500150"
+    },
+    {
+      "chart": [
+        1783,
+        1024
+      ],
+      "kind": "weighted_dual",
+      "lower": "376178/250025"
+    },
+    {
+      "chart": [
+        1783,
+        1056
+      ],
+      "kind": "weighted_dual",
+      "lower": "1555089/1000100"
+    },
+    {
+      "chart": [
+        1789,
+        512
+      ],
+      "kind": "weighted_dual",
+      "lower": "4609799/3000300"
+    },
+    {
+      "chart": [
+        1789,
+        1600
+      ],
+      "kind": "weighted_dual",
+      "lower": "4645751/3000300"
+    },
+    {
+      "chart": [
+        1791,
+        64
+      ],
+      "kind": "weighted_dual",
+      "lower": "4701367/3000300"
+    },
+    {
+      "chart": [
+        1791,
+        96
+      ],
+      "kind": "weighted_dual",
+      "lower": "1605809/1000100"
+    },
+    {
+      "chart": [
+        1887,
+        64
+      ],
+      "kind": "weighted_dual",
+      "lower": "1127114/750075"
+    },
+    {
+      "chart": [
+        1915,
+        32
+      ],
+      "kind": "weighted_dual",
+      "lower": "1142719/750075"
+    },
+    {
+      "chart": [
+        1917,
+        1024
+      ],
+      "kind": "weighted_dual",
+      "lower": "1512161/1000100"
+    },
+    {
+      "chart": [
+        1917,
+        1600
+      ],
+      "kind": "weighted_dual",
+      "lower": "1507891/1000100"
+    },
+    {
+      "chart": [
+        1919,
+        32
+      ],
+      "kind": "weighted_dual",
+      "lower": "1549633/1000100"
+    },
+    {
+      "chart": [
+        1919,
+        64
+      ],
+      "kind": "weighted_dual",
+      "lower": "4525849/3000300"
+    },
+    {
+      "chart": [
+        1919,
+        96
+      ],
+      "kind": "weighted_dual",
+      "lower": "4801951/3000300"
+    },
+    {
+      "chart": [
+        1919,
+        256
+      ],
+      "kind": "weighted_dual",
+      "lower": "1135592/750075"
+    },
+    {
+      "chart": [
+        1919,
+        288
+      ],
+      "kind": "weighted_dual",
+      "lower": "1521157/1000100"
+    },
+    {
+      "chart": [
+        2013,
+        64
+      ],
+      "kind": "weighted_dual",
+      "lower": "383268/250025"
+    },
+    {
+      "chart": [
+        2014,
+        128
+      ],
+      "kind": "weighted_dual",
+      "lower": "4672591/3000300"
+    },
+    {
+      "chart": [
+        2014,
+        640
+      ],
+      "kind": "weighted_dual",
+      "lower": "1537927/1000100"
+    },
+    {
+      "chart": [
+        2015,
+        64
+      ],
+      "kind": "weighted_dual",
+      "lower": "161949/100010"
+    },
+    {
+      "chart": [
+        2015,
+        320
+      ],
+      "kind": "weighted_dual",
+      "lower": "1196101/750075"
+    },
+    {
+      "chart": [
+        2015,
+        576
+      ],
+      "kind": "weighted_dual",
+      "lower": "1171781/750075"
+    },
+    {
+      "chart": [
+        2015,
+        640
+      ],
+      "kind": "weighted_dual",
+      "lower": "404124/250025"
+    },
+    {
+      "chart": [
+        2046,
+        64
+      ],
+      "kind": "weighted_dual",
+      "lower": "955157/600060"
+    },
+    {
+      "chart": [
+        2046,
+        320
+      ],
+      "kind": "weighted_dual",
+      "lower": "1222262/750075"
+    },
+    {
+      "chart": [
+        2047,
+        64
+      ],
+      "kind": "weighted_dual",
+      "lower": "196217/120012"
+    },
+    {
+      "chart": [
+        2047,
+        96
+      ],
+      "kind": "weighted_dual",
+      "lower": "1275302/750075"
+    },
+    {
+      "chart": [
+        2047,
+        320
+      ],
+      "kind": "weighted_dual",
+      "lower": "823539/500050"
+    },
+    {
+      "chart": [
+        2047,
+        352
+      ],
+      "kind": "weighted_dual",
+      "lower": "1652467/1000100"
+    },
+    {
+      "chart": [
+        5950,
+        512
+      ],
+      "kind": "weighted_dual",
+      "lower": "1137311/750075"
+    },
+    {
+      "chart": [
+        5951,
+        288
+      ],
+      "kind": "weighted_dual",
+      "lower": "4676011/3000300"
+    },
+    {
+      "chart": [
+        5951,
+        768
+      ],
+      "kind": "weighted_dual",
+      "lower": "1601533/1000100"
+    },
+    {
+      "chart": [
+        5951,
+        1824
+      ],
+      "kind": "weighted_dual",
+      "lower": "388097/250025"
+    },
+    {
+      "chart": [
+        6007,
+        256
+      ],
+      "kind": "weighted_dual",
+      "lower": "4681333/3000300"
+    },
+    {
+      "chart": [
+        6007,
+        352
+      ],
+      "kind": "weighted_dual",
+      "lower": "92111/60006"
+    },
+    {
+      "chart": [
+        6010,
+        1536
+      ],
+      "kind": "weighted_dual",
+      "lower": "1154509/750075"
+    },
+    {
+      "chart": [
+        6011,
+        32
+      ],
+      "kind": "weighted_dual",
+      "lower": "1191878/750075"
+    },
+    {
+      "chart": [
+        6011,
+        288
+      ],
+      "kind": "weighted_dual",
+      "lower": "4667753/3000300"
+    },
+    {
+      "chart": [
+        6014,
+        64
+      ],
+      "kind": "weighted_dual",
+      "lower": "4680791/3000300"
+    },
+    {
+      "chart": [
+        6014,
+        1024
+      ],
+      "kind": "weighted_dual",
+      "lower": "180787/120012"
+    },
+    {
+      "chart": [
+        6014,
+        1344
+      ],
+      "kind": "weighted_dual",
+      "lower": "778773/500050"
+    },
+    {
+      "chart": [
+        6142,
+        64
+      ],
+      "kind": "weighted_dual",
+      "lower": "4922117/3000300"
+    },
+    {
+      "chart": [
+        6142,
+        576
+      ],
+      "kind": "weighted_dual",
+      "lower": "415918/250025"
+    },
+    {
+      "chart": [
+        6143,
+        288
+      ],
+      "kind": "weighted_dual",
+      "lower": "1271176/750075"
+    },
+    {
+      "chart": [
+        6143,
+        480
+      ],
+      "kind": "weighted_dual",
+      "lower": "4909517/3000300"
+    },
+    {
+      "chart": [
+        6143,
+        512
+      ],
+      "kind": "weighted_dual",
+      "lower": "1655303/1000100"
+    },
+    {
+      "chart": [
+        6654,
+        64
+      ],
+      "kind": "weighted_dual",
+      "lower": "481697/300030"
+    },
+    {
+      "chart": [
+        6655,
+        32
+      ],
+      "kind": "weighted_dual",
+      "lower": "2423059/1500150"
+    },
+    {
+      "chart": [
+        6655,
+        2048
+      ],
+      "kind": "weighted_dual",
+      "lower": "1150969/750075"
+    },
+    {
+      "chart": [
+        6655,
+        2144
+      ],
+      "kind": "weighted_dual",
+      "lower": "801071/500050"
+    },
+    {
+      "chart": [
+        7100,
+        256
+      ],
+      "kind": "weighted_dual",
+      "lower": "1137311/750075"
+    },
+    {
+      "chart": [
+        7101,
+        128
+      ],
+      "kind": "weighted_dual",
+      "lower": "937837/600060"
+    },
+    {
+      "chart": [
+        7101,
+        384
+      ],
+      "kind": "weighted_dual",
+      "lower": "4570361/3000300"
+    },
+    {
+      "chart": [
+        7101,
+        640
+      ],
+      "kind": "weighted_dual",
+      "lower": "967361/600060"
+    },
+    {
+      "chart": [
+        7101,
+        2944
+      ],
+      "kind": "weighted_dual",
+      "lower": "4593863/3000300"
+    },
+    {
+      "chart": [
+        7103,
+        160
+      ],
+      "kind": "weighted_dual",
+      "lower": "823751/500050"
+    },
+    {
+      "chart": [
+        7103,
+        416
+      ],
+      "kind": "weighted_dual",
+      "lower": "4854523/3000300"
+    },
+    {
+      "chart": [
+        7103,
+        800
+      ],
+      "kind": "weighted_dual",
+      "lower": "1260563/750075"
+    },
+    {
+      "chart": [
+        7103,
+        2464
+      ],
+      "kind": "weighted_dual",
+      "lower": "402527/250025"
+    },
+    {
+      "chart": [
+        7166,
+        64
+      ],
+      "kind": "weighted_dual",
+      "lower": "1225558/750075"
+    },
+    {
+      "chart": [
+        7166,
+        320
+      ],
+      "kind": "weighted_dual",
+      "lower": "4870867/3000300"
+    },
+    {
+      "chart": [
+        7166,
+        576
+      ],
+      "kind": "weighted_dual",
+      "lower": "844007/500050"
+    },
+    {
+      "chart": [
+        7166,
+        2368
+      ],
+      "kind": "weighted_dual",
+      "lower": "1666667/1000100"
+    },
+    {
+      "chart": [
+        8157,
+        64
+      ],
+      "kind": "weighted_dual",
+      "lower": "475427/300030"
+    },
+    {
+      "chart": [
+        8157,
+        192
+      ],
+      "kind": "weighted_dual",
+      "lower": "496949/300030"
+    },
+    {
+      "chart": [
+        8157,
+        256
+      ],
+      "kind": "weighted_dual",
+      "lower": "4846117/3000300"
+    },
+    {
+      "chart": [
+        8157,
+        320
+      ],
+      "kind": "weighted_dual",
+      "lower": "1183099/750075"
+    },
+    {
+      "chart": [
+        8159,
+        320
+      ],
+      "kind": "weighted_dual",
+      "lower": "1708311/1000100"
+    },
+    {
+      "chart": [
+        8159,
+        448
+      ],
+      "kind": "weighted_dual",
+      "lower": "412954/250025"
+    },
+    {
+      "chart": [
+        8159,
+        768
+      ],
+      "kind": "weighted_dual",
+      "lower": "1318268/750075"
+    },
+    {
+      "chart": [
+        8159,
+        896
+      ],
+      "kind": "weighted_dual",
+      "lower": "517753/300030"
+    },
+    {
+      "chart": [
+        8159,
+        960
+      ],
+      "kind": "weighted_dual",
+      "lower": "5210819/3000300"
+    },
+    {
+      "chart": [
+        8159,
+        1792
+      ],
+      "kind": "weighted_dual",
+      "lower": "1318268/750075"
+    },
+    {
+      "chart": [
+        695,
+        32
+      ],
+      "kind": "weighted_dual",
+      "lower": "631291/420042"
+    },
+    {
+      "chart": [
+        703,
+        32
+      ],
+      "kind": "weighted_dual",
+      "lower": "1128868/750075"
+    },
+    {
+      "chart": [
+        703,
+        128
+      ],
+      "kind": "weighted_dual",
+      "lower": "4426876/2950295"
+    },
+    {
+      "chart": [
+        758,
+        64
+      ],
+      "kind": "weighted_dual",
+      "lower": "630331/420042"
+    },
+    {
+      "chart": [
+        759,
+        32
+      ],
+      "kind": "weighted_dual",
+      "lower": "700474/450045"
+    },
+    {
+      "chart": [
+        759,
+        96
+      ],
+      "kind": "weighted_dual",
+      "lower": "704366/450045"
+    },
+    {
+      "chart": [
+        763,
+        32
+      ],
+      "kind": "weighted_dual",
+      "lower": "3902079/2600260"
+    },
+    {
+      "chart": [
+        763,
+        512
+      ],
+      "kind": "weighted_dual",
+      "lower": "4425676/2950295"
+    },
+    {
+      "chart": [
+        763,
+        544
+      ],
+      "kind": "weighted_dual",
+      "lower": "1135396/750075"
+    },
+    {
+      "chart": [
+        766,
+        64
+      ],
+      "kind": "weighted_dual",
+      "lower": "4939/3285"
+    },
+    {
+      "chart": [
+        766,
+        128
+      ],
+      "kind": "weighted_dual",
+      "lower": "226391/150015"
+    },
+    {
+      "chart": [
+        767,
+        0
+      ],
+      "kind": "weighted_dual",
+      "lower": "15054/10001"
+    },
+    {
+      "chart": [
+        767,
+        32
+      ],
+      "kind": "weighted_dual",
+      "lower": "1125352/750075"
+    },
+    {
+      "chart": [
+        767,
+        128
+      ],
+      "kind": "weighted_dual",
+      "lower": "1125656/750075"
+    },
+    {
+      "chart": [
+        767,
+        160
+      ],
+      "kind": "weighted_dual",
+      "lower": "1152854/750075"
+    },
+    {
+      "chart": [
+        767,
+        224
+      ],
+      "kind": "weighted_dual",
+      "lower": "705283/450045"
+    },
+    {
+      "chart": [
+        927,
+        128
+      ],
+      "kind": "weighted_dual",
+      "lower": "270901/180018"
+    },
+    {
+      "chart": [
+        957,
+        640
+      ],
+      "kind": "weighted_dual",
+      "lower": "135809/90009"
+    },
+    {
+      "chart": [
+        1883,
+        768
+      ],
+      "kind": "weighted_dual",
+      "lower": "8032831/5350535"
+    },
+    {
+      "chart": [
+        1885,
+        64
+      ],
+      "kind": "weighted_dual",
+      "lower": "315781/210021"
+    },
+    {
+      "chart": [
+        1887,
+        256
+      ],
+      "kind": "weighted_dual",
+      "lower": "225269/150015"
+    },
+    {
+      "chart": [
+        1887,
+        320
+      ],
+      "kind": "weighted_dual",
+      "lower": "75138/50005"
+    },
+    {
+      "chart": [
+        1917,
+        64
+      ],
+      "kind": "weighted_dual",
+      "lower": "3902521/2600260"
+    },
+    {
+      "chart": [
+        1917,
+        512
+      ],
+      "kind": "weighted_dual",
+      "lower": "228587/150015"
+    },
+    {
+      "chart": [
+        1917,
+        1536
+      ],
+      "kind": "weighted_dual",
+      "lower": "137426/90009"
+    },
+    {
+      "chart": [
+        1919,
+        0
+      ],
+      "kind": "weighted_dual",
+      "lower": "137314/90009"
+    },
+    {
+      "chart": [
+        1919,
+        320
+      ],
+      "kind": "weighted_dual",
+      "lower": "1128448/750075"
+    },
+    {
+      "chart": [
+        5919,
+        768
+      ],
+      "kind": "weighted_dual",
+      "lower": "379701/250025"
+    },
+    {
+      "chart": [
+        5949,
+        768
+      ],
+      "kind": "weighted_dual",
+      "lower": "683863/450045"
+    },
+    {
+      "chart": [
+        6014,
+        0
+      ],
+      "kind": "weighted_dual",
+      "lower": "150983/100010"
+    },
+    {
+      "chart": [
+        6014,
+        512
+      ],
+      "kind": "weighted_dual",
+      "lower": "377766/250025"
+    },
+    {
+      "chart": [
+        7101,
+        256
+      ],
+      "kind": "weighted_dual",
+      "lower": "1356269/900090"
+    },
+    {
+      "chart": [
+        8157,
+        0
+      ],
+      "kind": "weighted_dual",
+      "lower": "685079/450045"
+    },
+    {
+      "chart": [
+        8157,
+        448
+      ],
+      "kind": "weighted_dual",
+      "lower": "1424699/900090"
+    },
+    {
+      "chart": [
+        671,
+        0
+      ],
+      "kind": "null_and_psd_dual",
+      "lower": "37/24"
+    },
+    {
+      "chart": [
+        701,
+        512
+      ],
+      "kind": "null_and_psd_dual",
+      "lower": "331470213889447968246136053736478006876/217337621832176587025527526093513598663"
+    },
+    {
+      "chart": [
+        703,
+        0
+      ],
+      "kind": "null_and_psd_dual",
+      "lower": "9130598653680196800644750356842034075732157046670321201672363453652441589136259628589469716546279861908883096112/6082470302884585384542769764938978606817464535295177409224389572980281890842799429033576924052681061107259257143"
+    },
+    {
+      "chart": [
+        761,
+        0
+      ],
+      "kind": "null_and_psd_dual",
+      "lower": "37/24"
+    },
+    {
+      "chart": [
+        762,
+        128
+      ],
+      "kind": "null_and_psd_dual",
+      "lower": "721647302592062568964465174543814160584/473354440159669688872006100197992021605"
+    },
+    {
+      "chart": [
+        763,
+        0
+      ],
+      "kind": "null_and_psd_dual",
+      "lower": "310494374278419604224508103868650715228066958158418737374537741590163472513628119912416/206715949534736032175103629386237818539618347372013132755816246235805036367610503816291"
+    },
+    {
+      "chart": [
+        1885,
+        1024
+      ],
+      "kind": "null_and_psd_dual",
+      "lower": "533559231990107491840209046311/345150044234255720620670440945"
+    },
+    {
+      "chart": [
+        1887,
+        0
+      ],
+      "kind": "null_and_psd_dual",
+      "lower": "8/5"
+    },
+    {
+      "chart": [
+        1916,
+        256
+      ],
+      "kind": "null_and_psd_dual",
+      "lower": "5411358516077918947798610132842164724784/3546756897805543770180341497241917286379"
+    },
+    {
+      "chart": [
+        1917,
+        0
+      ],
+      "kind": "null_and_psd_dual",
+      "lower": "42507964661196857876883512424857685784783045503199191584879289141281707206875286104065727680512/28223964727845969188958985054860267915327239496194368152096773717145821059253093786664821044439"
+    },
+    {
+      "chart": [
+        5949,
+        0
+      ],
+      "kind": "null_and_psd_dual",
+      "lower": "444/277"
+    },
+    {
+      "chart": [
+        7101,
+        0
+      ],
+      "kind": "null_and_psd_dual",
+      "lower": "3712690344847929687972950650794972877265/2452504474841956831102656202845557148021"
+    },
+    {
+      "chart": [
+        5911,
+        256
+      ],
+      "kind": "algebraic_dual",
+      "lower": "4*sqrt(7)/7"
+    }
+  ],
+  "seconds": 1.7326618330043857
+}

@@ -1,0 +1,5652 @@
+{
+  "status": "complete_finite_metric_case_coverage",
+  "final_cover_cases": 469,
+  "exact_excluded": 468,
+  "identified_cases": [
+    {
+      "key": [
+        656,
+        10,
+        117
+      ],
+      "result": "A4_or_A4_dual_by_integral_exterior_identification"
+    }
+  ],
+  "canonical_excluded": 383,
+  "triangle_excluded": 85,
+  "prior_branch_exclusions": {
+    "691": 12,
+    "662": 12,
+    "659": 64
+  },
+  "essential_KKT_cases": 0,
+  "unresolved": [],
+  "records": [
+    {
+      "key": [
+        656,
+        10,
+        0
+      ],
+      "configuration_sha256": "393f94999b3ffc11494ef3d5ca19e2ff910a01b80a88bfd432c11ab15ac8789b",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        1
+      ],
+      "configuration_sha256": "3e18ac4b000c59a1ac21b6504410fd0fec476f1c61f9dfff0e29579f4359423b",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        2
+      ],
+      "configuration_sha256": "f15be8c3dbe7af1c911b751d2d7af7681f0273e2985acc29a4eb66c5181e723c",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        3
+      ],
+      "configuration_sha256": "0f795658a0db4b521dc683d1180020f4ffcc2837da3197ca40f8e70932283456",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        4
+      ],
+      "configuration_sha256": "b10f31ac81cb2b184e5de4d193ad4d67955e8beada69983ff931ef2cf52abc7d",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        5
+      ],
+      "configuration_sha256": "4d639ff4035a98c9654b39a7ee8391492b8748cb4a7e5f34e1fb4ea38cbb6afc",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        6
+      ],
+      "configuration_sha256": "f629b6d73773235b4680b9d5691d1484b911ed2fcca6bda7a6f6a430096e7d3b",
+      "exact_exclusion_routes": [
+        "rank_four_boundary_reference"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        7
+      ],
+      "configuration_sha256": "59b380d4ac9bd9459c1ae668137a2d93bef0cd3cec3da7620624bafa08c914a4",
+      "exact_exclusion_routes": [
+        "rank_four_boundary_reference"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        8
+      ],
+      "configuration_sha256": "eda8a78ee0e7a0cf538263a1da531b940846a458e1da874ac8baebbcac38013b",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        9
+      ],
+      "configuration_sha256": "478cd790e0af79ef5ccee01685a83c430e355177dfdf4819d9a9725b96231186",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        10
+      ],
+      "configuration_sha256": "e8515060f0e8b4830ea101c2f7af209981df6170890e2694f5fb9bd3bd806d8e",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        11
+      ],
+      "configuration_sha256": "3fe57eb183a5eafe53f4d5dd4a1c6bb82b452e4a8e9b2fb157d67e4c04f5e485",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        12
+      ],
+      "configuration_sha256": "f811222cc40b0b3f24e8b4e0b6a1d5b4d0381666e473c44dabe4be4dbd24ff66",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        13
+      ],
+      "configuration_sha256": "33bbb3195a889c7b8992439234252cbbd6969d7b0f5da76484bb4fb36843d3cd",
+      "exact_exclusion_routes": [
+        "unique_nonperfect_reference"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        14
+      ],
+      "configuration_sha256": "2cc135be09bde1df69bb8642c629e02710966225aac132c09a91a0ff5e94281a",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        15
+      ],
+      "configuration_sha256": "6da934e13a2e8e9d3b93ffdb9dbb883f3cbeb79fa857aff52adef93d0e3a0c51",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        16
+      ],
+      "configuration_sha256": "3e4336a77ff2da41e55052bb49da4c5023c7794aa8454f53593f2fa4ead73f23",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        17
+      ],
+      "configuration_sha256": "ccbb1ba0acac89134684bd2510ad1cd33bffbfb597d350759d25bce02189e06d",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        18
+      ],
+      "configuration_sha256": "8d6d8c1c08d1894b24d2c12d227a311748766546c8343c6e92314c6d1777f33d",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        19
+      ],
+      "configuration_sha256": "5a4cae41568e996d7247a448f5b71c057cb2cfcb6272717c2ffe67c42ea9bbb0",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        20
+      ],
+      "configuration_sha256": "6e20a28ac33fa436fe7428bacc29b05cbe1edc7439ae14b78ff40ac00b822bc1",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        21
+      ],
+      "configuration_sha256": "26e9d2c6fd783b4b5e8ddd7f05a9dd6ef3f30de6e25cf042e62a110e277d654a",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        22
+      ],
+      "configuration_sha256": "2eac9157b7640d7b84f43610e7066db3ab0088e4fc8fe1b136b63ce7e570db5d",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        23
+      ],
+      "configuration_sha256": "6e154a1166b436cac89ecf85b98835ee2ba0e9584244519feafad29985641f5a",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        24
+      ],
+      "configuration_sha256": "5832ce88d3774af29f3167651c9ed52cae8592d7e02e94d43aaacb6ede8f651a",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        25
+      ],
+      "configuration_sha256": "c2550b8e5a4c7d1b2b9660fc3fc63b4919af1b7e4bd24e39452c30d8e60e5b42",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        26
+      ],
+      "configuration_sha256": "d1213ab045573ce989c12aeb7472cb4d81c11abf4324e514f985ec31066d0a32",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        27
+      ],
+      "configuration_sha256": "0e31b6c63c0c979ff361bc3d1f118d13c9e5214ad9a32f554c1a81138d6fae56",
+      "exact_exclusion_routes": [
+        "canonical_extra_minimum_reference"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        28
+      ],
+      "configuration_sha256": "2bbda1d5076b3f7e0c31092dd3839a700cd1b8d9db479ab96b2043571669846c",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        29
+      ],
+      "configuration_sha256": "b1fe3d993e1cfab141bc2ba09cdc3f4e4f48e6466cd27d20d26d374e4871f45f",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        30
+      ],
+      "configuration_sha256": "c09df3486098f25732e6b9940c1cadd3aa05eb29a62d2a1608e7fb6cb3196daa",
+      "exact_exclusion_routes": [
+        "canonical_extra_minimum_reference"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        31
+      ],
+      "configuration_sha256": "c466cf5dbc7ab3795b5a0b6710958373086ac2ae271671012d0439440d9af9d5",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        32
+      ],
+      "configuration_sha256": "21fc46042eb003fb3520be756ad3a5b82b287e7de82c785fe22e0195b87118d4",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        33
+      ],
+      "configuration_sha256": "c5fe1243e70ce34aa38e54a056dbd7f4515674245253bb2ce4d763f820ec8cc9",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        34
+      ],
+      "configuration_sha256": "571815c590e8d87c0d6b435ffbb7df14e763bce785ebf482192cd4d78e221ea4",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        35
+      ],
+      "configuration_sha256": "2c90fd2be53a02da9c9f08e91c819809736d11a741ebb00d7fa37fae77ae208a",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        36
+      ],
+      "configuration_sha256": "a399f5a850577c1429b332fba0bb51f84dbd7a82690c2b1402582cf3871bfb7d",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        37
+      ],
+      "configuration_sha256": "87b287a85d2ba199965c15bdfd577a9978a23dd93b7a2c0de710b59e1ed6be6c",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        38
+      ],
+      "configuration_sha256": "3b7ef82181ba586b76c5fe5fc680c4303071a36ba1ccfd3460e592f28e8fbdc3",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        39
+      ],
+      "configuration_sha256": "0ac38078802594141facd519d61a58501ed140650fbcf7f1c7217ec461b1285c",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        40
+      ],
+      "configuration_sha256": "6aafbebbf4a6a82fbdfc25d587d00d7a020c2cc2ef6f5f953f6cea1bb975989e",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        41
+      ],
+      "configuration_sha256": "e544cd72b51ab843cf452fb2b759857e324cbe9cd2d419af8fc0ee5d80d754b0",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        42
+      ],
+      "configuration_sha256": "b124191ebd954a34e8dc4eac22036d443d2b40597493b4fe220a5110388e6759",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        43
+      ],
+      "configuration_sha256": "d2db386237eaa7202b0f3bf9c25683b343dc2832066f588ae80b405aa8c47cc0",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        44
+      ],
+      "configuration_sha256": "04f2e192b17e26f2ff377b4b85908507bc1643b8fce987524de1786134bc2644",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        45
+      ],
+      "configuration_sha256": "27c337b09aebfa330c3744fc074d8a6bbb4773bf19c2437c673d4ef0a10eb4c2",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        46
+      ],
+      "configuration_sha256": "b837b97aaedb0e8078697f6f7527ac23765575193f8e04a8a0b681d68b3363ee",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        47
+      ],
+      "configuration_sha256": "6839da28d52f722639c6b0c87ee183b1c4fb050b765a1ba24859bb1def4f0ac4",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        48
+      ],
+      "configuration_sha256": "589cb6eb090db9ebba2dc8dd11696aaddc01e39b8d4912cfb1f31f21dc644440",
+      "exact_exclusion_routes": [
+        "canonical_extra_minimum_reference"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        49
+      ],
+      "configuration_sha256": "cdce796f54daac81f53053b9acee3d21e9f8c179acd6d58c2e1ad5bd7490272f",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        50
+      ],
+      "configuration_sha256": "6b172180a8e915f3c695ff3ba196a2a5f2ee6a4e1691c8ef5c57330af83149b8",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        51
+      ],
+      "configuration_sha256": "3dffd402505a7ff00a4fcb92307b13202454aed2b456e38e52043b2942bbfcec",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        52
+      ],
+      "configuration_sha256": "0db5fc209eedeecbc5dcd0c19e14e6c265fa64600fa6dfb6f71063f5328b69d9",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        53
+      ],
+      "configuration_sha256": "4b83deac984a4dc8d60ff9673dfadb57d5eef9cc48704f2be1104c8c5da5f7c8",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        54
+      ],
+      "configuration_sha256": "d6acdd025a6d8bc5ce8c8dee28983ed6dbe146355c005226f605ead48d0a3698",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        55
+      ],
+      "configuration_sha256": "8994cfc5d6a5b58dc4b69bf56a072a48244f2f00a622c155bfa93230116a7655",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        56
+      ],
+      "configuration_sha256": "257c4d701958bd6706a158c8f5ac5903c2bfde792d4cfa24b361ba0683ee1a9d",
+      "exact_exclusion_routes": [
+        "rank_four_boundary_reference"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        57
+      ],
+      "configuration_sha256": "215709ff9fb53577fd8edc86c950806457cdb8f4c120ac0de58b2bf9bdea5cca",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        58
+      ],
+      "configuration_sha256": "bbc4f855c78099ea11d207eec51fefd9b1217ad14b6bf5d6e6b3af46719e754e",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        59
+      ],
+      "configuration_sha256": "5d25961b00778534a158cd1b6a93fec55619b9a1190b198a3eb8effd889ad7c4",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        60
+      ],
+      "configuration_sha256": "babf0187c0d67be4013021d996abc854434ee9d5975d38e5df9c25ec59095b99",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        61
+      ],
+      "configuration_sha256": "ff36a4a5969953037cf8f25a428132b02b0eb7e965dc4393c0c2f877336fd97d",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        62
+      ],
+      "configuration_sha256": "02536dd16addf2dc005cf401fc4b658931c2780b91dbdc7af5c3eaadc7801760",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        63
+      ],
+      "configuration_sha256": "0ea23a12dbd7582cb05e1152b85bd587eb1e44650465f17cb761a612bbd3c7b2",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        64
+      ],
+      "configuration_sha256": "a506c91f53dfa2e2182a353edb0323408b38dc3b81a1027d11c04392bfe9d660",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        65
+      ],
+      "configuration_sha256": "fc1b9ce4ef9edd7c131bfa0bb345e3b650cfc5ee954162037c8075a6ef71f38e",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        66
+      ],
+      "configuration_sha256": "e019909461fcae17bf9fa267fdecf0edc269ec0ebfdde21005815308de81f7e1",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        67
+      ],
+      "configuration_sha256": "e3b31bce804af26c4fff728483525d1175486db3ecf5b5cec0ef13aad2a6bdad",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        68
+      ],
+      "configuration_sha256": "822867272e7f40ca3af9aea5d49a1842f634a85743c100d82b3d6ff91a9c6afd",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        69
+      ],
+      "configuration_sha256": "d22c69a3ee33594c687c86aa2cef825a84c95743fe7ebc24d0bffa9997062f3e",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        70
+      ],
+      "configuration_sha256": "47204f444a174572d1d99e37a631827f44d14231834b23d9c28b057c32193cca",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        71
+      ],
+      "configuration_sha256": "4225bb38247b7bea4f8cb07f29bb1cdfb4fc8534660e5aa7a0baa9b696073fd7",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        72
+      ],
+      "configuration_sha256": "3a788ada55165bd765f8d3f273889e4ef42420bf1e0aaec40f37d3e436e093f5",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        73
+      ],
+      "configuration_sha256": "73356100024faab84ecf06833bbf3aedc8cae67238632d3fa9b51f0ad44127fc",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        74
+      ],
+      "configuration_sha256": "65c8d5528e92e44979baf6f72f6295b91509ad0d661e2c02f8e22a501bd8eb7a",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        75
+      ],
+      "configuration_sha256": "5a31e1dcd4aeb2c1611d44f8c2388945e101d4a194878b354556d774ab47e5bb",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        76
+      ],
+      "configuration_sha256": "a7a00b9480787b75aa45d0971fe32dde931a43965bae450bd0990f98d9322dae",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        77
+      ],
+      "configuration_sha256": "dd2a4385c790897fae04b047a94b1e00da96d93ae2033a9e4efda32e93cf6c5c",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        78
+      ],
+      "configuration_sha256": "cf73cbfb5c9fec6491d44679513a117b798af14ea2267bfe7d0216a68b60cf09",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        79
+      ],
+      "configuration_sha256": "29655904aec022b9a2f620f1258b8bc70fdbdf9104abf4d971cc24471fb81ce6",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        80
+      ],
+      "configuration_sha256": "e3113a10e5c41da0bc8f476a0f54190c835ede6dc5777c470cea0b515320ac44",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        81
+      ],
+      "configuration_sha256": "6345d17ad3e463c5cd053eeedecae71deced9300725c6edf189c124c92407ed2",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        82
+      ],
+      "configuration_sha256": "59b5c039e4ae58a9d7f101acd96eae04c89ca7b63e0d5c89684d23659abfafc8",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        83
+      ],
+      "configuration_sha256": "d296a6666f857e9e50c0e23ade26786de23f7618b3b0a5d35a0a5582e3f9b37c",
+      "exact_exclusion_routes": [
+        "canonical_extra_minimum_reference"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        84
+      ],
+      "configuration_sha256": "5075abac5371ca303f90c6aa75a69cdcb1bde3813dce9f96c5e3c512779ee952",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        85
+      ],
+      "configuration_sha256": "8b513d0880b2df395776173e1c2fff998192e70e5ef36d73f487253934e419f0",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        86
+      ],
+      "configuration_sha256": "9c3cc2a0bef58918cd6d19a518bd4bdabe5de95537df1f79d0c6b206d6afa0a6",
+      "exact_exclusion_routes": [
+        "rank_four_boundary_reference"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        87
+      ],
+      "configuration_sha256": "2bf9caea58da64843f6c6f4d70cea4bb70ba045343204e306fcd2fa006ddc5c5",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        88
+      ],
+      "configuration_sha256": "baefaa38c06267a4b373ffa86a7f6af6142e29bf0052a02f433173a6c449f770",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        89
+      ],
+      "configuration_sha256": "7c6f71e2abf4be80f6f202350b6fbde2a63e13f52d9f5c0c2a2f355806a80671",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        90
+      ],
+      "configuration_sha256": "f72b16a12f040b17e008b238ab2b5e8bb1d5c2f0b51d84068e996ec7f371e6de",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        91
+      ],
+      "configuration_sha256": "934de0886e78fb28dfe6ae5966a710ce779a0b282e3e36d98ae286f371c9a922",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        92
+      ],
+      "configuration_sha256": "48bcb63ea6f9bb78a60e201aa2c7f7dc776f2e920534b4fc37d2a3ba832c7cb2",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        93
+      ],
+      "configuration_sha256": "5ecbf44c47ce8c50bdc715a4386b4dbd5922f3f451713b5fd1b56cbe9e47358c",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        94
+      ],
+      "configuration_sha256": "27b6b9a21773541188812a5ede2890d479af2c48dff128458a2cbe3c9a96b49a",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        95
+      ],
+      "configuration_sha256": "a28d40f0361502d7a7b9ae24dc5e70e04c33fdab3b990f8c3715a88d6dd5779d",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        96
+      ],
+      "configuration_sha256": "07907e980eddff23eb9df714f229a3cba367fc4a5c37aee1268db15747b267ce",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        97
+      ],
+      "configuration_sha256": "48276261ae325cdabd730c28ac10bf9d138897c50f34a1f5607e02f844a815cd",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        98
+      ],
+      "configuration_sha256": "fa92a04abe478aaa5dd481e10c1caa21d4eb13f23865a145476b4db8029c571d",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        99
+      ],
+      "configuration_sha256": "2f50ea7b6991077c545ad5a647c348d257955a4edda70e7059b991e1f481123e",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        100
+      ],
+      "configuration_sha256": "dd8b3e5b18e5a7ea173d56894e6cef00c6dbde8330e7702dd2b8b57d6e69c269",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        101
+      ],
+      "configuration_sha256": "31d63d76d0aca18087ee592f0dce1db4e8c2d8f677e920330c118afeecc014b9",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        102
+      ],
+      "configuration_sha256": "5296fb265fd4d135a273f792e2000685916ef16ad9f48b373e9ef15a396b851a",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        103
+      ],
+      "configuration_sha256": "b121e64b462d02dc5c47537ed05bed944c333fa822784b3bc680b56bb296864f",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        104
+      ],
+      "configuration_sha256": "630000e0f3552c232d6f223380a9cb07622904349f015df2c18f6af115d12655",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        105
+      ],
+      "configuration_sha256": "80c2726463d557e1f9842af17e9fb36fa7ebe9be9f1de21ff0b44b8d46ef1bb5",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        106
+      ],
+      "configuration_sha256": "fb063784be76866fc8952cd2998ad1760e916fd0fc7b344c340b1d3344c5a6a9",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        107
+      ],
+      "configuration_sha256": "8decd1e48e10ec1ba992235de5a3e499f3bf984ce6d9bdcc9cc5bde54a7d0426",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        108
+      ],
+      "configuration_sha256": "a527dbea1ef37d240b36e1ddf07a92b2382405d68b3adbcca9d70b72b17f5603",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        109
+      ],
+      "configuration_sha256": "7d3c1aaed2f0182176ebcb26f272c29476ce8321973633629dfe96f07f5b43f0",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        110
+      ],
+      "configuration_sha256": "238dedec96ce76c7e5f5724dec7dee2d0536db120f32233dddd0d9b7def8e515",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        111
+      ],
+      "configuration_sha256": "c17d46a1865813e1124d9efe6487394ab645006b570a328313c9d8eeadcb9213",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        112
+      ],
+      "configuration_sha256": "970019d4dc2f84042979ebf97076e998fbd046b5db8e6d4b7e404bc291bb6db0",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        113
+      ],
+      "configuration_sha256": "4238614091de51c199018a9df86c18e4adb30ab76ab9d112816a3727fb159edb",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        114
+      ],
+      "configuration_sha256": "489d65c012cac03dcd428c0d4eeac32082b154d78562492e3ce8946a94097dc1",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        115
+      ],
+      "configuration_sha256": "85e2b13f21d1ee6066ffd52509d139405b7e7c09c50f903f0206efdbceb79c58",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        116
+      ],
+      "configuration_sha256": "5bef11be80bd9b7ea497367cb46117bdadf61e9d0893587db9054041e9863a30",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        10,
+        117
+      ],
+      "configuration_sha256": "1a5f95d89e62dd5118379a629b07787337376c6bfbee6983aed816ad0b182b28",
+      "exact_exclusion_routes": [],
+      "identification": "A4_or_A4_dual_by_integral_exterior_identification"
+    },
+    {
+      "key": [
+        656,
+        11,
+        0
+      ],
+      "configuration_sha256": "aedd27c41c1b98f623dfbeb4b13df99735917b0614326b1549d278348c06d292",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        1
+      ],
+      "configuration_sha256": "18c3d78ce75f9ea9e64a27becbe6dd4862b1ce1de4c0590c429bdedcd283d65d",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        2
+      ],
+      "configuration_sha256": "eb0885e9a3b3741ff2f757da84a58db5f97c965977f5e998783d3bebf0e3f530",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        3
+      ],
+      "configuration_sha256": "65b98dedc05bd9ab4e1ca4b47a35898a32847e7a04a6c4a52f8b1499c54ad7ec",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        4
+      ],
+      "configuration_sha256": "1c7e8b3c93ac7004a494d9c87a60ee8e3020cc29bdde968dacd61c5875cb70da",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        5
+      ],
+      "configuration_sha256": "c8227d7e36e0c75c66ce2b8c57c6566c13476631f9f49cd4f7b7bdcec178cf1b",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        6
+      ],
+      "configuration_sha256": "ef197a56a1ee3fd3ce5cd459a546fbad1b41ed72c2d479d2d7c81dddd797bc4b",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        7
+      ],
+      "configuration_sha256": "b46bf61e3470d15065a0173bfe6fa3d29c80eb69a629754e8c6543e4dfa090da",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        8
+      ],
+      "configuration_sha256": "6e68b44bf883859701bcd686480436fca694b250127731a4651e9bc7dbb8189f",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        9
+      ],
+      "configuration_sha256": "a8c5c22ce6b7d9580796cc518686a8265747e0f5406af12bb00eb5fdcab68b37",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        10
+      ],
+      "configuration_sha256": "d62b7e2a226d0ed0358cbb170748cf7e69ae2dd8fa85df1cb23440771531ee02",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        11
+      ],
+      "configuration_sha256": "10d3364e43af216592f805b28243632652f638b57df578864fb72e499d2e9b78",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        12
+      ],
+      "configuration_sha256": "06045d553aef56468c6e6e5cf4a434811464903b3b1ecb4bda544fcf774229cf",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        13
+      ],
+      "configuration_sha256": "bcf7fae40340b6adf66c150863262f5a6886a8b9325ff71cd33a6a0c173e69db",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        14
+      ],
+      "configuration_sha256": "78469bba87a01b4d1ed7aa68232f04bb107b69d31e3150be75d9568c73654932",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        15
+      ],
+      "configuration_sha256": "bc1ab19375795c34788eb07a374c1d4dfd2c3c468ac2edf74e0b481a566aae30",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        16
+      ],
+      "configuration_sha256": "52ff297d86921d6025b9ad57da414dc8f7df81c20dbae688c8b08b05ade90ba4",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        17
+      ],
+      "configuration_sha256": "81618bf1e9bcfaa33e39f1db675af5c9f0d154c1a567f65c19cd1f2ffe38af36",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        18
+      ],
+      "configuration_sha256": "b95003120b235c597782f1e74309d1e848bb989d0bb26b9ba5d7e9cedb78f153",
+      "exact_exclusion_routes": [
+        "rank_four_boundary_reference"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        19
+      ],
+      "configuration_sha256": "a4052d92e04ef7349f41be6df28466d66fdb86136e9968fbcdfc6b00994e3fc6",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        20
+      ],
+      "configuration_sha256": "96fc8de0256db6bf1f2413b418ce4186c7f741e8686b1e813e8c43954fdf263f",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        21
+      ],
+      "configuration_sha256": "9c5734a1537f60828f9e56b492703680194d2928e867d11493416eb803018eb8",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        22
+      ],
+      "configuration_sha256": "0e2a5afc9933182e04921cc2331be9146a15776e695f0ec85ee7d86072f18092",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        23
+      ],
+      "configuration_sha256": "71fbcdc118280c5725f580f558831fbdfa1ee70afffd9bb81881705ded9c203c",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        24
+      ],
+      "configuration_sha256": "2075bcd3968e0827abd0116a165273b84515627559b2e799678f6a0bead6412a",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        25
+      ],
+      "configuration_sha256": "bd1ff3910ee040cf2dca332e409d9672208c3e9059f40f77c767b1691e33fa6c",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        26
+      ],
+      "configuration_sha256": "2147c9d8cc0cb2746050f79a52da7a6d14d0f08b45163e5f80d56b278c3ceebd",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        27
+      ],
+      "configuration_sha256": "478ee8535de339881820001bff785c8538835c2aa95abcba1253e48476beb818",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        28
+      ],
+      "configuration_sha256": "0c927ef0edcdcbb33941a4b9fe4a317b914b10e7af086b91170cea20e7759b78",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        29
+      ],
+      "configuration_sha256": "65d9512879f54c3ce1ab7c490fc4699fa5de4b748a98a70eab7126a80c8a2911",
+      "exact_exclusion_routes": [
+        "canonical_extra_minimum_reference"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        30
+      ],
+      "configuration_sha256": "644b719da794ab573cebe236a7307f6a6dfb770ab6880290a51e63e0b1da815b",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        31
+      ],
+      "configuration_sha256": "88bb33eea3a1b3ce1e97d02ee3311c6ecd7c7eaa8339163d8d7d28aea2acf231",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        32
+      ],
+      "configuration_sha256": "6637bd130087fb60d409dad43e2d331fd686ac84ed028cc429366ffba051a84c",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        33
+      ],
+      "configuration_sha256": "0138274693b65ed7f200346a9f52592b1452bf93d4a7ce67c0c2f4d0768572fd",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        34
+      ],
+      "configuration_sha256": "acb2985fd0caa78be959ed834243ea74afce9deda87e3be27a9594b28c9b8087",
+      "exact_exclusion_routes": [
+        "canonical_extra_minimum_reference"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        35
+      ],
+      "configuration_sha256": "6ed27c7c40036e9b5bf1a28cf55bf3d5426c064e43fc1f130d7681283d487862",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        36
+      ],
+      "configuration_sha256": "634fa3dd159c1c75957577fdcbd58ac3d78892e4f5439f5eef9f3b24547e9abc",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        37
+      ],
+      "configuration_sha256": "e5ac7d4d4a0ef1dede5ea9d08dc6511ac5f2c7fa42af4ad0f136281afc67b208",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        38
+      ],
+      "configuration_sha256": "40e5d3c238c81a2f1fb642ffb16efa88a40976df520d2d2fee531c2c41ec8452",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        39
+      ],
+      "configuration_sha256": "8b646187b1a93c95b9a420598773279c814c33f7444e202380e4b0bc68417e2e",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        40
+      ],
+      "configuration_sha256": "772afd8ae4ef74ab67c3a443069f7e7ac41b224e4cdf49c56cc165d1d38d5b41",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        41
+      ],
+      "configuration_sha256": "5a8dd8914deddd76b6b32914f5d4c53fc5f1be923ee0e40fb368868637f0b0bf",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        42
+      ],
+      "configuration_sha256": "3f99a4a9d861a20ab997c4519b1cb8bccbd6ebeb0f1156d0327302a8b8c5d8f3",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        43
+      ],
+      "configuration_sha256": "6d8faa1d53ec85d6f812433ce0919e968e78c93f0fca78cb5fc66249e7e2cedb",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        44
+      ],
+      "configuration_sha256": "41ac2c86e234ccef720deff8a0e37401c37517cfd9b12e617b9ac49e79e7fd85",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        45
+      ],
+      "configuration_sha256": "a413969fc675670700dfe7e2a74ff6c5b8f8b530e889ec0d92901acf48cc8dc5",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        46
+      ],
+      "configuration_sha256": "73c49549d45f2735f09485658cd7c472e734b103ed3de461bc656f78792bd472",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        47
+      ],
+      "configuration_sha256": "1ea25cfbbf9256eedc5d6567b757cd09ea15f3948cbc093a6245d7e3fabfad81",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        48
+      ],
+      "configuration_sha256": "bfe612756d6270e1d2e11ec77ee054c1b3a599f620cf19804ff1fd5c4528b4d2",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        49
+      ],
+      "configuration_sha256": "972ed2c5bdbeeb932eaa2a32dbe00a8d73b68e095b8b9d117c0c58fbb7197405",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        50
+      ],
+      "configuration_sha256": "7e16988a8647ad60968e0257f0b95d98f36ff0f1acdf3ef743af4840f5b2798a",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        51
+      ],
+      "configuration_sha256": "3793ee1a66885734783422976b16ffbe1996093e6d6765ef7d3c63d6305a6002",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        52
+      ],
+      "configuration_sha256": "f07d1a6a66c6d63f7ec938a3b357e04093680110126214002d28380714195e78",
+      "exact_exclusion_routes": [
+        "canonical_extra_minimum_reference"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        53
+      ],
+      "configuration_sha256": "0bfeb24a4812279362612e9ae62a750bb2710cfff2a12a2bce87a72cf05c2db2",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        54
+      ],
+      "configuration_sha256": "b62c0d722d84a8d62d8bb227896293ca8a462a9abefb1e447e603729b9faf998",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        55
+      ],
+      "configuration_sha256": "5b68494a543719c10f5bd25f4a1a3774ff40754c45bfbb214a679cf5de6ce4e1",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        56
+      ],
+      "configuration_sha256": "e91d33dfa8e81c5790906e8321ac4b7217d6e292be4a1ecc1ff3e4d61e300087",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        57
+      ],
+      "configuration_sha256": "76d226994289989bff2645d58fff2a1a209f4e7649b1cc5f73ad296ce4f0159f",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        58
+      ],
+      "configuration_sha256": "1c35b884d9c039dd9caba8bd9551caeb8dca552c896a2766ac3f4f38a121548f",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        59
+      ],
+      "configuration_sha256": "1b463621bf355652fb07138d5ef79e1930778f84985efb8f4326194c003e00dc",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        60
+      ],
+      "configuration_sha256": "6d5da062fd4577e2249d8d42fa65a458c18ec4928ad495f04702507f3af92bca",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        61
+      ],
+      "configuration_sha256": "71b29bd61ff886a59f50bac3404720d0a123f948f9be718f5ccc52cf6991e2f4",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        62
+      ],
+      "configuration_sha256": "e5ac720b3eeb9d991aa73025331a2a4dc897fad8675847067c2a972ff64ce87d",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        63
+      ],
+      "configuration_sha256": "187f20735f656888dda45d54d1cd98e93c00f53ec43d7a73032c5f0b17beac7d",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        64
+      ],
+      "configuration_sha256": "645a3a47d9f4913968966d166307722e313b1a30c915d22138019c2cedf0e2e9",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        65
+      ],
+      "configuration_sha256": "9b46d8ec073b38b4da418efe400a2878012319cae205896b74be1cdafac4ade6",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        66
+      ],
+      "configuration_sha256": "7c15df0b6db70234b5f39d96bef905635aa53e6c2a78304eea631d31be1f1d67",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        67
+      ],
+      "configuration_sha256": "58ede8df1d39691858a0ab222af9aa8d2e2c03e94fae7cf6154e3aa1758b42d9",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        68
+      ],
+      "configuration_sha256": "3a4daae5a16f69479ca98028155e80a9e5eb7de87eff3592be22f045940f3fa1",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        69
+      ],
+      "configuration_sha256": "7fbc043c69c3a5ae82026cf35d84cab872e5b48f18bed4a106ea55eb0dd45e6a",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        70
+      ],
+      "configuration_sha256": "c52d0babe5ec90a7781b2ddd01d969691d0716f0e4e7f3f9f6c121d85833e374",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        71
+      ],
+      "configuration_sha256": "5e63aa1c5b24575a3b87383185d90c68b814412e0299e510a8a8249741b8bf72",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        72
+      ],
+      "configuration_sha256": "4317056d6eeefd54c0f71c46adcdf04303b2fdacfc039d73a342607088f24349",
+      "exact_exclusion_routes": [
+        "canonical_extra_minimum_reference"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        73
+      ],
+      "configuration_sha256": "6ac0194d7250b46359ff445fc4de0f71e5d72a633ddb5c2dc583a66de4254933",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        74
+      ],
+      "configuration_sha256": "931e36798b89f8ce51ada72d850e834ee306a3c95ac914821b805f2d8a5ad70a",
+      "exact_exclusion_routes": [
+        "canonical_extra_minimum_reference"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        75
+      ],
+      "configuration_sha256": "69d471e11c09a27fefeda2393cfdedaaa3e2c624f1cd41dce153e3228126021d",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        76
+      ],
+      "configuration_sha256": "7d6db480db6a0db8c58cc5d9948e2218efc9d9ef49e1dfbbf2a49f6f5be6a704",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        77
+      ],
+      "configuration_sha256": "065c5d156b4ad53337d8f68935b0cd5feee682e3ac8cb9033ff76c74a1609523",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        78
+      ],
+      "configuration_sha256": "81fc10c7f919dab0303b18e0125292d6b4bf636fffabb94f8d88b7fb2f81e8f0",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        79
+      ],
+      "configuration_sha256": "3c1487739ce4b2591601fbab7969d55ded3918fac73e6d971cff4a4ca9fecadf",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        80
+      ],
+      "configuration_sha256": "32f337767c5eb9f12ce66bac1d1e7434325e50d668de6e48d409794a188eb5e1",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        81
+      ],
+      "configuration_sha256": "baac53057ec862536716dc2385d1514c6dafeee7c609d3b062a5bc197f922698",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        82
+      ],
+      "configuration_sha256": "8edbf34b8a6924ad899eb72b93e15d582b77e0c263cffb945a70cec2cac315d8",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        83
+      ],
+      "configuration_sha256": "0fbda5062777e6a863101a5f770117820158e8c08203993e2428b1a839276a6e",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        84
+      ],
+      "configuration_sha256": "23e3e687f030cada922ec6bf263cb2b2713c537eb792f00c413b8a6363ae19d7",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        85
+      ],
+      "configuration_sha256": "7584a75d6d813e9d67af5f6fffd6a72fc2dd8ba55ef3f075519e977cbb33efc9",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        86
+      ],
+      "configuration_sha256": "3d57dabecd6252abb7154c24fb4f6c003a4e1abeb6cc95c56720913bccf6f452",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        87
+      ],
+      "configuration_sha256": "57a956611843bdecd3b5d2d736c0a945ca091e2448997a88d5eb87eb5bfe1b95",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        88
+      ],
+      "configuration_sha256": "fd06ccd257eab458cd00cf1370fda2a94fa6a793ed97917c834568e2c086ca95",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        89
+      ],
+      "configuration_sha256": "240b8952e31a2a8287cf28fef437256707a36f1b24322c853b12ae18e8d2f8ec",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        90
+      ],
+      "configuration_sha256": "d047d6a9305b4958d52b23c094ba8cdbce32354fc7256f7248e845c91e6b8a0b",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        91
+      ],
+      "configuration_sha256": "731f796276ccc7aec636c9854a7d5fb1faa7e50ee62f248f019f9cc4187a5a9f",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        92
+      ],
+      "configuration_sha256": "c82d9cec679acf8abec586ece3daf5bc3aacce579fb11d4585c95a955988e794",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        93
+      ],
+      "configuration_sha256": "a1d864b1afcabac9a4c028d4c2c417019192788a530cd87537afb46d9ef8769c",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        94
+      ],
+      "configuration_sha256": "44fcc1f2b1a005445813410503aeda0eca9eedcb51ff78214027837788c97f42",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        95
+      ],
+      "configuration_sha256": "8d236f3849684664c586a15f0068a1805ba844cf82abf71016ae8af3903fc8f7",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        11,
+        96
+      ],
+      "configuration_sha256": "3bdd2fddad33343bd1d8384840c8df1bc784713d00dfe93b05d06eb15da08449",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        12,
+        0
+      ],
+      "configuration_sha256": "3cb4238a3f7fa2e28592b536c028589b615c6ef101f6c5a9a5faef222619fcf0",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        12,
+        1
+      ],
+      "configuration_sha256": "93c8ae1d1a1d3f99ba1ce60cfc6c58aeabe1a15b5f9a8fbd1de3668eae0a8f36",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        12,
+        2
+      ],
+      "configuration_sha256": "edcedd0a22f90042699dc6fa8575378cacbb2065a86f49cc271b7ec6fe959b18",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        12,
+        3
+      ],
+      "configuration_sha256": "015781ba8aad8703789619631b8a4cc82f17c67558657bb63863b27056d10097",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        12,
+        4
+      ],
+      "configuration_sha256": "c0a71d5e8d2348d8672201ed6e83448733864c59aba8beea2e90c1e15ff50fb7",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        12,
+        5
+      ],
+      "configuration_sha256": "7df90bd7c1c12e4d525cd234b61d40f1927917ae964312820dcb993b986c2e00",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        12,
+        6
+      ],
+      "configuration_sha256": "5cfaf26584cc835cfe50aacc20752927496ed53c172e5828eb191b25fe918f6e",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        12,
+        7
+      ],
+      "configuration_sha256": "9e5958f9e1a97b839577ffc0cf9db72b3a1d64120a5da3c2a54ece9986bc4c17",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        12,
+        8
+      ],
+      "configuration_sha256": "e7eae1df3f81de71634394651602c394c45029841efe5b15385ff0f959d67063",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        12,
+        9
+      ],
+      "configuration_sha256": "d42e2628e2f5583686ef2ab8bcb4aa29cc05568c8b0ef5c35ca6db169dc20243",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        12,
+        10
+      ],
+      "configuration_sha256": "6dcdc2812e77f9c85940d9cd3f776b3dbcea937629f019b3d771808e35e52d22",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        12,
+        11
+      ],
+      "configuration_sha256": "0bacd139f2480a04828ca21639198c3ea9441685373230e290400c798b3fcbec",
+      "exact_exclusion_routes": [
+        "canonical_extra_minimum_reference"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        12,
+        12
+      ],
+      "configuration_sha256": "0386cf8c5c44d4b280d04b9b91714a08d18ee874e9514142b80ad9bedfefb7e2",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        12,
+        13
+      ],
+      "configuration_sha256": "30c0fa7ad0a32e357a5980f977d49c518aaf10dac2997031c0dd4d4ef4ea193e",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        12,
+        14
+      ],
+      "configuration_sha256": "7eb407e885fc1551ad4628a4d21856d0d98c85ae286d5a1f274133319284cbc4",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        12,
+        15
+      ],
+      "configuration_sha256": "b34ba56fc154a141218a8a3429bb17bc074cc6854d032554d0b0b30d09e0d642",
+      "exact_exclusion_routes": [
+        "rank_four_boundary_reference"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        12,
+        16
+      ],
+      "configuration_sha256": "9c23f6ea41dcde0711eac4287e2556b40236c336bdcceacdb943eb85ba14722a",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        12,
+        17
+      ],
+      "configuration_sha256": "ac6de49652c85af490d76eb02d70bdca046c69c32a34fe05b4bc888e1fd5c4e9",
+      "exact_exclusion_routes": [
+        "canonical_extra_minimum_reference"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        12,
+        18
+      ],
+      "configuration_sha256": "4d36df519770209345a32deee4e970b6b20b6162169364f14f704e453142ac5b",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        12,
+        19
+      ],
+      "configuration_sha256": "1d8e2b20c35d67c00a1aa12bc45ddd1b044dc2337a41481bd33dfa8aaaa1dbb9",
+      "exact_exclusion_routes": [
+        "canonical_extra_minimum_reference"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        12,
+        20
+      ],
+      "configuration_sha256": "8fec512a180d081d9ddde35d90a3cd2871ff75cb0fcfd762571bfad625a3ab85",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        12,
+        21
+      ],
+      "configuration_sha256": "d915b4dece2eb851574448e9a8a852d584801f63382b1d5a66d809f77227331c",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        12,
+        22
+      ],
+      "configuration_sha256": "7c32cfedea5ca2e565c506658c4f1a4cf338fb7e3dd67089e40f0e4960b60cad",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        12,
+        23
+      ],
+      "configuration_sha256": "18b13395054b32b6da04ec54452da3a33484c13ba10d3263853030186af79df5",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        12,
+        24
+      ],
+      "configuration_sha256": "ac98be895c78bee8bcdfb62f76f3610df09bfaba8181c5336649cc721ee00f45",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        12,
+        25
+      ],
+      "configuration_sha256": "4411948207cb462699e00b319e03e71bf3a829b1d3a1d405dafc7f3653e9a274",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        12,
+        26
+      ],
+      "configuration_sha256": "ffa2d9b0d1ca6f4a2cc66a64eee0bab42c7bac3244c029e08d5f9577498ddc76",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        12,
+        27
+      ],
+      "configuration_sha256": "06cc9e11ecc2a860aaa2f8bac3cb22e5b6419559b05f9a5b420b39a5599e48e5",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        12,
+        28
+      ],
+      "configuration_sha256": "0254927e499297abe8a7ff3f1f7ee871c65e2e8e4678c774c2816acd2135eeb3",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        12,
+        29
+      ],
+      "configuration_sha256": "0b60619c77609d552a9e09f31bfff85221bf7a8f03750f7c83c2834eb280ac5e",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        12,
+        30
+      ],
+      "configuration_sha256": "5e0542e15d1fb49bc13a70dfa5af982d2e4b79b9ead423e34dc439dc570623ac",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        12,
+        31
+      ],
+      "configuration_sha256": "5253e88ec5ed3783e893dd0ce6a496555e8263e688852e7299bd11605d4144b3",
+      "exact_exclusion_routes": [
+        "canonical_extra_minimum_reference"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        12,
+        32
+      ],
+      "configuration_sha256": "5570ad3a692301d0b7d28e99e7c61720653941912730bc6538dd80eae10a9e4e",
+      "exact_exclusion_routes": [
+        "canonical_extra_minimum_reference"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        12,
+        33
+      ],
+      "configuration_sha256": "56cc3c6557d5db7847f20c17f014a564479c3ea4b3b1c81c200806f348db6665",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        13,
+        0
+      ],
+      "configuration_sha256": "1860e5b32f32baf19e0366840461cd75489005adb3e90de0f9048d106ea0e849",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        13,
+        1
+      ],
+      "configuration_sha256": "583df3bc7ad3d734a1bf6419481eaaa1a1d9dd6ee7332b3ca3ae2062264e6011",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        13,
+        2
+      ],
+      "configuration_sha256": "61c4bc8a4b1874b19873230d3b676b15523adbcf0519a56089eb2cd6e00dbb17",
+      "exact_exclusion_routes": [
+        "canonical_extra_minimum_reference"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        13,
+        3
+      ],
+      "configuration_sha256": "a7860a6d208fbc6db40b044f390e7024a70d4a7147525ed87b31500f91d14959",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        656,
+        13,
+        4
+      ],
+      "configuration_sha256": "e2fe1908e33f3ef4d54f657ee2c9c6c6867f1b1dd9080f9e7a3a3d3674bd1c85",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        0
+      ],
+      "configuration_sha256": "a29ba7e71ecf9267ec21e232e23e317c03893ace658270b5c1901b56c57c6f9d",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        1
+      ],
+      "configuration_sha256": "c9270c138dc1f6bd573a94bad293b42373783d49ffcbeed12026d15652bca9ab",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        2
+      ],
+      "configuration_sha256": "eda8a78ee0e7a0cf538263a1da531b940846a458e1da874ac8baebbcac38013b",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        3
+      ],
+      "configuration_sha256": "aca75ea66ba160d5c1d7e964bd94c9330f95fcd23e959fc5818e463852e8214a",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        4
+      ],
+      "configuration_sha256": "b99b84980e86d73cfa863a8403ade1bcfeb489fe22e674465829a851f26403cf",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        5
+      ],
+      "configuration_sha256": "35791a35239e962f9060d6f10bda78ffa5c0783d599f483da0313453dbc7dcad",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        6
+      ],
+      "configuration_sha256": "74de88e0fdfaad359494e3620592f3a65bb03fe1671a737ea919e58af4f6bdfd",
+      "exact_exclusion_routes": [
+        "canonical_extra_minimum_reference"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        7
+      ],
+      "configuration_sha256": "b6a475398ee92de1afc43638a8ba8b404269a684ce577346be1d6a6729feb846",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        8
+      ],
+      "configuration_sha256": "aa32e6eb80707b46a9352d6409ac99d0781974dce4d6f0f0b71bd338b594dcee",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        9
+      ],
+      "configuration_sha256": "ece7674c95e72e4f2a75394f313b1d37a49edfb079052372ee1fe63193352cce",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        10
+      ],
+      "configuration_sha256": "f792a3ba23a311eb3bc767d5cea9601fa33c3f71d299589d2d9c9ab30a4d96ae",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        11
+      ],
+      "configuration_sha256": "0acecaab663e11e81f21036131a38e8ee38d1fef2fda1f8e59a5aacd5d71f9b4",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        12
+      ],
+      "configuration_sha256": "71adc702127ae5c6b2d98f249100efec409f422fd0f9b3c483cad05122010baf",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        13
+      ],
+      "configuration_sha256": "feaf41a119fa9e127a54930b2349c3946e86f91e53aef88304a3490cfd9bbbc2",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        14
+      ],
+      "configuration_sha256": "b7bddb087ff8fdeca5915fc0cb892d964216be52a853bc6416956dcdad852d40",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        15
+      ],
+      "configuration_sha256": "6c395988d0109e6086b381c07ab8db28e489585d5da1ca75498bd7c4fe4c42d8",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        16
+      ],
+      "configuration_sha256": "2802419f22c651e96dfad396fdc04fc4a540e7cccd99ab2ef23dc3192f3c30a3",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        17
+      ],
+      "configuration_sha256": "928ed10bcafe544fab379a709c259223d3ba780a161dbc9b6dae40f56c7da4e4",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        18
+      ],
+      "configuration_sha256": "8b40bc09057b940ba9de32203a2f309997a377d0a922fca6d57ec1230f17003b",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        19
+      ],
+      "configuration_sha256": "9fc1367aad1e753c9e0f59b998ba01ed3bfe763f311af62370c5a3d444273324",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        20
+      ],
+      "configuration_sha256": "96ab06cc0e08df77af7064b15a36ce03c26729206335424cfb90b2d8675bb2e4",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        21
+      ],
+      "configuration_sha256": "94dfc644201d438574e63b338a0420a301892ae8554b6639c5897ef2b33debf5",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        22
+      ],
+      "configuration_sha256": "97eb9ce8517daad33dd340f78b905ed9ebc1ad309a6556a046e1116ced7de1b4",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        23
+      ],
+      "configuration_sha256": "1f84ed7c96c1a3c70d53b7ed96b4491b4c728f08ca4402fb2e687a5f0a396bea",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        24
+      ],
+      "configuration_sha256": "99ec35d7614ed74142a7e42ec3046247b9b46ccb92d509c77546a819dc0fb28a",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        25
+      ],
+      "configuration_sha256": "db28757b9eec66afc7e9bf52d726f42d6f3c01bcfc2d6a9d6888585fa51d84ec",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        26
+      ],
+      "configuration_sha256": "949096d3a0fae3de8e92050f82c5c0434ed8dc0ffe1493c37b60c19873a0c886",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        27
+      ],
+      "configuration_sha256": "6388356477de5007cd59d49880c93bf20fcb373934ab84bb03bcdfcadafc879a",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        28
+      ],
+      "configuration_sha256": "a6b363433f60f79f1b00ed792a32a70179d3ca92e4b45ab28ac5437de090a82a",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        29
+      ],
+      "configuration_sha256": "557d9975bde44d9492a30c8b86799cb89c3ce2886389b83349be296bb42c9a51",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        30
+      ],
+      "configuration_sha256": "6a5ce835804615991a6694c952796497167c0ea077af3639cd893a34e0ad8efa",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        31
+      ],
+      "configuration_sha256": "16158ebec740c5bad0c505c2463d67e7624998148a7af480ee625b537708a4b8",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        32
+      ],
+      "configuration_sha256": "c4453746ec18118df75a1d41a0f3de54433eda52603d37a7c79f1d64184ab47c",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        33
+      ],
+      "configuration_sha256": "ebe70894c3c1da34cd1ba9f83e60745b1fc9c5d7539e419d7f40765f95f0eaec",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        34
+      ],
+      "configuration_sha256": "f08c8b7ceac8b79b2a51b8bc0fc21f721fa28e3b1130adfab497bf76e765472b",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        35
+      ],
+      "configuration_sha256": "765ee34e02a8c66e28f5c083005095c9c9ae1157e52b2506ef2b6e64de1af027",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        36
+      ],
+      "configuration_sha256": "682a9579ed4160a74fbe2a6b2e8627f41abaf6bd686539cb716103004ae4e279",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        37
+      ],
+      "configuration_sha256": "fa4567e7999477a933c67cd56879f4f25389a6a1b7454ccf2ce7b7c3e88895e4",
+      "exact_exclusion_routes": [
+        "Rankin_saturation_extra_minima"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        38
+      ],
+      "configuration_sha256": "c08c9e3f9eadc334992157ec18da74668897c7b5146dba506887eeb7da9529d3",
+      "exact_exclusion_routes": [
+        "Rankin_saturation_extra_minima"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        39
+      ],
+      "configuration_sha256": "e3692e0962cf463c637c2775c0a340be5acd0bfcd79163fa9970d61f3c11aedb",
+      "exact_exclusion_routes": [
+        "Rankin_saturation_extra_minima"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        40
+      ],
+      "configuration_sha256": "9524c9a53663b54c4b4c14528a25041bca9f316882f270efff0979399bcd54dd",
+      "exact_exclusion_routes": [
+        "Rankin_saturation_extra_minima"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        41
+      ],
+      "configuration_sha256": "8d14444aeaf3cec10bdb3d2da21a057e7579382479d611867677463f812115df",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        42
+      ],
+      "configuration_sha256": "243aaa9b87054690bd950cd94e80d42c767d0ff8fb2ab412ca266003c68ed469",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        43
+      ],
+      "configuration_sha256": "09eee3e1056caa35584ef77267a900cb9c9506f12c46afab20c5e2e66141d740",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        44
+      ],
+      "configuration_sha256": "63deecc312b01e0f400213759bde1ada3e988761aa5a74fc7c97a193d6483999",
+      "exact_exclusion_routes": [
+        "canonical_extra_minimum_reference"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        45
+      ],
+      "configuration_sha256": "d18621af91b29f203f874ac827c1e46016f62225dc13f1bf281e9cee83fe1801",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        46
+      ],
+      "configuration_sha256": "76f0c6f298cce6da260cb83885d28934083f4d9624e3669566735c0a2629ec41",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        47
+      ],
+      "configuration_sha256": "26b07f2a5227b457d51a5be18dfbf286d6adb7ee5e0995e1c921ab3abd21faab",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        48
+      ],
+      "configuration_sha256": "29dbe700c38ac5add6b23f757697620023cce21639a0f2f546ecec3d4430aae7",
+      "exact_exclusion_routes": [
+        "Rankin_saturation_extra_minima"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        49
+      ],
+      "configuration_sha256": "070a8873a516eb63c5d0c00451e814ffab32def25c2c84dc0cf217b7d4b7c55d",
+      "exact_exclusion_routes": [
+        "canonical_extra_minimum_reference"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        50
+      ],
+      "configuration_sha256": "90a3169c762a3a84658eaafc663d8efaf9fff0635f5861080e1cdbf0bbb3772f",
+      "exact_exclusion_routes": [
+        "Rankin_saturation_extra_minima"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        51
+      ],
+      "configuration_sha256": "203dfca2f4b5f731d6c52e87add9bffdda379f238bf99407439bac5ac8896d2d",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        52
+      ],
+      "configuration_sha256": "5b807c588819439b5e9e58a883395cbe7023a2e8f21da98c860a611b7cbdb03e",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        53
+      ],
+      "configuration_sha256": "89d3cb642009e6218cba6cfc5344cc4d05926fcec961fe0807bf69660720b5d2",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        54
+      ],
+      "configuration_sha256": "325e887b71a823affc297a4d8b37da3c2ef3581889b6a54489fb93a7cc7843e8",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        55
+      ],
+      "configuration_sha256": "05d43f198794b76dfa940fb1346ba139e215b7d2388270a267452628bab65aab",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        56
+      ],
+      "configuration_sha256": "6992fce455a4589fe934086063c0cfbf8404b43bafd3a4672e51798da222b502",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        57
+      ],
+      "configuration_sha256": "9630e1967217a46fa3b47b547829f11a9a5b88b4a0d9c3ae0b86f2afde76fd1d",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        58
+      ],
+      "configuration_sha256": "9ba6d8e44484286a975dc22f00f84f560a9248ec203fb89703200441c9230a5c",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        59
+      ],
+      "configuration_sha256": "7774d4ad16e6e2c3ef95bada62c9c65425d22cfde72b3842c57a56592d6e2d3b",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        60
+      ],
+      "configuration_sha256": "28d2ee4fa8cea57145f47beca41c7011a1ab0b334f63b03917808765cb001d23",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        61
+      ],
+      "configuration_sha256": "36e2e89ae41cbfe001c6b02fc783139d1a4e65a058181d9efd397389854b9b28",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        62
+      ],
+      "configuration_sha256": "28ee1845c8ad6c071944be02ac097a982285c26d8ee02bd286412752e65c25f3",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        63
+      ],
+      "configuration_sha256": "7feb4f1329a918bea66d82e694a9695eb0f8a5817fce452397536be0b029684d",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        64
+      ],
+      "configuration_sha256": "8ec17ecfbb58a1d505691b12ac95973d648b6fb8bf1e696878e709e3315cb0fb",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        65
+      ],
+      "configuration_sha256": "7faae4d58b1f6d235c259c9e52cf8af9a8f8c7d81e4043e378281f74aad7a034",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        66
+      ],
+      "configuration_sha256": "2dc204fc2118c0abc6a3721da7c1241d87340c92b9f97d2b6bc25758721d2e2e",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        67
+      ],
+      "configuration_sha256": "11626fb47333f68a2f5fd1b510af4218c9b9b5be4881dfae5948e496c7bef58c",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        68
+      ],
+      "configuration_sha256": "2eef008a73726d37dafcb37243b8f642ed7e5e7eb3f8b04be48aac731b602a04",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        69
+      ],
+      "configuration_sha256": "54809a10892253ee11a683b7834c58ab3adb1ae6a7ad809773b033d8698d4f78",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        70
+      ],
+      "configuration_sha256": "699957864a48db438601db1efbf85a58650413995d3913061cce5bf1014835b6",
+      "exact_exclusion_routes": [
+        "canonical_extra_minimum_reference"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        71
+      ],
+      "configuration_sha256": "8aa11a3efc4aa25a3ff64a73d72f71c05c8350bd1ffe46621a63a758d65cd08b",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        72
+      ],
+      "configuration_sha256": "6548feef5af4ad1ef6ef194f9ae74b996eebf5ff71ef4951e665fa525f447f40",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        73
+      ],
+      "configuration_sha256": "20de2acb7880b185be641c1cb1b0c9da738275f236f5f91582be209519aafb2e",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        74
+      ],
+      "configuration_sha256": "bd883ce30abfc6a4bf42cc181740dfb4bc145822aa323f63f0235b5873f8f52d",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        75
+      ],
+      "configuration_sha256": "d0e3efea13707b1e797ee1df46f38acddf1552adac0cdb79dc87ead1fc20b5b3",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        76
+      ],
+      "configuration_sha256": "b197fad4b3f062ce72a1019888c00efef11802d080f74c8792bd6a7e2700530d",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        77
+      ],
+      "configuration_sha256": "bab8fad4a711d2c316f1c5fef83677df26aad0970a11b7e490c6580ef1cee177",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        78
+      ],
+      "configuration_sha256": "74d369784c23c9d140110891ec3d6bb3e92c40f68ac50651070f317a7d09c9c3",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        79
+      ],
+      "configuration_sha256": "97bf496c8d5bbe67b58ca39b7ffe68c12569aace4db3575a9401f6ef5ea4989f",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        80
+      ],
+      "configuration_sha256": "776914570e83ca65c75235a2b2c32d449812bc8a61ad0a80e17a61f3c448fdda",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        81
+      ],
+      "configuration_sha256": "1d2ce956d346f407717dd12d355c27d2418c5f18258c1ba42b56ec11c338ffdf",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        82
+      ],
+      "configuration_sha256": "b31f014122ff4f3a72801da8966d61f579cf0f89ff2e327a91fd15e4d31f9405",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        83
+      ],
+      "configuration_sha256": "4f55efbdae65f37cecb95e6bbbf924c99bfb6995f62f100f805c38aed9cfe914",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        84
+      ],
+      "configuration_sha256": "1ff3d173f23247a14a5a23313fb172a5e99e3ecadead556878a0a401ca174bd4",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        85
+      ],
+      "configuration_sha256": "7dfe69ffa1c97c759b2fd50d6362d6e404eb333732a4064f9d791c1c5abe1c16",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        86
+      ],
+      "configuration_sha256": "b4567b839d4d052867f67a4caa6e9537cbbec9688fc5f1f303d3f91c7204f045",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        87
+      ],
+      "configuration_sha256": "8f136298bdca658bf6bc15a2a6031265a4c006a6ef51e8910c26ec4942297e5e",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        88
+      ],
+      "configuration_sha256": "f7cf97bb63f5f5804f2a403b95f38b518435f496e86c4ad9ee08a0514fb8068d",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        89
+      ],
+      "configuration_sha256": "8e5a833b01d75426f7df5f5efd46c96b627fd5ffd18f2e870bd93d906f7d044b",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        90
+      ],
+      "configuration_sha256": "4a4e1b6e0696aa7d15f0f5026481deccb56643d29189f12024e68d90ea76e289",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        91
+      ],
+      "configuration_sha256": "8af70ac89eee906431f71417d6e4599e45a52fb5b6dffcfe3ce3b1d18caeac20",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        92
+      ],
+      "configuration_sha256": "0794771b33d1426dc97d75eea1fd2512855c383997320322d12d5cc2784d9593",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        93
+      ],
+      "configuration_sha256": "14f0d379a763bf75e76a3248f285c3af09de3dfdd41683070321b2f1665ba582",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        94
+      ],
+      "configuration_sha256": "329f719d2a5741cad37c02a8c74ffa47a7c6ed48a4349fd09e156f379f78e397",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        95
+      ],
+      "configuration_sha256": "dd56a1155ff0e9e09a66422d041d042a2f3681a62aff9fd63bff11fb88dbfcae",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        96
+      ],
+      "configuration_sha256": "3f13cf0361035ceda2c3c1af73d7bb91658f52b1ab7495fe74df800828ed4b13",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        97
+      ],
+      "configuration_sha256": "b2e44a5d6e65b64ad907f4e632988211bdc1a1d35ba4942698a2858ba690b19a",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        98
+      ],
+      "configuration_sha256": "556c04483c4ef0fa7e7711abb01544fa40984b2b5ee036c0317f0140ecf660f3",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        99
+      ],
+      "configuration_sha256": "ce8eae973f5e37e76f3adbc0fbf0332be03a91ebd4f613816139d4f6c1ee881b",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        100
+      ],
+      "configuration_sha256": "87129dec3452f6f35fb45ec1c8a7068de0fe153d5497f8829ad4d20560a15197",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        101
+      ],
+      "configuration_sha256": "5695fa974f7c21d92fc7ca37548e7850ded0c45dccda41a166ab46881b7b1e58",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        10,
+        102
+      ],
+      "configuration_sha256": "65b3a8733d4e3bd9127fc4cd03cb77bb1207107ed147bd571bd1a772a1d26dcf",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        11,
+        0
+      ],
+      "configuration_sha256": "19019006181bb0fa9c5523ebf5f69c9c734ec01e6e2545af4627fc539b62b8d0",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        11,
+        1
+      ],
+      "configuration_sha256": "96fc8de0256db6bf1f2413b418ce4186c7f741e8686b1e813e8c43954fdf263f",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        11,
+        2
+      ],
+      "configuration_sha256": "d3e791ab1900858dd188b5da533d6fcc7d6fbfcbaa379ab2671fc81cde2115a7",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        11,
+        3
+      ],
+      "configuration_sha256": "767a63b3e16377c2e86a04331de364d2348559c5342b2d59d94cc6ae4f53e4a4",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        11,
+        4
+      ],
+      "configuration_sha256": "4461ea2618b323d8a7671bb86f8e832fc29ce33569f88c6b91dd6f5b48761e8b",
+      "exact_exclusion_routes": [
+        "canonical_extra_minimum_reference"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        11,
+        5
+      ],
+      "configuration_sha256": "feebd26602abd00e737d05d83182562cecb605be7d71d8142a33aa624a261e10",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        11,
+        6
+      ],
+      "configuration_sha256": "2e5a4817cb6be9c427af57a8d2bf13928e1bd4b0d9ea7609b18cba7a4ccba488",
+      "exact_exclusion_routes": [
+        "canonical_extra_minimum_reference"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        11,
+        7
+      ],
+      "configuration_sha256": "81267d75515ed9cc0b3a222c13dd4fc52efd42d70b4c44429d6951195d8db52e",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        11,
+        8
+      ],
+      "configuration_sha256": "210f2e0cf0f99b82c705323a5db27c1a9ed78c2873f30393abef40e2b8d4efd3",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        11,
+        9
+      ],
+      "configuration_sha256": "d482d05eb128442172c7eb860fb4b9b32b878fd3d5b69ae5643f7ed05d226021",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        11,
+        10
+      ],
+      "configuration_sha256": "23ed56b770897ce57e4375085c8ab6cc37f7fa2e97c55e93974649aa1f2d3d7f",
+      "exact_exclusion_routes": [
+        "canonical_extra_minimum_reference"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        11,
+        11
+      ],
+      "configuration_sha256": "c0576a618c4eaad63c67635ff10659e2486101b393c4839e4cd76877bb862edf",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        11,
+        12
+      ],
+      "configuration_sha256": "d4bc0a895e70f0ab40545ffa0ccfe20d201421140cc60202b8e454532b49a3ef",
+      "exact_exclusion_routes": [
+        "Rankin_saturation_extra_minima"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        11,
+        13
+      ],
+      "configuration_sha256": "cafef840527ada96db9414516ae0dccbe534ea14d3a0586b294472d94ffff138",
+      "exact_exclusion_routes": [
+        "Rankin_saturation_extra_minima"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        11,
+        14
+      ],
+      "configuration_sha256": "89e6487c3182b8d5111a27f0dc263be77f74c676afef8f76eeef7d3855f57613",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        11,
+        15
+      ],
+      "configuration_sha256": "5d175ec874c102f8cb526fdb5aaa9254ade52ade0d17ce376d6ac707018bdf26",
+      "exact_exclusion_routes": [
+        "canonical_extra_minimum_reference"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        11,
+        16
+      ],
+      "configuration_sha256": "413b327581d655f4b8e73e45a4744c2a7dc893294efc2568a8a2d51e6a17a683",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        11,
+        17
+      ],
+      "configuration_sha256": "97eb1bd31ca2bc38bf7cf3f3db1dbbb93b1aa16e7fc960f77e4acb03a6bab809",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        11,
+        18
+      ],
+      "configuration_sha256": "67430bbdf3910daaf3df8616307c2c052ae338b2774ed62c72731bbdf6611e2c",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        11,
+        19
+      ],
+      "configuration_sha256": "83a2636438fa3640b0f026bff2d33b9abcd319ffc86d39b77767add595390303",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        11,
+        20
+      ],
+      "configuration_sha256": "c97d374c337ba123277839e7725768a0ad7acde45fe2418d7052b43a730f7731",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        11,
+        21
+      ],
+      "configuration_sha256": "4c8d316bebaff9492368845194a397af3d0d0efe412620ae9013137d5f78e18b",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        11,
+        22
+      ],
+      "configuration_sha256": "272c2406188240dec41614ec91e36bdc9438310348cf15c27fdffd5550d501d9",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        11,
+        23
+      ],
+      "configuration_sha256": "9d3468c91bb35232cd68bba2ea8bd8026cce5305213eb40da9655bd3707535e1",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        11,
+        24
+      ],
+      "configuration_sha256": "c26ae6b990ca869781b0d0b60573a3e225180a574d91d7ef642ba871878c2c60",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        11,
+        25
+      ],
+      "configuration_sha256": "3da36f2d2d2c0f5f0dc17dfb904f14d441f1e79de0e4906347844c7c855c98b4",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        657,
+        12,
+        0
+      ],
+      "configuration_sha256": "f97b039abfc0dccf4322ca6b6afdae85dd1ffe2f7509988f7ddac9ab35009920",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        10,
+        0
+      ],
+      "configuration_sha256": "8840ef9eae4d7b37a653f424e10c9b929cdb5a68086fd24aced1de44fd2e6b82",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        10,
+        1
+      ],
+      "configuration_sha256": "3118d3c151ca77d8a91f427cd05942f4be15c4f87ac27638e75b7d07121b677f",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        10,
+        2
+      ],
+      "configuration_sha256": "4a1ab791f2310967f7a39968eddc53233b5f2ef49b72594fc74f48160617a3d2",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        10,
+        3
+      ],
+      "configuration_sha256": "da8e621702827b124a7b2a6e6ac5ee28b1b8a5ccd21e53c5f988af1a049e81b3",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        10,
+        4
+      ],
+      "configuration_sha256": "5d83b70a3fe88c9ccb4106287867507aeb01a6411e40832777c6f3532dd7ec1e",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        10,
+        5
+      ],
+      "configuration_sha256": "b65ee396e2e3f6c04bb476e3cf0a226a69b288b6dfc62c1a3c95410774ae77b9",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        10,
+        6
+      ],
+      "configuration_sha256": "31bbd5823cb6d28d5a34283bfd5f2e60b8818730176ebc07c6bc9d0da9cef6d5",
+      "exact_exclusion_routes": [
+        "triangle_reference_forced additional minimum planes"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        10,
+        7
+      ],
+      "configuration_sha256": "84683c2843aa561d8df36fd141ff62574958d2cce770b65eaf6bdacef7b3f6f8",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        10,
+        8
+      ],
+      "configuration_sha256": "6032f33af8bedf3da8aee83058b320c6ae8a24b751b9d81d3f6b43cbd075e86d",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        10,
+        9
+      ],
+      "configuration_sha256": "4f9ae98f066b47019cd413690d2d34feb0b2ab60a964e245efbb37ecc3c173da",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        10,
+        10
+      ],
+      "configuration_sha256": "3514515119667799c3a01f8863f21a1b11c3c557a271c47fb2a6e6f4a63a093a",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        10,
+        11
+      ],
+      "configuration_sha256": "3d0e0df08e1ad33399fe2868c3ebdf0e28dc4ed74de33e33f5a32b87796222e8",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        10,
+        12
+      ],
+      "configuration_sha256": "c48c388fe5052f78ad237e13371a15f7601f0cd00c1d9f693020fb5eb06e28e9",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        10,
+        13
+      ],
+      "configuration_sha256": "5e8bdddebf1c3d764f0ec95393c1ae7ffdea8ae7347c1fbcd125e73c062f9eae",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        10,
+        14
+      ],
+      "configuration_sha256": "788527c5f3ed59986490b5fd5deb9e1f0cbc1005ae8dcca15dc3a6747e5e162b",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        10,
+        15
+      ],
+      "configuration_sha256": "674e193e91709d497e9966cd0a2fa45b21e65c1dbe30bec86035b5aeec89fc87",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        10,
+        16
+      ],
+      "configuration_sha256": "5e13014cd0f90b8facc9ab4081f63a583a113f19bd344816628e99a10d463173",
+      "exact_exclusion_routes": [
+        "triangle_reference_unique eutactic reference is not perfect"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        10,
+        17
+      ],
+      "configuration_sha256": "160aec4558a48165be8c0603f17967cda9dd91ad0e24aa69b8923305dc8486b0",
+      "exact_exclusion_routes": [
+        "triangle_reference_forced additional minimum planes"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        10,
+        18
+      ],
+      "configuration_sha256": "9b1f2cf5041a548c1f79c5fa746b469ad576ea1babb9e6d20ba559619a712ec6",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        10,
+        19
+      ],
+      "configuration_sha256": "fe75c84ece90864eb419690ebcc83e027e1e9c0e7d88c57f5b0278ac832dfe25",
+      "exact_exclusion_routes": [
+        "triangle_reference_forced additional minimum planes"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        10,
+        20
+      ],
+      "configuration_sha256": "0af9ac32f90f53c0eca5f2485509f183a7c64211b6d9b35785b28c42e9f799d0",
+      "exact_exclusion_routes": [
+        "triangle_reference_forced additional minimum planes"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        11,
+        0
+      ],
+      "configuration_sha256": "ca7fe90cafa8fc4e12ee222aceac29909f2f3917deb8964fe2e42671a353383b",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        11,
+        1
+      ],
+      "configuration_sha256": "df2184f99f3bb174e103de8a62581d7b9965b142e40815e3fab016eb8cc0e2cb",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        11,
+        2
+      ],
+      "configuration_sha256": "04a56007f3036b41fe6f6a8ed720a7dd03da9b0958826efca3535ec1195009ac",
+      "exact_exclusion_routes": [
+        "triangle_reference_forced additional minimum planes"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        11,
+        3
+      ],
+      "configuration_sha256": "8ed0e1616cac608e20f21066dc89cbe2e821d45933c56c7dd458e4f4d747e8ed",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        11,
+        4
+      ],
+      "configuration_sha256": "bf59c5aaae6730a4f847a395f5d8d636b0a692bac5387e5d119020cf0779e1b8",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        11,
+        5
+      ],
+      "configuration_sha256": "dc293f55d6feaaed906def9ac507c81fc6a5e578fb76312cb222655eb3764273",
+      "exact_exclusion_routes": [
+        "triangle_reference_forced additional minimum planes"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        11,
+        6
+      ],
+      "configuration_sha256": "369bb47aa7aa88ddf3a19305aeb884845cb57d1dcadc24842f5ea08d4e338cfe",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        11,
+        7
+      ],
+      "configuration_sha256": "13bc94c980b7c4f35e9317457784d3e2aeef34faa2eefbe7123ae3b10d312620",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        11,
+        8
+      ],
+      "configuration_sha256": "761c38e4f156e7b3980f24f02bbc03335d3f566941f8baf389cd973b38944eb5",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        11,
+        9
+      ],
+      "configuration_sha256": "8d8d1ac479fa97d0dee81f7f027c72520882c8b466cc2331365c2c6c322fc888",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        11,
+        10
+      ],
+      "configuration_sha256": "c1f86a69bedfb5dc99959a48a327251c6f07580b927cfa950b8ffe7fa7c9ca30",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        11,
+        11
+      ],
+      "configuration_sha256": "69a6d4a4df588ff5b23de67dd239e3ab7c2abf0adc9f589f92c31ed5b16463fe",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        11,
+        12
+      ],
+      "configuration_sha256": "e7370ff8abbb6a7fae80fb5b786c58260d24608171d9fb3fea88ed813c7360b6",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        11,
+        13
+      ],
+      "configuration_sha256": "7c0ae77b35e04779ac7cc48f1401ce88b98b82258fbb2cc2888c9cceafb2d91b",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        11,
+        14
+      ],
+      "configuration_sha256": "7378cb9991ca0f8fa2da267f4e9250b05f73ca5ba854d9dad8eb3650d9276610",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        11,
+        15
+      ],
+      "configuration_sha256": "f140bedca04745bb8c42980bd23dc6d98b2152da35bb69509696f46120a11e83",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        11,
+        16
+      ],
+      "configuration_sha256": "4b8953408562244805e6a379bb109b80648bb4c9268208b41cf05d9c04025e65",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        11,
+        17
+      ],
+      "configuration_sha256": "73a61989a27d1cd5070d2ab6136dcd98ad49f4a862af23d1c4eb48839a29fd12",
+      "exact_exclusion_routes": [
+        "triangle_reference_forced additional minimum planes"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        11,
+        18
+      ],
+      "configuration_sha256": "97b8fabe4f97b856b8d80622161ee18d1a7456ac8c71c75d94fb4e71f1ba9be3",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        11,
+        19
+      ],
+      "configuration_sha256": "71419385ecc872e9f35b2452eadefb0d82689d6a19440e05dbaaa1de8691fe60",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        11,
+        20
+      ],
+      "configuration_sha256": "14b720dd8aa960db0fe1d52111716f240e418ad13af5e09948033d76cfbbc8af",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        11,
+        21
+      ],
+      "configuration_sha256": "b1c01f27d27abfc63dd9630ec66eede8b84ff9b76c5beb274413e3851e5d1bc9",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        11,
+        22
+      ],
+      "configuration_sha256": "a17ca3af19d90a79db65e089c8e83437b12da0e51469177f668781789a4d0f8d",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        11,
+        23
+      ],
+      "configuration_sha256": "cbcb1276f72a3913a701da1e2388b871c3de1ae9c14f2ac12a4f1ba78e77d7a8",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        11,
+        24
+      ],
+      "configuration_sha256": "6208de4e7bdd7b7efe18a3cf2e352b42932573d1324aeebaa0883ae9ef7afa70",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        11,
+        25
+      ],
+      "configuration_sha256": "cabada2f6a36006df07cbb5afa15c7f52c9e1d7c1efb986729ee0c735abb6496",
+      "exact_exclusion_routes": [
+        "triangle_reference_forced additional minimum planes"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        12,
+        0
+      ],
+      "configuration_sha256": "4868504f0e22df7bf630a816e36c075192b23f3c7ab50f3b2bf03e0e16f60362",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        12,
+        1
+      ],
+      "configuration_sha256": "5633b9d2fc82538f97e2fd03865cfecffe74eb3fed3b4c2906f4e02243c2dbec",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        12,
+        2
+      ],
+      "configuration_sha256": "bf1e404d213795580c6f8cf70210ff7ad1fda7850f13816ede8ea94e2e32285a",
+      "exact_exclusion_routes": [
+        "triangle_reference_forced additional minimum planes"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        12,
+        3
+      ],
+      "configuration_sha256": "9efd9e15acaa8a389f374b2a4b6328b596987811ab85f0cc7a127b6dc091713b",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        12,
+        4
+      ],
+      "configuration_sha256": "fee7a50255301dbc9b0ac3a2c92c810e6ee3b13cfaafb02e5f44453bfb91793e",
+      "exact_exclusion_routes": [
+        "triangle_reference_forced additional minimum planes"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        12,
+        5
+      ],
+      "configuration_sha256": "b50ecc301903b7d96a2ff71770ff7712ffedcf02834e99c306de0364592ca837",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        12,
+        6
+      ],
+      "configuration_sha256": "ba16ccad285eadedcbb1dd4a3c5c466d2f2f8fbe552349f1ffe2038fcff120c9",
+      "exact_exclusion_routes": [
+        "triangle_reference_forced additional minimum planes"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        12,
+        7
+      ],
+      "configuration_sha256": "76e61b2138306141a1ded51b145c6318a9fdf8688fb25ea129adc07a70d0365e",
+      "exact_exclusion_routes": [
+        "triangle_reference_forced additional minimum planes"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        12,
+        8
+      ],
+      "configuration_sha256": "eb90759474225b49aa77d73d05b87f80fc97013365cc88f3755f655e2b9d5006",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        12,
+        9
+      ],
+      "configuration_sha256": "6aa0c378292989b416bc4464ac245735de2ce1ba368192ec76122afd1633042a",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        12,
+        10
+      ],
+      "configuration_sha256": "904b39d9badc41ad8abd2a4dfd74043618fc06387df4dde110e1b99cf42a5ab0",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        12,
+        11
+      ],
+      "configuration_sha256": "108049595bef8ee7c64a2ed46746b487dad790139ab1862ba4cb1873dd7bdf9e",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        12,
+        12
+      ],
+      "configuration_sha256": "dde7140a9dd26e0fe8857608be46009691004627c9cef97c416a97ba89115e32",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        12,
+        13
+      ],
+      "configuration_sha256": "ca77394713a28249c4e70e4cd5f87c1e350b9abafb43beaa55f169f2477ba028",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        12,
+        14
+      ],
+      "configuration_sha256": "6e441f4bd696e65f763a4a5531958516956459271199de8af87709be5d08c898",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        12,
+        15
+      ],
+      "configuration_sha256": "b6d348115e288a07dc78eb3aaa04ed3016d0b5e5379387439e9e88adf78de3be",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        12,
+        16
+      ],
+      "configuration_sha256": "66460b300c049fe442148355667d53c1e5fc555ae4aac39a558a491f8c43de93",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        12,
+        17
+      ],
+      "configuration_sha256": "2a93a6705f2810ba3983deb120e1c4b3dd1441ac3b7566e5908b6a0fc9921f8f",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        12,
+        18
+      ],
+      "configuration_sha256": "e67358c3f3a96031df0c0a5b602bbffb451dbddf9f0cba2e050ca5a05d221c1e",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        12,
+        19
+      ],
+      "configuration_sha256": "f184f272ad3991fcc5e83650454c384b3ca2895323a303811d5b92bf915f5c53",
+      "exact_exclusion_routes": [
+        "triangle_reference_forced additional minimum planes"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        12,
+        20
+      ],
+      "configuration_sha256": "3121aa4545956be7a865060c2639c174c2ccd4914437cc63ad993022b9391bb3",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        12,
+        21
+      ],
+      "configuration_sha256": "7322697ddbfa4809a1a68a372a7f964a5182026a35b20ecdeddffbfcf1bad4ea",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        12,
+        22
+      ],
+      "configuration_sha256": "2684fe0bb4600fa4fd699830d9590c1c8a430fef12b1391c785937a7ebb7bb3e",
+      "exact_exclusion_routes": [
+        "triangle_reference_unique eutactic reference is not perfect"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        13,
+        0
+      ],
+      "configuration_sha256": "53e584442c8fdd1fddc8ab8675bb003e6657181229a6348a487abcecffadc89f",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        13,
+        1
+      ],
+      "configuration_sha256": "a332587255e3fb7a9f703bafb374dc4729fc0dc3575cb5423119df5ab1f9e3d7",
+      "exact_exclusion_routes": [
+        "triangle_reference_forced additional minimum planes"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        13,
+        2
+      ],
+      "configuration_sha256": "19396693f7cd2b17a691c0c5e54ba3e2c0fa383161e96eca08184eb5f8220ec1",
+      "exact_exclusion_routes": [
+        "triangle_reference_forced additional minimum planes"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        13,
+        3
+      ],
+      "configuration_sha256": "95e81bdb0e4737175f04349b4b97004906cb845457e132d7609bec809e89161e",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        13,
+        4
+      ],
+      "configuration_sha256": "8b4fdf3f1c64f7f883476d493b121f381f8209a5250ee1659ee306953b2f217d",
+      "exact_exclusion_routes": [
+        "triangle_reference_forced additional minimum planes"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        13,
+        5
+      ],
+      "configuration_sha256": "3a85e26eb6e798b4b5dad5427e87fde67e1164167f9cf5d26e67adaa26053b11",
+      "exact_exclusion_routes": [
+        "triangle_reference_forced additional minimum planes"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        13,
+        6
+      ],
+      "configuration_sha256": "011cd76f8dbd85a795dc0d0f83cdf1e1dab5729561e3be6a68507876273055eb",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        13,
+        7
+      ],
+      "configuration_sha256": "22608709db16237641973be569c3d0ef577506d0c81022ced5897361b60699cc",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        13,
+        8
+      ],
+      "configuration_sha256": "43c89537e9f40b25239369b5b7740718f41f2c7f53285e0d9a17e54c4dbaeca2",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        13,
+        9
+      ],
+      "configuration_sha256": "898644c8a9174b16169fbaf7bd0820eef2f4c105e02faf470051f1d36d579654",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        13,
+        10
+      ],
+      "configuration_sha256": "b13b9ffa538056114bd7ecc84838fb11f967e6dc77fb6138143dd0c64d358771",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        14,
+        0
+      ],
+      "configuration_sha256": "37c8fa97175c32509a82a8bcb6b5a435a908cb8fdb037867a4d10e38db344945",
+      "exact_exclusion_routes": [
+        "triangle_reference_forced additional minimum planes"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        14,
+        1
+      ],
+      "configuration_sha256": "db419190a0ccf40b1e8fc52e90a0ce225979e0c2ff936fb128edecb4dcfa6ef0",
+      "exact_exclusion_routes": [
+        "triangle_reference_forced additional minimum planes"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        14,
+        2
+      ],
+      "configuration_sha256": "f781addba01bd3529fe4dbf2dce111587e615750f9e6c336bc611994fa5e77f8",
+      "exact_exclusion_routes": [
+        "rational_two_sided"
+      ],
+      "identification": null
+    },
+    {
+      "key": [
+        5905,
+        15,
+        0
+      ],
+      "configuration_sha256": "8221581e301fafbc3a064e62dfa50119a8e5c5950286ed8a578010d5a9ee8a78",
+      "exact_exclusion_routes": [
+        "triangle_reference_strict positive eutaxy impossible"
+      ],
+      "identification": null
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "status": "complete_equality_census_and_orbit_classification_passed",
+  "python": "3.14.2 (main, Dec  5 2025, 16:49:16) [Clang 17.0.0 (clang-1700.4.4.1)]",
+  "compiler": "g++-15",
+  "source_sha256": {
+    "equality/all.cpp": "0f4ae98b6f5222d7b9a29d19145767b5ef361d76a69f23d47271a0938935f040",
+    "equality/independent.cpp": "75d5e66ea97a61e20b9991996ae23f795ba5cac7a5cb0925914cfd8915732722",
+    "equality/classify.py": "f296403ebb5ed1204b5d3455a3d37a15d46595261688c9dfcd20325754f768ab",
+    "equality/test_rejection.py": "76003c4f39b3a0ca54a53fc37bee22590f7eab02d9ced6dd123be4199dce60f2",
+    "verify.py": "c883da8008faf88dfe28e722f7cb4cb73e3e56792501c861217dd27c5de37f49",
+    "equality/run.py": "31f779308c805cb1ce79d89f26f35238e36b771e449ee6ba449a39ddb557d261"
+  },
+  "steps": [
+    {
+      "label": "compiler_version",
+      "seconds": 0.19893808299821103,
+      "exit_code": 0
+    },
+    {
+      "label": "compile_all",
+      "seconds": 1.3591921250044834,
+      "exit_code": 0
+    },
+    {
+      "label": "compile_independent",
+      "seconds": 1.1645908329956,
+      "exit_code": 0
+    },
+    {
+      "label": "complete_equality_search",
+      "seconds": 1.8902855409978656,
+      "exit_code": 0
+    },
+    {
+      "label": "full_group_classification",
+      "seconds": 0.5032019159989432,
+      "exit_code": 0
+    },
+    {
+      "label": "independent_anchored_search",
+      "seconds": 0.43117445800453424,
+      "exit_code": 0
+    },
+    {
+      "label": "negative_tests",
+      "seconds": 2.601891958001943,
+      "exit_code": 0
+    }
+  ],
+  "saved_outputs_read": 0,
+  "seconds": 8.15742408400547,
+  "labeled_sets": 21312,
+  "orbits": 18,
+  "seeded_orbits": 3,
+  "unseeded_orbits": 15,
+  "seeded_sets": 3840,
+  "unseeded_sets": 17472,
+  "independent_anchored_sets": 5328,
+  "representatives_sha256": "d262c7dd1b11551bd925d4bd7511de6eec36dbcf6c755c5a1f94e5f74e48c9a1",
+  "sources_unchanged": true
+}

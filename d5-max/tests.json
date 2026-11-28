@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "independent_determinant_examples": 4,
+  "rejected_cases": [
+    "missing_summary",
+    "false_maximum",
+    "false_index",
+    "partial_census",
+    "no_witness",
+    "duplicate_witness_row",
+    "wrong_witness_determinant",
+    "out_of_range_row",
+    "trailing_output"
+  ]
+}

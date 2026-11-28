@@ -1,0 +1,250 @@
+{
+  "status": "complete",
+  "scope": "Exact integral mapping of uniform d1 configurations to fresh reference-list records. Metrics not checked here.",
+  "fixed_orbits": [
+    {
+      "chart": [
+        656,
+        0
+      ],
+      "states": 121648,
+      "fixed_basis_group_order": 384,
+      "generator_count": 6,
+      "orbits": 413
+    },
+    {
+      "chart": [
+        657,
+        0
+      ],
+      "states": 40540,
+      "fixed_basis_group_order": 16,
+      "generator_count": 4,
+      "orbits": 2611
+    },
+    {
+      "chart": [
+        659,
+        0
+      ],
+      "states": 12427,
+      "fixed_basis_group_order": 4,
+      "generator_count": 2,
+      "orbits": 3255
+    },
+    {
+      "chart": [
+        662,
+        0
+      ],
+      "states": 9636,
+      "fixed_basis_group_order": 8,
+      "generator_count": 3,
+      "orbits": 1238
+    },
+    {
+      "chart": [
+        663,
+        0
+      ],
+      "states": 3146,
+      "fixed_basis_group_order": 2,
+      "generator_count": 1,
+      "orbits": 1609
+    },
+    {
+      "chart": [
+        671,
+        128
+      ],
+      "states": 1749,
+      "fixed_basis_group_order": 8,
+      "generator_count": 2,
+      "orbits": 261
+    },
+    {
+      "chart": [
+        691,
+        0
+      ],
+      "states": 3150,
+      "fixed_basis_group_order": 6,
+      "generator_count": 2,
+      "orbits": 536
+    },
+    {
+      "chart": [
+        692,
+        0
+      ],
+      "states": 13282,
+      "fixed_basis_group_order": 4,
+      "generator_count": 2,
+      "orbits": 3362
+    },
+    {
+      "chart": [
+        693,
+        0
+      ],
+      "states": 6582,
+      "fixed_basis_group_order": 4,
+      "generator_count": 2,
+      "orbits": 1684
+    },
+    {
+      "chart": [
+        693,
+        512
+      ],
+      "states": 22,
+      "fixed_basis_group_order": 4,
+      "generator_count": 2,
+      "orbits": 13
+    },
+    {
+      "chart": [
+        694,
+        0
+      ],
+      "states": 3093,
+      "fixed_basis_group_order": 1,
+      "generator_count": 0,
+      "orbits": 3093
+    },
+    {
+      "chart": [
+        695,
+        0
+      ],
+      "states": 668,
+      "fixed_basis_group_order": 1,
+      "generator_count": 0,
+      "orbits": 668
+    },
+    {
+      "chart": [
+        700,
+        0
+      ],
+      "states": 4466,
+      "fixed_basis_group_order": 2,
+      "generator_count": 1,
+      "orbits": 2251
+    },
+    {
+      "chart": [
+        701,
+        0
+      ],
+      "states": 2108,
+      "fixed_basis_group_order": 1,
+      "generator_count": 0,
+      "orbits": 2108
+    },
+    {
+      "chart": [
+        758,
+        0
+      ],
+      "states": 307,
+      "fixed_basis_group_order": 4,
+      "generator_count": 2,
+      "orbits": 100
+    },
+    {
+      "chart": [
+        760,
+        0
+      ],
+      "states": 2689,
+      "fixed_basis_group_order": 2,
+      "generator_count": 1,
+      "orbits": 1377
+    },
+    {
+      "chart": [
+        761,
+        128
+      ],
+      "states": 1763,
+      "fixed_basis_group_order": 2,
+      "generator_count": 1,
+      "orbits": 895
+    },
+    {
+      "chart": [
+        762,
+        0
+      ],
+      "states": 2049,
+      "fixed_basis_group_order": 1,
+      "generator_count": 0,
+      "orbits": 2049
+    },
+    {
+      "chart": [
+        766,
+        0
+      ],
+      "states": 422,
+      "fixed_basis_group_order": 2,
+      "generator_count": 1,
+      "orbits": 220
+    },
+    {
+      "chart": [
+        1884,
+        0
+      ],
+      "states": 2746,
+      "fixed_basis_group_order": 8,
+      "generator_count": 3,
+      "orbits": 359
+    },
+    {
+      "chart": [
+        1884,
+        256
+      ],
+      "states": 22,
+      "fixed_basis_group_order": 4,
+      "generator_count": 2,
+      "orbits": 13
+    },
+    {
+      "chart": [
+        1885,
+        0
+      ],
+      "states": 320,
+      "fixed_basis_group_order": 1,
+      "generator_count": 0,
+      "orbits": 320
+    },
+    {
+      "chart": [
+        1916,
+        0
+      ],
+      "states": 1235,
+      "fixed_basis_group_order": 2,
+      "generator_count": 1,
+      "orbits": 624
+    },
+    {
+      "chart": [
+        5949,
+        256
+      ],
+      "states": 267,
+      "fixed_basis_group_order": 2,
+      "generator_count": 1,
+      "orbits": 140
+    }
+  ],
+  "unresolved": [],
+  "exchange_cache_count": 2685,
+  "seconds": 11.37250949999725,
+  "seed_count": 452
+}

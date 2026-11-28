@@ -1,0 +1,93 @@
+{
+  "status": "passed",
+  "malformed_psd_checks": [
+    {
+      "name": "complex_symmetric",
+      "rejected": true
+    },
+    {
+      "name": "zero_pivot_nonzero_row",
+      "rejected": true
+    },
+    {
+      "name": "negative_schur_pivot",
+      "rejected": true
+    }
+  ],
+  "disabled_assertions_rejected": true,
+  "algebra_checks": [
+    {
+      "shear": 0,
+      "covariance_rank": 2,
+      "factorization": "passed"
+    },
+    {
+      "shear": 0,
+      "covariance_rank": 6,
+      "factorization": "passed"
+    },
+    {
+      "shear": 2,
+      "covariance_rank": 2,
+      "factorization": "passed"
+    },
+    {
+      "shear": 2,
+      "covariance_rank": 6,
+      "factorization": "passed"
+    }
+  ],
+  "valid_lower_certificates": 2,
+  "adversarial_checks": [
+    {
+      "name": "negative_psd_weight",
+      "rejected": true
+    },
+    {
+      "name": "unresolved_psd_weight",
+      "rejected": true
+    },
+    {
+      "name": "negative_null_weight",
+      "rejected": true
+    },
+    {
+      "name": "zero_null_vector",
+      "rejected": true
+    },
+    {
+      "name": "nonintegral_null_vector",
+      "rejected": true
+    },
+    {
+      "name": "mixed_half_glue",
+      "rejected": true
+    },
+    {
+      "name": "nonnull_integer_vector",
+      "rejected": true
+    },
+    {
+      "name": "wrong_matrix_identity",
+      "rejected": true
+    },
+    {
+      "name": "wrong_scalar_normalization",
+      "rejected": true
+    },
+    {
+      "name": "wrong_factor_dimension",
+      "rejected": true
+    },
+    {
+      "name": "wrong_trace_multiplier",
+      "rejected": true
+    },
+    {
+      "name": "complex_factor_false_bound_six",
+      "rejected": true
+    }
+  ],
+  "source_sha256": "e88e8a225d8c63439838e3a2086314d6eca4601dd258042ab80226669ed849a6",
+  "seconds": 0.8062663329983479
+}
