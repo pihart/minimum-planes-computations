@@ -1,5 +1,7 @@
 # Computational supplement for Local maxima of the rank-two Rankin invariant in dimension four
 
+[Paper on arXiv](https://arxiv.org/abs/2611.38482) · [Archived supplement v1.0.0 on Zenodo](https://doi.org/10.5281/zenodo.24617095)
+
 The programs, witnesses and reproduction commands cover the eight-plane enumeration, the finite rank-four classification and the two determinant searches in D₅. The [computation guide](computation-guide.md) describes the algorithms and intermediate counts from the earlier enumeration. [Worked examples](worked-examples.json) include all ten signed assignments for the surviving configuration.
 
 ## Verify the delivered files
